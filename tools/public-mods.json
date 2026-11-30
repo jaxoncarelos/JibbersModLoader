@@ -113,6 +113,16 @@
       "description": "Uncaps the game's Terrain and Object Render Distance options past 1500 m (up to 50 km).",
       "legacy": false,
       "assets": []
+    },
+    {
+      "folder": "RiderPov",
+      "modId": "rider_pov",
+      "authors": ["jaxoncarelos"],
+      "id": "jibbers_rider_pov",
+      "name": "Rider POV",
+      "description": "First person through the rider's eyes: looks down your line, at the end of rails and at the landing through spins and flips. F8 toggles it.",
+      "legacy": false,
+      "assets": []
     }
   ]
 }

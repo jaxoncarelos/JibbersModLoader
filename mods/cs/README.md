@@ -1,6 +1,6 @@
 # Reading the public mods
 
-FPV, Atmosphere, Rewind, Slow Motion, Rumble and SLVSH are ordinary mods: each folder here is a complete project built against
+FPV, Rider POV, Atmosphere, Rewind, Slow Motion, Rumble and SLVSH are ordinary mods: each folder here is a complete project built against
 the public SDK, with a `<Mod>.Tests` project beside it. Start with the mod's entry point, then its
 runtime. Those files describe gameplay using ordinary C#.
 The `Integration` directories contain the Unity, IL2CPP and native physics adapters.
@@ -14,6 +14,7 @@ You do not need to learn those adapters to change the gameplay flow.
 | Slow Motion | [SlowMoMod](SlowMo/SlowMo.cs) | [SlowMotion](SlowMo/SlowMotion.cs) | the SDK's `Simulation.SlowWhile` |
 | Rumble | [RumbleMod](Rumble/Rumble.cs) | [RumbleDirector](Rumble/RumbleDirector.cs) | a typed `Detour` of `AudioManager.Play`; XInput, Rewired and USB HID motors |
 | SLVSH | [SlvshMod](Slvsh/SlvshMod.cs) | [SlvshHost](Slvsh/SlvshRules.cs), [TrickJudge](Slvsh/TrickJudge.cs), [Scoreboard](Slvsh/Scoreboard.cs) | the SDK's Steam `Party` and `Overlay`; [SpectateCamera](Slvsh/Integration/SpectateCamera.cs) retargets the follow camera |
+| Rider POV | [RiderPovMod](RiderPov/RiderPovMod.cs) | [GazeDirector](RiderPov/GazeDirector.cs), [Terrain](RiderPov/Terrain.cs), [NeckModel](RiderPov/NeckModel.cs) | [Integration](RiderPov/Integration): bones, ray casts, the follow camera |
 
 ## Rewind: record, hold, restore, resume
 
