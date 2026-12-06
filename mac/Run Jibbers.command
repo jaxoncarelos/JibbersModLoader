@@ -55,7 +55,7 @@ fi
 export DOORSTOP_ENABLED=1 DOORSTOP_IGNORE_DISABLED_ENV=1
 export DOORSTOP_TARGET_ASSEMBLY="$mods/mac/managed/Jibbers.Sdk.dll"
 export DOORSTOP_CLR_RUNTIME_CORECLR_PATH="$core/libcoreclr.dylib" DOORSTOP_CLR_CORLIB_DIR="$core"
-export SteamAppId=4397910 SteamGameId=4397910
+export SteamAppId=4314170 SteamGameId=4314170
 inherited="${DYLD_INSERT_LIBRARIES:-${STEAM_DYLD_INSERT_LIBRARIES:-}}"
 libraries="$mods/mac/libdoorstop.dylib${inherited:+:$inherited}"
 echo "Starting native Jibbers ($arch) with experimental mods. Logs: $report"

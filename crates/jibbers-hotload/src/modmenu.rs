@@ -436,6 +436,7 @@ pub(crate) unsafe fn navigation_items(menu: *mut Object) -> R<Vec<*mut Object>> 
 
 /// Recollect the row after adding/removing a tab. Layout alone leaves its cursor cache stale.
 unsafe fn refresh_tab_row(tab_row: *mut Object, added: Option<*mut Object>) -> R<()> {
+    fit_tab_labels(tab_row);
     let row = component(tab_row, "NavigatableMenu")?;
     symbols::call(row, "ui.navigatable_menu.layout", &mut [])?;
     symbols::call(row, "ui.navigatable_menu.collect", &mut [])?;
@@ -452,6 +453,27 @@ unsafe fn refresh_tab_row(tab_row: *mut Object, added: Option<*mut Object>) -> R
         log::info(format!("mods menu: tab cursor navigation has {} buttons (Mods registered)", items.len()));
     }
     Ok(())
+}
+
+/// With our Mods tab the row holds one more tab than the game laid it out for, and the release's
+/// wider font wraps the longest label ("GAMEPLA / Y"). Keep every label on one line, shrinking
+/// one only as far as it must to fit its tab. Labels that fit keep the game's size.
+unsafe fn fit_tab_labels(tab_row: *mut Object) {
+    for tab in children(tab_row) {
+        let Ok(tmp) = component(find(tab, "LabelText"), "TMP_Text") else { continue };
+        if unity::call_unbox::<bool>(tmp, "get_enableAutoSizing").unwrap_or(true) {
+            continue; // already fitted (or not a TMP label we understand)
+        }
+        let Ok(size) = unity::call_unbox::<f32>(tmp, "get_fontSize") else { continue };
+        let (mut max, mut min, mut no, mut yes) = (size, size * 0.6, false, true);
+        // A little room each side, so a fitted label clears the edges of the selected tab's pill.
+        let mut margin = [10.0f32, 0.0, 10.0, 0.0];
+        let _ = unity::callv(tmp, "set_margin", &mut [margin.as_mut_ptr() as _]);
+        let _ = unity::callv(tmp, "set_enableWordWrapping", &mut [&mut no as *mut bool as _]);
+        let _ = unity::callv(tmp, "set_fontSizeMax", &mut [&mut max as *mut f32 as _]);
+        let _ = unity::callv(tmp, "set_fontSizeMin", &mut [&mut min as *mut f32 as _]);
+        let _ = unity::callv(tmp, "set_enableAutoSizing", &mut [&mut yes as *mut bool as _]);
+    }
 }
 
 // ---- callbacks (main thread) ---------------------------------------------------------------------

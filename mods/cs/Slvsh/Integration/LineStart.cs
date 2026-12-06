@@ -256,7 +256,7 @@ internal sealed unsafe class LineStart(Func<double> clock, Action<string> log)
         {
             try
             {
-                if (!GameNativeLibrary.TryLoad("pcore", out var library)) return false;
+                if (!GameNativeLibrary.TryLoad("mujoco", out var library)) return false;
                 stateSize = (delegate* unmanaged<nint, uint, int>)NativeLibrary.GetExport(library, "mj_stateSize");
                 getState = (delegate* unmanaged<nint, nint, double*, uint, void>)NativeLibrary.GetExport(library, "mj_getState");
                 setState = (delegate* unmanaged<nint, nint, double*, uint, void>)NativeLibrary.GetExport(library, "mj_setState");

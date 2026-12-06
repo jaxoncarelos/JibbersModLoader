@@ -204,7 +204,7 @@ fn validate_build(o: &HashMap<String, String>) -> R<()> {
         Err(_) => CompatList { sdk_version: "0.0.0".into(), ..Default::default() },
     };
     let existing = list.find(&fp).is_some();
-    let label = o.get("label").cloned().unwrap_or_else(|| format!("Jibbers Playtest, Unity {}", fp.unity));
+    let label = o.get("label").cloned().unwrap_or_else(|| format!("Jibbers, Unity {}", fp.unity));
     list.generated = utc_now();
     list.upsert(KnownBuild { label: label.clone(), fingerprint: fp.clone(), validated: list.generated[..10].to_string(), note: o.get("note").cloned().unwrap_or_default() });
     if let Some(parent) = path.parent() {

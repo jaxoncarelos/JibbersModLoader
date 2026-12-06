@@ -21,7 +21,7 @@ internal sealed unsafe class MujocoStateAccess
     {
         if (stateSize != null)
             return true;
-        if (!GameNativeLibrary.TryLoad("pcore", out var library))
+        if (!GameNativeLibrary.TryLoad("mujoco", out var library))
             return false;
         try
         {

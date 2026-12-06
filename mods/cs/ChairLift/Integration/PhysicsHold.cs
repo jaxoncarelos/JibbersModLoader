@@ -50,7 +50,7 @@ internal sealed unsafe class PhysicsHold
     {
         if (stateSize != null)
             return true;
-        if (!GameNativeLibrary.TryLoad("pcore", out var library))
+        if (!GameNativeLibrary.TryLoad("mujoco", out var library))
             return false;
         // Resolve every export before publishing a usable API; keep the library loaded.
         var size = NativeLibrary.GetExport(library, "mj_stateSize");

@@ -73,11 +73,12 @@ The game ships MuJoCo as `pcore.dll`; Unity's engine functions are in `UnityPlay
 them like any native library:
 
 ```csharp
-[DllImport("pcore.dll")] static extern int mj_version();
-[DllImport("pcore.dll")] static extern unsafe void mj_getState(nint model, nint data, double* state, int sig);
+[DllImport("mujoco.dll")] static extern int mj_version();
+[DllImport("mujoco.dll")] static extern unsafe void mj_getState(nint model, nint data, double* state, int sig);
 ```
 
-Check versions first (`mj_version() == 336`): a game update can change the library.
+Check versions first (`mj_version() == 336`): a game update can change the library, or rename it.
+`GameNativeLibrary.TryLoad("mujoco", out var lib)` finds MuJoCo under either name.
 
 ## Internal calls
 
