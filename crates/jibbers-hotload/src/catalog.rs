@@ -54,6 +54,7 @@ pub fn ensure() -> R<bool> {
             build(ui, list)?;
             return Ok(true);
         }
+        follow_mods_fade(list);
         let window = find(ui, &format!("MainMenu/{WINDOW}/Content"));
         if !window.is_null() && unity::call_unbox::<bool>(go_of(window)?, "get_activeInHierarchy").unwrap_or(false) {
             let snap = jibbers_distribution::manager::snapshot(&crate::game_dir());
@@ -70,7 +71,7 @@ pub fn ensure() -> R<bool> {
 unsafe fn build(ui: *mut Object, list: *mut Object) -> R<()> {
     let menu = find(ui, "MainMenu");
     let mods = find(list, "ModsButton");
-    let about = find(menu, "AboutMenu");
+    let about = info_window(menu);
     if [menu, mods, about, find(about, "Content/VList/BackButton")].iter().any(|o| o.is_null()) {
         return Err("title screen layout changed (game update?)".into());
     }
@@ -116,6 +117,11 @@ unsafe fn build(ui: *mut Object, list: *mut Object) -> R<()> {
         symbols::call(nav, "ui.navigatable_menu.add_button", &mut [widget as *mut c_void])?;
     }
 
+    match join_title_tweens(menu, mods, button) {
+        Ok(n) => log::info(format!("catalog: button joins the title's fade-in ({n} buttons)")),
+        Err(e) => log::info(format!("catalog: button follows the Mods button's fade instead: {e}")),
+    }
+    follow_mods_fade(list);
     log::info(format!("catalog: title list after: {}", list_layout(list)));
     // The window: the About window, larger, without its credits.
     // A window learns where its content sits when open as it wakes (on cloning) and parks it
@@ -129,12 +135,78 @@ unsafe fn build(ui: *mut Object, list: *mut Object) -> R<()> {
     unity::callv(about_content, "set_anchoredPosition", &mut [parked_again.as_mut_ptr() as _])?;
     // Its size stays: the window grows from one edge, and everything inside is placed around its centre.
     let window = window?;
-    let credits = find(window, "Content/VList/Credits");
-    if !credits.is_null() {
-        destroy(credits)?;
+    // The credits list, and (since the Steam release) the box that searches it.
+    for part in ["Content/VList/Credits", "Content/VList/Search"] {
+        let o = find(window, part);
+        if !o.is_null() {
+            destroy(o)?;
+        }
     }
     log::info("catalog: added to the title screen");
     Ok(())
+}
+
+/// One entry of the title's fade-in list: a button, its CanvasGroup and a per-button value.
+#[repr(C)]
+#[derive(Clone, Copy)]
+struct TitleTween {
+    rect: *mut Object,
+    group: *mut Object,
+    value: f32,
+}
+
+/// Since the Steam release the title fades its buttons in through their CanvasGroups, from a list
+/// it builds once. A clone made while the title is hidden keeps alpha 0 and isn't in that list, so
+/// it would never appear. Put it in the list right after Mods, with Mods' value. Returns the count.
+unsafe fn join_title_tweens(menu: *mut Object, mods: *mut Object, button: *mut Object) -> R<usize> {
+    const LIST: &str = "System.Collections.Generic.List<System.ValueTuple<UnityEngine.RectTransform,UnityEngine.CanvasGroup,System.Single>>";
+    let a = il2cpp::api();
+    let main = component(menu, "MainMenu")?;
+    let f = crate::modmenu::field_by_type(main, LIST)?;
+    let mut list: *mut Object = null_mut();
+    (a.field_get_value)(main, f, &mut list as *mut _ as _);
+    if list.is_null() {
+        return Err("no fade-in list".into());
+    }
+    let items: *mut Object = unity::field_val(list, "_items")?;
+    let size: i32 = unity::field_val(list, "_size")?;
+    if items.is_null() || (a.class_value_size)((a.class_get_element_class)((a.object_get_class)(items)), null_mut()) as usize != std::mem::size_of::<TitleTween>() {
+        return Err("fade-in list has an unexpected layout".into());
+    }
+    let entries = std::slice::from_raw_parts(il2cpp::array_data::<TitleTween>(items), size.max(0) as usize);
+    if entries.iter().any(|e| e.rect == button) {
+        return Ok(entries.len());
+    }
+    let at = entries.iter().position(|e| e.rect == mods).ok_or("Mods button isn't in the fade-in list")?;
+    let mut ours = TitleTween { rect: button, group: component(button, "CanvasGroup")?, value: entries[at].value };
+    let insert = il2cpp::method((a.object_get_class)(list), "Insert", 2).ok_or("List.Insert missing")?;
+    let mut index = at as i32 + 1;
+    il2cpp::invoke(insert, list as *mut c_void, &mut [&mut index as *mut i32 as _, &mut ours as *mut TitleTween as _])?;
+    Ok(size as usize + 1)
+}
+
+/// Gives the Catalog button the Mods button's current fade (CanvasGroup alpha). Cheap; called on
+/// every check so the button shows even if the game's fade-in list could not take it.
+unsafe fn follow_mods_fade(list: *mut Object) {
+    let (Ok(theirs), Ok(ours)) = (component(find(list, "ModsButton"), "CanvasGroup"), component(find(list, BUTTON), "CanvasGroup")) else { return };
+    let (Ok(want), Ok(have)) = (unity::call_unbox::<f32>(theirs, "get_alpha"), unity::call_unbox::<f32>(ours, "get_alpha")) else { return };
+    if (want - have).abs() > 0.001 {
+        let mut want = want;
+        let _ = unity::callv(ours, "set_alpha", &mut [&mut want as *mut f32 as _]);
+    }
+}
+
+/// The title screen's plain info window, which the catalog window is cloned from and opened like:
+/// Credits since the Steam release, About in the playtest builds.
+unsafe fn info_window(menu: *mut Object) -> *mut Object {
+    let credits = find(menu, "CreditsMenu");
+    if credits.is_null() { find(menu, "AboutMenu") } else { credits }
+}
+
+/// The title button that opens [`info_window`].
+unsafe fn info_button(list: *mut Object) -> *mut Object {
+    let credits = find(list, "CreditsButton");
+    if credits.is_null() { find(list, "AboutButton") } else { credits }
 }
 
 /// Height and pitch of `n` title buttons filling `top`..`bottom` with a 16-unit gap.
@@ -174,13 +246,20 @@ unsafe fn open() -> R<()> {
         return Err("window not built".into());
     }
     PAGE.store(0, Ordering::Relaxed);
+    // No catalog yet (first launch, or the startup check failed): fetch it now instead of showing
+    // "couldn't be loaded" until the player finds Check for updates. The window refills when it lands.
+    let root = crate::game_dir();
+    let snap = jibbers_distribution::manager::snapshot(&root);
+    if snap.catalog.is_none() && !snap.busy {
+        jibbers_distribution::manager::check(&root);
+    }
     fill(find(window, "Content"))?;
     // Open it exactly as the main menu opens About: point the main menu's About window field at
     // ours for the length of the About button's own click handler, then put it back.
     let main = component(find(ui, "MainMenu"), "MainMenu")?;
-    let about = component(find(ui, "MainMenu/AboutMenu"), "SimpleWindow")?;
+    let about = component(info_window(find(ui, "MainMenu")), "SimpleWindow")?;
     let ours = component(window, "SimpleWindow")?;
-    let about_button = component(find(ui, "MainMenu/Content/VList/AboutButton"), "Button")?;
+    let about_button = component(info_button(find(ui, "MainMenu/Content/VList")), "Button")?;
     let a = crate::il2cpp::api();
     let mut slot = None;
     let mut k = (a.object_get_class)(main);
@@ -315,7 +394,11 @@ unsafe fn fill(content: *mut Object) -> R<()> {
     let shown: Vec<(String, String)> = cards.into_iter().skip(page * PER_PAGE).take(PER_PAGE).collect();
     *CARDS.lock().unwrap() = shown.iter().map(|(id, _)| id.clone()).collect();
     if shown.is_empty() {
-        let why = if snap.catalog.is_none() { "The mod catalog couldn't be loaded. Check for updates to try again." } else { "No mods in the catalog yet." };
+        let why = match (&snap.catalog, snap.busy) {
+            (None, true) => "Loading the mod catalog...",
+            (None, false) => "The mod catalog couldn't be loaded. Check for updates to try again.",
+            _ => "No mods in the catalog yet.",
+        };
         text(template, content, "Mod_Empty", why, [0.0, 0.0], [1200.0, 80.0], 30.0, 514)?;
     }
     for (i, (_, label)) in shown.iter().enumerate() {
@@ -585,17 +668,21 @@ pub(crate) fn cards(packages: &[&Package], ctx: &Context, sort: usize) -> Vec<(S
     list.into_iter()
         .map(|p| {
             let state = match state(p, ctx) {
-                State::Unofficial => "<color=#8A5A00>Unofficial copy installed</color></b>  -  click to replace<b>",
-                State::Replacing => "<color=#1D4F86>Replaced with official on next launch</color>",
-                State::UpdateAvailable => "<color=#8A5A00>Update available</color></b>  -  click to update<b>",
-                State::Updating => "<color=#1D4F86>Updates on next launch</color>",
-                State::Installed => "<color=#1E6B34>Installed</color>",
-                State::Removing => "<color=#9B2C2C>Removed on next launch</color>",
-                State::Installing => "<color=#1D4F86>Installs on next launch</color>",
-                State::Get => "<color=#3D4B52>Get</color>",
+                State::Unofficial => "Unofficial copy installed</b>  -  click to replace<b>",
+                State::Replacing => "Replaced with official on next launch",
+                State::UpdateAvailable => "Update available</b>  -  click to update<b>",
+                State::Updating => "Updates on next launch",
+                State::Installed => "Installed",
+                State::Removing => "Removed on next launch",
+                State::Installing => "Installs on next launch",
+                State::Get => "Get",
             };
+            // No fixed colours: a card's label is light on the idle (dark) button and dark on the
+            // selected (orange) one, so secondary lines are the label's own colour, dimmed.
             let label = format!(
-                "<size=125%><b>{}</b></size>  <color=#4A5A62>v{}</color>\n<size=90%><color=#2A363C>{}</color></size>\n<size=88%><b>{state}</b>   <color=#4A5A62>{}</color></size>",
+                "<size=125%><b>{}</b></size>  <alpha=#99>v{}<alpha=#FF>
+<size=90%><alpha=#CC>{}<alpha=#FF></size>
+<size=88%><b>{state}</b>   <alpha=#99>{}<alpha=#FF></size>",
                 p.name, p.version, short(&p.description, 100), size_text(size(p))
             );
             (p.id.clone(), label)

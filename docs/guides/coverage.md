@@ -11,7 +11,7 @@ do it in C#.
 | | load an asset bundle, spawn a prefab | `AssetBundles.Load(path)`, `.Instantiate("Prefab", parent)`, `Dispose()` |
 | | shader globals, render settings | `Unity.CallStatic(Unity.Class("UnityEngine.Shader"), "SetGlobalFloat", ...)`, `Il2Cpp.ICall` for stripped setters |
 | | renderers of every rider | `Unity.GetComponentsInChildren(rider.Ptr, Unity.Class("UnityEngine.Renderer"))` |
-| **Reshred** | record and restore physics state each step | `Game.Physics.Scene.FixedUpdateMethod.Before(...)`; MuJoCo's `mj_getState`/`mj_setState` via `[DllImport("pcore.dll")]` |
+| **Reshred** | record and restore physics state each step | `Game.Physics.Scene.FixedUpdateMethod.Before(...)`; MuJoCo's `mj_getState`/`mj_setState` via `GameNativeLibrary.TryLoad("mujoco")` |
 | | the replay recorder and its clip | `Game.Replay.Recorder.Instance`, `.Clip`, `Game.Replay.Clip` |
 | | rider state fields | `Game.Player.Ragdoll` + `.Raw` (every field) |
 | | read and disable controller bindings | `Input.Action`, `Input.Axis`, `Input.ActionNames`; Rewired through `Unity.CallStatic` / raw bindings |
@@ -43,7 +43,7 @@ Gameplay, state and parameter calculations are tested without running the game.
 | Project | Mod | Tests | Notes |
 | --- | --- | --- | --- |
 | `mods/cs/Atmosphere` | Atmosphere | cloud bank, presets, merge, fog slider, Mods-tab layout | needs `jibbers_atmosphere.bundle` beside `Jibbers.exe` |
-| `mods/cs/Reshred` | Rewind | scrub, capacity, Rewired reservation | MuJoCo state through `pcore.dll` |
+| `mods/cs/Reshred` | Rewind | scrub, capacity, Rewired reservation | MuJoCo state through `mujoco.dll` |
 | `mods/cs/FPV` | FPV | math, sound synthesis, flight model (Acro/Angle/Cine, collisions, follow), input ramps and deadzone, OSD, bundled clips match the synth | needs `jibbers_fpv.bundle` in `JibbersMods` |
 
 The source and binary packages include only FPV, Atmosphere and Rewind. The other mod folders
