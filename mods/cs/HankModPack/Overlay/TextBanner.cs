@@ -35,9 +35,9 @@ internal sealed unsafe class TextBanner : IDisposable
         var tmp = Unity.Class("TMPro.TMP_Text");
         try
         {
-            foreach (var z in Jibbers.Interop.Game.blo.Live())
+            foreach (var z in Jibbers.Interop.Game.buf.Live())
             {
-                var container = z.bbvr.Ptr;
+                var container = z.bibl.Ptr;
                 if (container == 0 || Unity.IsNull(container)) continue;
                 foreach (var t in Unity.GetComponentsInChildren(container, tmp, true))
                 {

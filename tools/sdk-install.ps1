@@ -1,6 +1,6 @@
 # Installs the Jibbers mod loader and the SDK runtime into the game folder.
-#   .\install.ps1                      finds the Steam install of Jibbers Playtest
-#   .\install.ps1 -GameDir "D:\Games\Jibbers Playtest"
+#   .\install.ps1                      finds the Steam install of Jibbers
+#   .\install.ps1 -GameDir "D:\Games\Jibbers"
 # Close the game first. An existing version.dll is kept as version.dll.bak.
 [CmdletBinding()]
 param([string]$GameDir)
@@ -10,8 +10,8 @@ $bin = Join-Path $PSScriptRoot 'bin'
 
 if (-not $GameDir) {
     $candidates = @(
-        'C:\Program Files (x86)\Steam\steamapps\common\Jibbers Playtest',
-        'C:\Program Files\Steam\steamapps\common\Jibbers Playtest'
+        'C:\Program Files (x86)\Steam\steamapps\common\Jibbers',
+        'C:\Program Files\Steam\steamapps\common\Jibbers'
     )
     $GameDir = $candidates | Where-Object { Test-Path -LiteralPath (Join-Path $_ 'Jibbers.exe') } | Select-Object -First 1
 }

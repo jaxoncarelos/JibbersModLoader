@@ -5,7 +5,7 @@ Extract this mod ZIP into a separate folder, then run its installer:
 
   powershell -ExecutionPolicy Bypass -File .\install.ps1
 
-For a different game location, add -GameDir "D:\Games\Jibbers Playtest".
+For a different game location, add -GameDir "D:\Games\Jibbers".
 The installer backs up matching native/old managed DLLs, installs the C# mods,
 keeps their public update subscriptions, and adopts the copied bundles for future updates.
 Settings, unrelated local mods and your automatic-update preference stay unchanged.

@@ -153,7 +153,7 @@ public sealed class JoinSpawnMod : HankModPack.PackPart
 
     // Le vrai appel de placement du skieur (position, rotation, vitesse optionnelle) : on y impose la vitesse et le cap.
     [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
-    delegate void PlaceFn(nint self, nint position, nint rotation, nint velocity, byte flag, nint methodInfo);
+    delegate void PlaceFn(nint self, nint position, nint rotation, nint velocity, int flag, nint methodInfo);
     Detour<PlaceFn>? placeDetour;
     Vector3 overrideVelocity;
     float? overrideYaw;
@@ -218,7 +218,7 @@ public sealed class JoinSpawnMod : HankModPack.PackPart
         spawnDetour.Enable();
         try
         {
-            placeDetour = Jibbers.Interop.Game.RagdollSpawner.eub_Method.Detour<PlaceFn>(Place);
+            placeDetour = Jibbers.Interop.Game.RagdollSpawner.fte_Method.Detour<PlaceFn>(Place);
             placeDetour.Enable();
         }
         catch (Exception e) { Log("placement du skieur non intercepté : " + e.Message); }
@@ -226,7 +226,7 @@ public sealed class JoinSpawnMod : HankModPack.PackPart
 
     // ===================== Spawn =====================
 
-    unsafe void Place(nint self, nint position, nint rotation, nint velocity, byte flag, nint methodInfo)
+    unsafe void Place(nint self, nint position, nint rotation, nint velocity, int flag, nint methodInfo)
     {
         try
         {

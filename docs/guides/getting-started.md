@@ -5,7 +5,7 @@ mod loader runs it inside the game, with its own section in **Options > Mods**.
 
 ## What you need
 
-- **Windows**, the game (Steam: *Jibbers Playtest*), and the **.NET 8 SDK** ([download](https://dotnet.microsoft.com/download/dotnet/8.0)).
+- **Windows**, the game (Steam: *Jibbers*), and the **.NET 8 SDK** ([download](https://dotnet.microsoft.com/download/dotnet/8.0)).
 - The **Jibbers mod loader and C# SDK** installed in the game folder:
   - `version.dll` next to `Jibbers.exe` (the loader)
   - `JibbersMods\jibbers_dotnet.dll` (starts .NET inside the game)

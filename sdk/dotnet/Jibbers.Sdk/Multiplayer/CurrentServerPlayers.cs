@@ -12,7 +12,7 @@ internal static unsafe class CurrentServerPlayers
 {
     static readonly SceneObjectCache<NetPlayers> manager = new(() =>
     {
-        var current = NetPlayers.xig;
+        var current = NetPlayers.bckb;
         if (!current.IsNull && !Unity.IsNull(current.Ptr)) return current;
         foreach (var candidate in NetPlayers.Live()) if (!candidate.IsDead()) return candidate;
         return null;
@@ -26,12 +26,12 @@ internal static unsafe class CurrentServerPlayers
     {
         RosterCount = 0;
         if (manager.Get() is not { } current) return ServerRoster.Empty;
-        // xii: client id -> player, xij: client id -> account details (rq, sent by the server).
+        // bckd: client id -> player, bcke: client id -> account details (wi, sent by the server).
         var ids = new SortedSet<int>();
-        Keys(current.xii, ids);
-        Keys(current.xij, ids);
+        Keys(current.bckd, ids);
+        Keys(current.bcke, ids);
         if (ids.Count is 0 or > 256) return ServerRoster.Empty;
-        var details = current.xij;
+        var details = current.bcke;
         var detailType = details == 0 ? default : Il2Cpp.ClassOf(details);
         var get = detailType.IsNull ? default : detailType.Method("get_Item", 1);
         var contains = detailType.IsNull ? default : detailType.Method("ContainsKey", 1);
@@ -42,8 +42,8 @@ internal static unsafe class CurrentServerPlayers
             string? name = null;
             if (!contains.IsNull && contains.Invoke<bool>(details, (nint)(&id)))
             {
-                var detail = new rq(get.Invoke(details, (nint)(&id)));
-                if (!detail.IsNull) name = detail.xaw; // the name the server gave this player
+                var detail = new wi(get.Invoke(details, (nint)(&id)));
+                if (!detail.IsNull) name = detail.bccs; // the name the server gave this player
             }
             if (string.IsNullOrWhiteSpace(name)) name = current.Name(id);
             if (!string.IsNullOrWhiteSpace(name)) players.Add(new(id, name));

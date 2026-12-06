@@ -40,12 +40,12 @@ internal static class GameServer
     {
         var k = Manager();
         if (k.IsNull) return ServerInfo.None;
-        var network = NetManager.wxg_Field.GetObject(k.Ptr);
+        var network = NetManager.bbzb_Field.GetObject(k.Ptr);
         if (network == 0 || Unity.IsNull(network)) return ServerInfo.None;
         var type = Il2Cpp.ClassOf(network);
         var hosting = Flag(type, network, "get_IsServerStarted");
         var client = Flag(type, network, "get_IsClientStarted");
-        var auth = k.wxh;
+        var auth = k.bbzd;
         if (!hosting)
         {
             if (!client) return new ServerInfo(false, false, 0, "");
@@ -67,7 +67,7 @@ internal static class GameServer
     {
         var k = Manager();
         if (k.IsNull) return -1;
-        var network = NetManager.wxg_Field.GetObject(k.Ptr);
+        var network = NetManager.bbzb_Field.GetObject(k.Ptr);
         if (network == 0 || Unity.IsNull(network)) return -1;
         var clients = Get(network, "get_ClientManager");
         var connection = clients == 0 ? 0 : Get(clients, "get_Connection");
@@ -106,7 +106,7 @@ internal static class GameServer
     {
         foreach (var placer in ObjectPlacer.Class.Live())
             if (placer != 0 && !Unity.IsNull(placer))
-                new ObjectPlacer(placer).cml();
+                new ObjectPlacer(placer).cxz();
     }
 
     static bool Flag(Il2CppClass type, nint obj, string getter)

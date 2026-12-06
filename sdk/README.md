@@ -1,6 +1,6 @@
 # Jibbers Mod SDK
 
-Write mods for Jibbers Playtest in **C#**. A mod is a .NET class library; the mod loader starts .NET
+Write mods for Jibbers in **C#**. A mod is a .NET class library; the mod loader starts .NET
 inside the game and runs it, with its own section in **Options > Mods**, saved settings, the game's
 events, typed access to every game class, hooks and detours, input, and raw IL2CPP/Unity access.
 Unofficial; not affiliated with the game's developer.

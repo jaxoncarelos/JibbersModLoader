@@ -1,6 +1,6 @@
 """Compares two compiled game models array by array, then steps both and compares the motion."""
 import ctypes as C, sys, numpy as np
-P = C.CDLL(r"C:\Program Files (x86)\Steam\steamapps\common\Jibbers Playtest\Jibbers_Data\Plugins\x86_64\pcore.dll")
+P = C.CDLL(r"C:\Program Files (x86)\Steam\steamapps\common\Jibbers\Jibbers_Data\Plugins\x86_64\mujoco.dll")
 P.mj_versionString.restype = C.c_char_p
 assert P.mj_versionString() == b"3.3.6", "This model-layout probe supports MuJoCo 3.3.6 only"
 P.mj_loadModel.restype = C.c_void_p; P.mj_loadModel.argtypes = [C.c_char_p, C.c_void_p]

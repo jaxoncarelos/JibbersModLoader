@@ -350,7 +350,7 @@
         "float_listeners": {"field": {"type": "System.Collections.Generic.Dictionary<System.String,System.Collections.Generic.List<System.ValueTuple<System.Object,System.Action<System.Single>>>>", "static": true}},
         "ints": {"field": {"type": "System.Collections.Generic.Dictionary<System.String,System.Int32>", "static": true}},
         "int_listeners": {"field": {"type": "System.Collections.Generic.Dictionary<System.String,System.Collections.Generic.List<System.ValueTuple<System.Object,System.Action<System.Int32>>>>", "static": true}},
-        "strings": {"field": {"type": "System.Collections.Generic.Dictionary<System.String,System.String>", "static": true}},
+        "strings": {"field": {"type": "System.Collections.Generic.Dictionary<System.String,System.String>", "static": true, "nth": 0}},
         "string_listeners": {"field": {"type": "System.Collections.Generic.Dictionary<System.String,System.Collections.Generic.List<System.ValueTuple<System.Object,System.Action<System.String>>>>", "static": true}}
       }
     },

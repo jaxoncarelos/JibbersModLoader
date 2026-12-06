@@ -1,5 +1,5 @@
 [CmdletBinding()]
-param([string]$GameDir = 'C:\Program Files (x86)\Steam\steamapps\common\Jibbers Playtest')
+param([string]$GameDir = 'C:\Program Files (x86)\Steam\steamapps\common\Jibbers')
 $ErrorActionPreference = 'Stop'
 $gameRoot = (Resolve-Path -LiteralPath $GameDir).Path
 if (-not (Test-Path -LiteralPath (Join-Path $gameRoot 'Jibbers.exe'))) { throw 'Select the folder containing Jibbers.exe with -GameDir.' }
