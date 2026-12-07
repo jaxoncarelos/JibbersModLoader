@@ -123,6 +123,36 @@
       "description": "First person through the rider's eyes: looks down your line, at the end of rails and at the landing through spins and flips. F8 toggles it.",
       "legacy": false,
       "assets": []
+    },
+    {
+      "folder": "PhoneCamera",
+      "modId": "phone_camera",
+      "authors": ["scotttucker1599"],
+      "id": "jibbers_phone_camera",
+      "name": "Phone Camera",
+      "description": "Film your mates through your phone: follow cam, zoom, selfie, portrait, first person, motion blur and MP4 clips.",
+      "legacy": false,
+      "assets": []
+    },
+    {
+      "folder": "Spotify",
+      "modId": "spotify",
+      "authors": ["scotttucker1599"],
+      "id": "jibbers_spotify",
+      "name": "Spotify",
+      "description": "See and control what is playing in Spotify: a spinning record with album art, skip/seek/shuffle, and a mini Spotify app on the phone. No login.",
+      "legacy": false,
+      "assets": []
+    },
+    {
+      "folder": "Snowcat",
+      "modId": "snowcat",
+      "authors": ["scotttucker1599"],
+      "id": "jibbers_snowcat",
+      "name": "Snowcat",
+      "description": "Drive a snowcat: blade that raises, lowers, angles and tilts to push snow.",
+      "legacy": false,
+      "assets": []
     }
   ]
 }
