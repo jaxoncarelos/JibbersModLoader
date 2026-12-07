@@ -1,16 +1,16 @@
 {
   "builds": [
     {
-      "assemblySize": 122208768,
-      "headerHash": "e2f68800e71811d0",
-      "label": "Jibbers Playtest, Steam build 26688799 (GameAssembly 122208768 B)",
-      "note": "Validated in game 2026-11-15 with the unsigned candidate: startup, title catalog, Options Mods tab, Alpine Vision, Rewind, Slow Motion, Rumble, Render Distance, Slvsh, Play Together and Party load; Async Content stands down (the game imports session content on its own workers).",
-      "peTimestamp": 1794775102,
+      "assemblySize": 146154496,
+      "headerHash": "bbc976cc03b8365f",
+      "label": "Jibbers (Steam release, app 4314170), Steam build 27185920",
+      "note": "Validated in game 2026-12-06 with the unsigned candidate: startup, title Catalog (opens, fetches, installs state), Options Mods tab, and all catalog mods plus Snowcat, Spotify, Phone Camera and Hank Mod Pack 1.52.9 load. The playtest app (4397910, build 26688799) is no longer supported by these bindings.",
+      "peTimestamp": 1796494215,
       "unity": "6000.3.12f1 (fca03ac9b0d5)",
-      "validated": "2026-11-16"
+      "validated": "2026-12-07"
     }
   ],
-  "generated": "2026-11-16T00:09:12Z",
+  "generated": "2026-12-07T01:11:50Z",
   "schema": 1,
   "sdkVersion": "0.0.0"
 }
