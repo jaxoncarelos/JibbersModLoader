@@ -12,7 +12,7 @@ internal static unsafe class CurrentServerPlayers
 {
     static readonly SceneObjectCache<NetPlayers> manager = new(() =>
     {
-        var current = NetPlayers.bckb;
+        var current = NetPlayers.bckc;
         if (!current.IsNull && !Unity.IsNull(current.Ptr)) return current;
         foreach (var candidate in NetPlayers.Live()) if (!candidate.IsDead()) return candidate;
         return null;
@@ -28,10 +28,10 @@ internal static unsafe class CurrentServerPlayers
         if (manager.Get() is not { } current) return ServerRoster.Empty;
         // bckd: client id -> player, bcke: client id -> account details (wi, sent by the server).
         var ids = new SortedSet<int>();
-        Keys(current.bckd, ids);
         Keys(current.bcke, ids);
+        Keys(current.bckf, ids);
         if (ids.Count is 0 or > 256) return ServerRoster.Empty;
-        var details = current.bcke;
+        var details = current.bckf;
         var detailType = details == 0 ? default : Il2Cpp.ClassOf(details);
         var get = detailType.IsNull ? default : detailType.Method("get_Item", 1);
         var contains = detailType.IsNull ? default : detailType.Method("ContainsKey", 1);
@@ -43,7 +43,7 @@ internal static unsafe class CurrentServerPlayers
             if (!contains.IsNull && contains.Invoke<bool>(details, (nint)(&id)))
             {
                 var detail = new wi(get.Invoke(details, (nint)(&id)));
-                if (!detail.IsNull) name = detail.bccs; // the name the server gave this player
+                if (!detail.IsNull) name = detail.bcct; // the name the server gave this player
             }
             if (string.IsNullOrWhiteSpace(name)) name = current.Name(id);
             if (!string.IsNullOrWhiteSpace(name)) players.Add(new(id, name));

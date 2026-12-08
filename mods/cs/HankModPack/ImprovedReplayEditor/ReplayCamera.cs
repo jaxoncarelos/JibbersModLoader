@@ -503,7 +503,7 @@ public sealed unsafe class ReplayCameraMod : PackPart
                     lastTsProbe = nowP; tsProbeLogs++;
                     var rec = Recorder.Instance.Raw;
                     Log($"replay camera: TS probe: key {kts:0.###}, Time.timeScale {GetTimeScale():0.###}, playhead {rec.playbackTime:0.000}s, camera '{activeMode}', "
-                        + $"rec f[pxq {rec.zwu:0.###} pyj {rec.zxp:0.###} pyo {rec.zxu:0.###}] i[pxc {rec.zvj} pxd {rec.zvk} pxm {rec.zwm} pyp {rec.zxv}] b[pxv {rec.zwz} pxw {rec.zxb} pyi {rec.zxo} pyn {rec.zxt} pyq {rec.zxw} pyr {rec.zxx}]");
+                        + $"rec f[pxq {rec.zwv:0.###} pyj {rec.zxq:0.###} pyo {rec.zxv:0.###}] i[pxc {rec.zvk} pxd {rec.zvl} pxm {rec.zwn} pyp {rec.zxw}] b[pxv {rec.zxa} pxw {rec.zxc} pyi {rec.zxp} pyn {rec.zxu} pyq {rec.zxx} pyr {rec.zxy}]");
                 }
             }
             catch (Exception e) { LogOnce("ts-probe", e); }

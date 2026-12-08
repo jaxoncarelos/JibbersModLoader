@@ -1,16 +1,16 @@
 {
   "builds": [
     {
-      "assemblySize": 146154496,
-      "headerHash": "bbc976cc03b8365f",
-      "label": "Jibbers (Steam release, app 4314170), Steam build 27185920",
-      "note": "Validated in game 2026-12-06 with the unsigned candidate: startup, title Catalog (opens, fetches, installs state), Options Mods tab, and all catalog mods plus Snowcat, Spotify, Phone Camera and Hank Mod Pack 1.52.9 load. The playtest app (4397910, build 26688799) is no longer supported by these bindings.",
-      "peTimestamp": 1796494215,
+      "assemblySize": 145917440,
+      "headerHash": "bfc288c9f973552b",
+      "label": "Jibbers (Steam release, app 4314170), Steam build 27195833",
+      "note": "Steam update of 2026-12-07. Bindings regenerated (66/66 SDK symbols, every ordinal cross-checked against the build-to-build symbol map); 157 raw interop references in the SDK and mods remapped. Build 27185920 is no longer supported by these bindings.",
+      "peTimestamp": 1796609262,
       "unity": "6000.3.12f1 (fca03ac9b0d5)",
-      "validated": "2026-12-07"
+      "validated": "2026-12-08"
     }
   ],
-  "generated": "2026-12-07T01:11:50Z",
+  "generated": "2026-12-08T00:52:22Z",
   "schema": 1,
   "sdkVersion": "0.0.0"
 }
