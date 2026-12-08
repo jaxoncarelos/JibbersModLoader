@@ -525,7 +525,7 @@ public sealed class RickBackflipMod : HankModPack.PackPart
             try
             {
                 if (Unity.IsNull(list)) continue;
-                var rect = new Jibbers.Interop.Game.buf(list).bibl.Ptr;
+                var rect = new Jibbers.Interop.Game.buf(list).bibm.Ptr;
                 if (rect == 0 || Unity.IsNull(rect)) continue;
                 originalTricks.Hide(rect);
             }

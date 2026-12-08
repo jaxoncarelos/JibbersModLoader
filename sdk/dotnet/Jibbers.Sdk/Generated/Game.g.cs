@@ -38,7 +38,7 @@ namespace Jibbers.Sdk.Game.Env
             __m0.Invoke(Ptr);
         }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f1 = new("env.manager.beautify");
-        /// <summary>Field beautify (`bain: Beautify.Universal.Beautify`). (no C# mirror for this type: use the field reference).</summary>
+        /// <summary>Field beautify (`baio: Beautify.Universal.Beautify`). (no C# mirror for this type: use the field reference).</summary>
         public static global::Jibbers.Sdk.Interop.Il2CppField Beautify_Field => __f1.Field;
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f2 = new("env.manager.ambient_saturation");
         /// <summary>Field ambient_saturation (`ambientSaturation: System.Single`).</summary>
@@ -162,10 +162,10 @@ namespace Jibbers.Sdk.Game.Map
         /// <summary>The same object through the raw binding (every real member).</summary>
         public global::Jibbers.Interop.Game.MapRuntimeImporter Raw => new(Ptr);
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f0 = new("map.importer.instance");
-        /// <summary>Field instance (`&lt;vlb&gt;k__BackingField: MapRuntimeImporter`).</summary>
+        /// <summary>Field instance (`&lt;vlc&gt;k__BackingField: MapRuntimeImporter`).</summary>
         public static global::Jibbers.Sdk.Game.Map.Importer Instance { get => new(__f0.GetObject(0)); set => __f0.SetObject(0, value.Ptr); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f1 = new("map.importer.terrains");
-        /// <summary>Field terrains (`vle: UnityEngine.Terrain[]`).</summary>
+        /// <summary>Field terrains (`vlf: UnityEngine.Terrain[]`).</summary>
         public nint Terrains { get => __f1.GetObject(Ptr); set => __f1.SetObject(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.MethodRef __m2 = new("map.importer.import");
         /// <summary>The method reference of Import: pre-hook it (<c>.Before</c>) or detour it (<c>.Detour</c>).</summary>
@@ -290,16 +290,16 @@ namespace Jibbers.Sdk.Game.Player
         /// <summary>The same object through the raw binding (every real member).</summary>
         public global::Jibbers.Interop.Game.RagdollSpawner Raw => new(Ptr);
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f0 = new("player.ragdoll_spawner.rider");
-        /// <summary>Field rider (`yqy: RagdollController`).</summary>
+        /// <summary>Field rider (`yqz: RagdollController`).</summary>
         public global::Jibbers.Sdk.Game.Player.Ragdoll Rider { get => new(__f0.GetObject(Ptr)); set => __f0.SetObject(Ptr, value.Ptr); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f1 = new("player.ragdoll_spawner.camera");
-        /// <summary>Field camera (`yqz: FollowCam`).</summary>
+        /// <summary>Field camera (`yra: FollowCam`).</summary>
         public global::Jibbers.Sdk.Game.Camera.Follow Camera { get => new(__f1.GetObject(Ptr)); set => __f1.SetObject(Ptr, value.Ptr); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f2 = new("player.ragdoll_spawner.spawn_points");
-        /// <summary>Field spawn_points (`yqt: Jibbers.MapTools.SpawnPointData[]`).</summary>
+        /// <summary>Field spawn_points (`yqu: Jibbers.MapTools.SpawnPointData[]`).</summary>
         public nint SpawnPoints { get => __f2.GetObject(Ptr); set => __f2.SetObject(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f3 = new("player.ragdoll_spawner.custom_spawn");
-        /// <summary>Field custom_spawn (`yrd: Jibbers.MapTools.SpawnPointData`).</summary>
+        /// <summary>Field custom_spawn (`yre: Jibbers.MapTools.SpawnPointData`).</summary>
         public global::Jibbers.Sdk.Game.Map.SpawnPoint CustomSpawn { get => new(__f3.GetObject(Ptr)); set => __f3.SetObject(Ptr, value.Ptr); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f4 = new("player.ragdoll_spawner.can_change_spawn");
         /// <summary>Field can_change_spawn (`canChangeSpawn: System.Boolean`).</summary>
@@ -401,13 +401,13 @@ namespace Jibbers.Sdk.Game.Replay
         /// <summary>The same object through the raw binding (every real member).</summary>
         public global::Jibbers.Interop.Game.Recorder Raw => new(Ptr);
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f0 = new("replay.recorder.instance");
-        /// <summary>Field instance (`&lt;zud&gt;k__BackingField: Recorder`).</summary>
+        /// <summary>Field instance (`&lt;zue&gt;k__BackingField: Recorder`).</summary>
         public static global::Jibbers.Sdk.Game.Replay.Recorder Instance { get => new(__f0.GetObject(0)); set => __f0.SetObject(0, value.Ptr); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f1 = new("replay.recorder.ragdoll");
-        /// <summary>Field ragdoll (`zwv: RagdollController`).</summary>
+        /// <summary>Field ragdoll (`zww: RagdollController`).</summary>
         public global::Jibbers.Sdk.Game.Player.Ragdoll Ragdoll { get => new(__f1.GetObject(Ptr)); set => __f1.SetObject(Ptr, value.Ptr); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f2 = new("replay.recorder.clip");
-        /// <summary>Field clip (`zwy: bao`).</summary>
+        /// <summary>Field clip (`zwz: bao`).</summary>
         public global::Jibbers.Sdk.Game.Replay.Clip Clip { get => new(__f2.GetObject(Ptr)); set => __f2.SetObject(Ptr, value.Ptr); }
     }
 
@@ -456,7 +456,7 @@ namespace Jibbers.Sdk.Game.Camera
             __m0.Invoke(Ptr);
         }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f1 = new("camera.follow.mode");
-        /// <summary>Field mode (`zlu: FollowCam.CamState`).</summary>
+        /// <summary>Field mode (`zlv: FollowCam.CamState`).</summary>
         public int Mode { get => __f1.Get<int>(Ptr); set => __f1.Set(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f2 = new("camera.follow.target");
         /// <summary>Field target (`target: UnityEngine.Transform`).</summary>
@@ -531,18 +531,18 @@ namespace Jibbers.Sdk.Game.Ui
         /// <summary>The same object through the raw binding (every real member).</summary>
         public global::Jibbers.Interop.Game.TabMenu Raw => new(Ptr);
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f0 = new("ui.tab_menu.buttons");
-        /// <summary>Field buttons (`bedz: Button[]`).</summary>
+        /// <summary>Field buttons (`beea: Button[]`).</summary>
         public nint Buttons { get => __f0.GetObject(Ptr); set => __f0.SetObject(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f1 = new("ui.tab_menu.pages");
-        /// <summary>Field pages (`beea: System.ValueTuple&lt;UnityEngine.RectTransform,NavigatableMenu&gt;[]`).</summary>
+        /// <summary>Field pages (`beeb: System.ValueTuple&lt;UnityEngine.RectTransform,NavigatableMenu&gt;[]`).</summary>
         public nint Pages { get => __f1.GetObject(Ptr); set => __f1.SetObject(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f2 = new("ui.tab_menu.current");
-        /// <summary>Field current (`beeb: System.Int32`).</summary>
+        /// <summary>Field current (`beec: System.Int32`).</summary>
         public int Current { get => __f2.Get<int>(Ptr); set => __f2.Set(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.MethodRef __m3 = new("ui.tab_menu.switch_to");
         /// <summary>The method reference of SwitchTo: pre-hook it (<c>.Before</c>) or detour it (<c>.Detour</c>).</summary>
         public static global::Jibbers.Sdk.Symbols.MethodRef SwitchToMethod => __m3;
-        /// <summary>Calls switch_to (`lvy(System.Int32, System.Boolean, System.Boolean) -&gt; System.Void`).</summary>
+        /// <summary>Calls switch_to (`lvz(System.Int32, System.Boolean, System.Boolean) -&gt; System.Void`).</summary>
         /// <param name="a"><c>System.Int32</c></param>
         /// <param name="b"><c>System.Boolean</c></param>
         /// <param name="c"><c>System.Boolean</c></param>
@@ -578,13 +578,13 @@ namespace Jibbers.Sdk.Game.Ui
         /// <summary>The same object through the raw binding (every real member).</summary>
         public global::Jibbers.Interop.Game.UIBehaviour Raw => new(Ptr);
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f0 = new("ui.behaviour.interactable");
-        /// <summary>Field interactable (`&lt;bidd&gt;k__BackingField: System.Boolean`).</summary>
+        /// <summary>Field interactable (`&lt;bide&gt;k__BackingField: System.Boolean`).</summary>
         public bool Interactable { get => __f0.Get<bool>(Ptr); set => __f0.Set(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f1 = new("ui.behaviour.rect");
-        /// <summary>Field rect (`&lt;bide&gt;k__BackingField: UnityEngine.RectTransform`).</summary>
+        /// <summary>Field rect (`&lt;bidf&gt;k__BackingField: UnityEngine.RectTransform`).</summary>
         public global::Jibbers.Interop.UnityEngine.RectTransform Rect { get => new(__f1.GetObject(Ptr)); set => __f1.SetObject(Ptr, value.Ptr); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f2 = new("ui.behaviour.menu");
-        /// <summary>Field menu (`&lt;bidg&gt;k__BackingField: NavigatableMenu`).</summary>
+        /// <summary>Field menu (`&lt;bidh&gt;k__BackingField: NavigatableMenu`).</summary>
         public global::Jibbers.Sdk.Game.Ui.NavigatableMenu Menu { get => new(__f2.GetObject(Ptr)); set => __f2.SetObject(Ptr, value.Ptr); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f3 = new("ui.behaviour.tooltip");
         /// <summary>Field tooltip (`tooltip: System.String`).</summary>
@@ -592,7 +592,7 @@ namespace Jibbers.Sdk.Game.Ui
         static readonly global::Jibbers.Sdk.Symbols.MethodRef __m4 = new("ui.behaviour.set_interactable");
         /// <summary>The method reference of SetInteractable: pre-hook it (<c>.Before</c>) or detour it (<c>.Detour</c>).</summary>
         public static global::Jibbers.Sdk.Symbols.MethodRef SetInteractableMethod => __m4;
-        /// <summary>Calls set_interactable (`qvz(System.Boolean) -&gt; System.Void`).</summary>
+        /// <summary>Calls set_interactable (`qwa(System.Boolean) -&gt; System.Void`).</summary>
         /// <param name="a"><c>System.Boolean</c></param>
         public void SetInteractable(bool a)
         {
@@ -624,7 +624,7 @@ namespace Jibbers.Sdk.Game.Ui
         /// <summary>The same object through the raw binding (every real member).</summary>
         public global::Jibbers.Interop.Game.NavigatableMenu Raw => new(Ptr);
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f0 = new("ui.navigatable_menu.rows");
-        /// <summary>Field rows (`&lt;bdxl&gt;k__BackingField: System.Collections.Generic.List&lt;System.Collections.Generic.List&lt;UIBehaviour&gt;&gt;`).</summary>
+        /// <summary>Field rows (`&lt;bdxm&gt;k__BackingField: System.Collections.Generic.List&lt;System.Collections.Generic.List&lt;UIBehaviour&gt;&gt;`).</summary>
         public nint Rows { get => __f0.GetObject(Ptr); set => __f0.SetObject(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f1 = new("ui.navigatable_menu.content");
         /// <summary>Field content (`contentRect: UnityEngine.RectTransform`).</summary>
@@ -632,7 +632,7 @@ namespace Jibbers.Sdk.Game.Ui
         static readonly global::Jibbers.Sdk.Symbols.MethodRef __m2 = new("ui.navigatable_menu.collect");
         /// <summary>The method reference of Collect: pre-hook it (<c>.Before</c>) or detour it (<c>.Detour</c>).</summary>
         public static global::Jibbers.Sdk.Symbols.MethodRef CollectMethod => __m2;
-        /// <summary>Calls collect (`low() -&gt; System.Void`).</summary>
+        /// <summary>Calls collect (`lox() -&gt; System.Void`).</summary>
         public void Collect()
         {
             __m2.Invoke(Ptr);
@@ -640,7 +640,7 @@ namespace Jibbers.Sdk.Game.Ui
         static readonly global::Jibbers.Sdk.Symbols.MethodRef __m3 = new("ui.navigatable_menu.layout");
         /// <summary>The method reference of Layout: pre-hook it (<c>.Before</c>) or detour it (<c>.Detour</c>).</summary>
         public static global::Jibbers.Sdk.Symbols.MethodRef LayoutMethod => __m3;
-        /// <summary>Calls layout (`lmz() -&gt; System.Void`).</summary>
+        /// <summary>Calls layout (`lna() -&gt; System.Void`).</summary>
         public void Layout()
         {
             __m3.Invoke(Ptr);
@@ -648,7 +648,7 @@ namespace Jibbers.Sdk.Game.Ui
         static readonly global::Jibbers.Sdk.Symbols.MethodRef __m4 = new("ui.navigatable_menu.add_button");
         /// <summary>The method reference of AddButton: pre-hook it (<c>.Before</c>) or detour it (<c>.Detour</c>).</summary>
         public static global::Jibbers.Sdk.Symbols.MethodRef AddButtonMethod => __m4;
-        /// <summary>Calls add_button (`lpk(UIBehaviour) -&gt; System.Void`).</summary>
+        /// <summary>Calls add_button (`lpl(UIBehaviour) -&gt; System.Void`).</summary>
         /// <param name="a"><c>UIBehaviour</c></param>
         public void AddButton(global::Jibbers.Sdk.Game.Ui.Behaviour a)
         {
@@ -679,18 +679,18 @@ namespace Jibbers.Sdk.Game.Ui
         /// <summary>The same object through the raw binding (every real member).</summary>
         public global::Jibbers.Interop.Game.Button Raw => new(Ptr);
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f0 = new("ui.button.on_click");
-        /// <summary>Field on_click (`bdve: System.Action&lt;Button&gt;`).</summary>
+        /// <summary>Field on_click (`bdvf: System.Action&lt;Button&gt;`).</summary>
         public nint OnClick { get => __f0.GetObject(Ptr); set => __f0.SetObject(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f1 = new("ui.button.label");
-        /// <summary>Field label (`bdvh: TMPro.TMP_Text`).</summary>
+        /// <summary>Field label (`bdvi: TMPro.TMP_Text`).</summary>
         public nint Label { get => __f1.GetObject(Ptr); set => __f1.SetObject(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f2 = new("ui.button.pressed_color");
-        /// <summary>Field pressed_color (`bdvi: UnityEngine.Color`).</summary>
+        /// <summary>Field pressed_color (`bdvj: UnityEngine.Color`).</summary>
         public global::Jibbers.Sdk.Color PressedColor { get => __f2.Get<global::Jibbers.Sdk.Color>(Ptr); set => __f2.Set(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.MethodRef __m3 = new("ui.button.create");
         /// <summary>The method reference of Create: pre-hook it (<c>.Before</c>) or detour it (<c>.Detour</c>).</summary>
         public static global::Jibbers.Sdk.Symbols.MethodRef CreateMethod => __m3;
-        /// <summary>Calls create (`llm(UnityEngine.Transform, System.String, System.Action&lt;Button&gt;) -&gt; Button`), static.</summary>
+        /// <summary>Calls create (`lln(UnityEngine.Transform, System.String, System.Action&lt;Button&gt;) -&gt; Button`), static.</summary>
         /// <param name="a"><c>UnityEngine.Transform</c></param>
         /// <param name="b"><c>System.String</c></param>
         /// <param name="c"><c>System.Action&lt;Button&gt;</c></param>
@@ -732,12 +732,12 @@ namespace Jibbers.Sdk.Game.Ui
         /// <summary>Field save (`save: System.Boolean`).</summary>
         public bool Save { get => __f2.Get<bool>(Ptr); set => __f2.Set(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f3 = new("ui.toggle_button.on_change");
-        /// <summary>Field on_change (`beec: System.Action&lt;System.Boolean&gt;`).</summary>
+        /// <summary>Field on_change (`beed: System.Action&lt;System.Boolean&gt;`).</summary>
         public nint OnChange { get => __f3.GetObject(Ptr); set => __f3.SetObject(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.MethodRef __m4 = new("ui.toggle_button.refresh");
         /// <summary>The method reference of Refresh: pre-hook it (<c>.Before</c>) or detour it (<c>.Detour</c>).</summary>
         public static global::Jibbers.Sdk.Symbols.MethodRef RefreshMethod => __m4;
-        /// <summary>Calls refresh (`lwf() -&gt; System.Void`).</summary>
+        /// <summary>Calls refresh (`lwg() -&gt; System.Void`).</summary>
         public void Refresh()
         {
             __m4.Invoke(Ptr);
@@ -775,15 +775,15 @@ namespace Jibbers.Sdk.Game.Ui
         /// <summary>Field save (`save: System.Boolean`).</summary>
         public bool Save { get => __f2.Get<bool>(Ptr); set => __f2.Set(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f3 = new("ui.arrow_selection.on_change");
-        /// <summary>Field on_change (`bdut: System.Action&lt;System.Int32&gt;`).</summary>
+        /// <summary>Field on_change (`bduu: System.Action&lt;System.Int32&gt;`).</summary>
         public nint OnChange { get => __f3.GetObject(Ptr); set => __f3.SetObject(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f4 = new("ui.arrow_selection.options");
-        /// <summary>Field options (`bdvb: System.String[]`).</summary>
+        /// <summary>Field options (`bdvc: System.String[]`).</summary>
         public nint Options { get => __f4.GetObject(Ptr); set => __f4.SetObject(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.MethodRef __m5 = new("ui.arrow_selection.set_options");
         /// <summary>The method reference of SetOptions: pre-hook it (<c>.Before</c>) or detour it (<c>.Detour</c>).</summary>
         public static global::Jibbers.Sdk.Symbols.MethodRef SetOptionsMethod => __m5;
-        /// <summary>Calls set_options (`lkq(System.String[], System.Int32, System.Boolean) -&gt; System.Void`).</summary>
+        /// <summary>Calls set_options (`lkr(System.String[], System.Int32, System.Boolean) -&gt; System.Void`).</summary>
         /// <param name="a"><c>System.String[]</c></param>
         /// <param name="b"><c>System.Int32</c></param>
         /// <param name="c"><c>System.Boolean</c></param>
@@ -796,7 +796,7 @@ namespace Jibbers.Sdk.Game.Ui
         static readonly global::Jibbers.Sdk.Symbols.MethodRef __m6 = new("ui.arrow_selection.select");
         /// <summary>The method reference of Select: pre-hook it (<c>.Before</c>) or detour it (<c>.Detour</c>).</summary>
         public static global::Jibbers.Sdk.Symbols.MethodRef SelectMethod => __m6;
-        /// <summary>Calls select (`lkr(System.Int32, System.Boolean) -&gt; System.Void`).</summary>
+        /// <summary>Calls select (`lks(System.Int32, System.Boolean) -&gt; System.Void`).</summary>
         /// <param name="a"><c>System.Int32</c></param>
         /// <param name="b"><c>System.Boolean</c></param>
         public void Select(int a, bool b)
@@ -836,15 +836,15 @@ namespace Jibbers.Sdk.Game.Ui
         /// <summary>Field save (`save: System.Boolean`).</summary>
         public bool Save { get => __f1.Get<bool>(Ptr); set => __f1.Set(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f2 = new("ui.labeled_slider.slider");
-        /// <summary>Field slider (`&lt;bdws&gt;k__BackingField: UnityEngine.UI.Slider`).</summary>
+        /// <summary>Field slider (`&lt;bdwt&gt;k__BackingField: UnityEngine.UI.Slider`).</summary>
         public nint Slider { get => __f2.GetObject(Ptr); set => __f2.SetObject(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f3 = new("ui.labeled_slider.on_change");
-        /// <summary>Field on_change (`bdwv: System.Action&lt;System.Single&gt;`).</summary>
+        /// <summary>Field on_change (`bdww: System.Action&lt;System.Single&gt;`).</summary>
         public nint OnChange { get => __f3.GetObject(Ptr); set => __f3.SetObject(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.MethodRef __m4 = new("ui.labeled_slider.set_value");
         /// <summary>The method reference of SetValue: pre-hook it (<c>.Before</c>) or detour it (<c>.Detour</c>).</summary>
         public static global::Jibbers.Sdk.Symbols.MethodRef SetValueMethod => __m4;
-        /// <summary>Calls set_value (`lnp(System.Single, System.Boolean) -&gt; System.Void`).</summary>
+        /// <summary>Calls set_value (`lnq(System.Single, System.Boolean) -&gt; System.Void`).</summary>
         /// <param name="a"><c>System.Single</c></param>
         /// <param name="b"><c>System.Boolean</c></param>
         public void SetValue(float a, bool b)
@@ -879,7 +879,7 @@ namespace Jibbers.Sdk.Game.Ui
         static readonly global::Jibbers.Sdk.Symbols.MethodRef __m0 = new("ui.form_menu.create");
         /// <summary>The method reference of Create: pre-hook it (<c>.Before</c>) or detour it (<c>.Detour</c>).</summary>
         public static global::Jibbers.Sdk.Symbols.MethodRef CreateMethod => __m0;
-        /// <summary>Calls create (`mes(UnityEngine.RectTransform, System.String) -&gt; FormMenu`), static.</summary>
+        /// <summary>Calls create (`met(UnityEngine.RectTransform, System.String) -&gt; FormMenu`), static.</summary>
         /// <param name="a"><c>UnityEngine.RectTransform</c></param>
         /// <param name="b"><c>System.String</c></param>
         public static global::Jibbers.Sdk.Game.Ui.FormMenu Create(global::Jibbers.Interop.UnityEngine.RectTransform a, string? b)
@@ -920,7 +920,7 @@ namespace Jibbers.Sdk.Game.Ui
         static readonly global::Jibbers.Sdk.Symbols.MethodRef __m3 = new("ui.form_menu.toggle");
         /// <summary>The method reference of Toggle: pre-hook it (<c>.Before</c>) or detour it (<c>.Detour</c>).</summary>
         public static global::Jibbers.Sdk.Symbols.MethodRef ToggleMethod => __m3;
-        /// <summary>Calls toggle (`mfg(System.String, System.Func&lt;System.Boolean&gt;, System.Action&lt;System.Boolean&gt;, System.Boolean) -&gt; bdz`).</summary>
+        /// <summary>Calls toggle (`mfh(System.String, System.Func&lt;System.Boolean&gt;, System.Action&lt;System.Boolean&gt;, System.Boolean) -&gt; bdz`).</summary>
         /// <param name="a"><c>System.String</c></param>
         /// <param name="b"><c>System.Func&lt;System.Boolean&gt;</c></param>
         /// <param name="c"><c>System.Action&lt;System.Boolean&gt;</c></param>
@@ -945,12 +945,12 @@ namespace Jibbers.Sdk.Game.Ui
             return new(__m4.Invoke(Ptr, label is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(label), options, get, set, (nint)(&p4)));
         }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f5 = new("ui.form_menu.rows");
-        /// <summary>Field rows (`bemp: System.Collections.Generic.List&lt;bdu&gt;`).</summary>
+        /// <summary>Field rows (`bemq: System.Collections.Generic.List&lt;bdu&gt;`).</summary>
         public nint Rows { get => __f5.GetObject(Ptr); set => __f5.SetObject(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.MethodRef __m6 = new("ui.form_menu.set_open");
         /// <summary>The method reference of SetOpen: pre-hook it (<c>.Before</c>) or detour it (<c>.Detour</c>).</summary>
         public static global::Jibbers.Sdk.Symbols.MethodRef SetOpenMethod => __m6;
-        /// <summary>Calls set_open (`mgd(bev, System.Boolean) -&gt; System.Void`).</summary>
+        /// <summary>Calls set_open (`mge(bev, System.Boolean) -&gt; System.Void`).</summary>
         /// <param name="a"><c>bev</c></param>
         /// <param name="b"><c>System.Boolean</c></param>
         public void SetOpen(global::Jibbers.Sdk.Game.Ui.FormSection a, bool b)
@@ -979,13 +979,13 @@ namespace Jibbers.Sdk.Game.Ui
         /// <summary>The same object through the raw binding (every real member).</summary>
         public global::Jibbers.Interop.Game.bdu Raw => new(Ptr);
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f0 = new("ui.form_row.menu");
-        /// <summary>Field menu (`&lt;beon&gt;k__BackingField: FormMenu`).</summary>
+        /// <summary>Field menu (`&lt;beoo&gt;k__BackingField: FormMenu`).</summary>
         public global::Jibbers.Sdk.Game.Ui.FormMenu Menu { get => new(__f0.GetObject(Ptr)); set => __f0.SetObject(Ptr, value.Ptr); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f1 = new("ui.form_row.section");
-        /// <summary>Field section (`&lt;beoo&gt;k__BackingField: bev`).</summary>
+        /// <summary>Field section (`&lt;beop&gt;k__BackingField: bev`).</summary>
         public global::Jibbers.Sdk.Game.Ui.FormSection Section { get => new(__f1.GetObject(Ptr)); set => __f1.SetObject(Ptr, value.Ptr); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f2 = new("ui.form_row.rect");
-        /// <summary>Field rect (`&lt;beor&gt;k__BackingField: UnityEngine.RectTransform`).</summary>
+        /// <summary>Field rect (`&lt;beos&gt;k__BackingField: UnityEngine.RectTransform`).</summary>
         public global::Jibbers.Interop.UnityEngine.RectTransform Rect { get => new(__f2.GetObject(Ptr)); set => __f2.SetObject(Ptr, value.Ptr); }
     }
 
@@ -1008,13 +1008,13 @@ namespace Jibbers.Sdk.Game.Ui
         /// <summary>The same object through the raw binding (every real member).</summary>
         public global::Jibbers.Interop.Game.bev Raw => new(Ptr);
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f0 = new("ui.form_section.header");
-        /// <summary>Field header (`&lt;besv&gt;k__BackingField: Button`).</summary>
+        /// <summary>Field header (`&lt;besw&gt;k__BackingField: Button`).</summary>
         public global::Jibbers.Sdk.Game.Ui.Button Header { get => new(__f0.GetObject(Ptr)); set => __f0.SetObject(Ptr, value.Ptr); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f1 = new("ui.form_section.open");
-        /// <summary>Field open (`&lt;besw&gt;k__BackingField: System.Boolean`).</summary>
+        /// <summary>Field open (`&lt;besx&gt;k__BackingField: System.Boolean`).</summary>
         public bool Open { get => __f1.Get<bool>(Ptr); set => __f1.Set(Ptr, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f2 = new("ui.form_section.rows");
-        /// <summary>Field rows (`besx: System.Collections.Generic.List&lt;bdu&gt;`).</summary>
+        /// <summary>Field rows (`besy: System.Collections.Generic.List&lt;bdu&gt;`).</summary>
         public nint Rows { get => __f2.GetObject(Ptr); set => __f2.SetObject(Ptr, value); }
     }
 
@@ -1040,7 +1040,7 @@ namespace Jibbers.Sdk.Game.Ui
         /// <summary>The same object through the raw binding (every real member).</summary>
         public global::Jibbers.Interop.Game.MainMenu Raw => new(Ptr);
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f0 = new("ui.main_menu.options");
-        /// <summary>Field options (`bgkm: OptionsMenu`).</summary>
+        /// <summary>Field options (`bgkn: OptionsMenu`).</summary>
         public global::Jibbers.Interop.Game.OptionsMenu Options { get => new(__f0.GetObject(Ptr)); set => __f0.SetObject(Ptr, value.Ptr); }
     }
 
@@ -1168,7 +1168,7 @@ namespace Jibbers.Sdk.Game.Events
         /// <summary>The same object through the raw binding (every real member).</summary>
         public global::Jibbers.Interop.Game.buv Raw => new(Ptr);
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f0 = new("events.bus.handlers");
-        /// <summary>Field handlers (`bigh: System.Collections.Generic.Dictionary&lt;System.Type,System.Collections.Generic.List&lt;System.ValueTuple&lt;System.Object,System.Delegate&gt;&gt;&gt;`).</summary>
+        /// <summary>Field handlers (`bigi: System.Collections.Generic.Dictionary&lt;System.Type,System.Collections.Generic.List&lt;System.ValueTuple&lt;System.Object,System.Delegate&gt;&gt;&gt;`).</summary>
         public static nint Handlers { get => __f0.GetObject(0); set => __f0.SetObject(0, value); }
     }
 
@@ -1195,28 +1195,28 @@ namespace Jibbers.Sdk.Game.Game
         /// <summary>The same object through the raw binding (every real member).</summary>
         public global::Jibbers.Interop.Game.pp Raw => new(Ptr);
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f0 = new("game.vars.bools");
-        /// <summary>Field bools (`batg: System.Collections.Generic.Dictionary&lt;System.String,System.Boolean&gt;`).</summary>
+        /// <summary>Field bools (`bath: System.Collections.Generic.Dictionary&lt;System.String,System.Boolean&gt;`).</summary>
         public static nint Bools { get => __f0.GetObject(0); set => __f0.SetObject(0, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f1 = new("game.vars.bool_listeners");
-        /// <summary>Field bool_listeners (`bath: System.Collections.Generic.Dictionary&lt;System.String,System.Collections.Generic.List&lt;System.ValueTuple&lt;System.Object,System.Action&lt;System.Boolean&gt;&gt;&gt;&gt;`).</summary>
+        /// <summary>Field bool_listeners (`bati: System.Collections.Generic.Dictionary&lt;System.String,System.Collections.Generic.List&lt;System.ValueTuple&lt;System.Object,System.Action&lt;System.Boolean&gt;&gt;&gt;&gt;`).</summary>
         public static nint BoolListeners { get => __f1.GetObject(0); set => __f1.SetObject(0, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f2 = new("game.vars.floats");
-        /// <summary>Field floats (`bati: System.Collections.Generic.Dictionary&lt;System.String,System.Single&gt;`).</summary>
+        /// <summary>Field floats (`batj: System.Collections.Generic.Dictionary&lt;System.String,System.Single&gt;`).</summary>
         public static nint Floats { get => __f2.GetObject(0); set => __f2.SetObject(0, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f3 = new("game.vars.float_listeners");
-        /// <summary>Field float_listeners (`batj: System.Collections.Generic.Dictionary&lt;System.String,System.Collections.Generic.List&lt;System.ValueTuple&lt;System.Object,System.Action&lt;System.Single&gt;&gt;&gt;&gt;`).</summary>
+        /// <summary>Field float_listeners (`batk: System.Collections.Generic.Dictionary&lt;System.String,System.Collections.Generic.List&lt;System.ValueTuple&lt;System.Object,System.Action&lt;System.Single&gt;&gt;&gt;&gt;`).</summary>
         public static nint FloatListeners { get => __f3.GetObject(0); set => __f3.SetObject(0, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f4 = new("game.vars.ints");
-        /// <summary>Field ints (`batk: System.Collections.Generic.Dictionary&lt;System.String,System.Int32&gt;`).</summary>
+        /// <summary>Field ints (`batl: System.Collections.Generic.Dictionary&lt;System.String,System.Int32&gt;`).</summary>
         public static nint Ints { get => __f4.GetObject(0); set => __f4.SetObject(0, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f5 = new("game.vars.int_listeners");
-        /// <summary>Field int_listeners (`batl: System.Collections.Generic.Dictionary&lt;System.String,System.Collections.Generic.List&lt;System.ValueTuple&lt;System.Object,System.Action&lt;System.Int32&gt;&gt;&gt;&gt;`).</summary>
+        /// <summary>Field int_listeners (`batm: System.Collections.Generic.Dictionary&lt;System.String,System.Collections.Generic.List&lt;System.ValueTuple&lt;System.Object,System.Action&lt;System.Int32&gt;&gt;&gt;&gt;`).</summary>
         public static nint IntListeners { get => __f5.GetObject(0); set => __f5.SetObject(0, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f6 = new("game.vars.strings");
-        /// <summary>Field strings (`batm: System.Collections.Generic.Dictionary&lt;System.String,System.String&gt;`).</summary>
+        /// <summary>Field strings (`batn: System.Collections.Generic.Dictionary&lt;System.String,System.String&gt;`).</summary>
         public static nint Strings { get => __f6.GetObject(0); set => __f6.SetObject(0, value); }
         static readonly global::Jibbers.Sdk.Symbols.FieldRef __f7 = new("game.vars.string_listeners");
-        /// <summary>Field string_listeners (`batn: System.Collections.Generic.Dictionary&lt;System.String,System.Collections.Generic.List&lt;System.ValueTuple&lt;System.Object,System.Action&lt;System.String&gt;&gt;&gt;&gt;`).</summary>
+        /// <summary>Field string_listeners (`bato: System.Collections.Generic.Dictionary&lt;System.String,System.Collections.Generic.List&lt;System.ValueTuple&lt;System.Object,System.Action&lt;System.String&gt;&gt;&gt;&gt;`).</summary>
         public static nint StringListeners { get => __f7.GetObject(0); set => __f7.SetObject(0, value); }
     }
 

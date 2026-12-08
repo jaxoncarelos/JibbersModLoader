@@ -58,7 +58,7 @@ internal sealed unsafe class Rider : IDisposable
         {
             if (part.IsNull || Unity.IsNull(part.Ptr))
                 continue;
-            all.Add((part._ykw_k__BackingField.Ptr, Unity.Position(part.Ptr), part.IsShell, part._ykv_k__BackingField.Ptr == me.Ptr));
+            all.Add((part._ykx_k__BackingField.Ptr, Unity.Position(part.Ptr), part.IsShell, part._ykw_k__BackingField.Ptr == me.Ptr));
         }
         // Should the parts' owner ever read wrong, the non-shell parts are still yours (only your rider has them).
         var byOwner = all.Any(p => p.Ours && !p.Shell);
@@ -135,7 +135,7 @@ internal sealed unsafe class Rider : IDisposable
     /// <summary>Sits the rider down (cheap to call again: it only re-bends the legs).</summary>
     public void Sit(RagdollController r, double hipPercent, double kneePercent)
     {
-        var poser = r._ygh_k__BackingField;
+        var poser = r._ygi_k__BackingField;
         if (poser.IsNull || SittingPose(hipPercent, kneePercent) is not { } pose)
             return;
         if (poser.overridePose.Ptr != pose.Ptr)
@@ -150,7 +150,7 @@ internal sealed unsafe class Rider : IDisposable
     {
         if (r is not { } rider || rider.IsNull || Unity.IsNull(rider.Ptr))
             return;
-        var poser = rider._ygh_k__BackingField;
+        var poser = rider._ygi_k__BackingField;
         if (poser.IsNull)
             return;
         if (sitting is not null && poser.overridePose.Ptr == sitting.Target)
@@ -171,7 +171,7 @@ internal sealed unsafe class Rider : IDisposable
     /// <summary>Makes the rider look at <paramref name="at"/> (straight ahead up the lift).</summary>
     public void LookAt(RagdollController r, Vector3 at)
     {
-        var poser = r._ygh_k__BackingField;
+        var poser = r._ygi_k__BackingField;
         if (poser.IsNull)
             return;
         if (look is null || Unity.IsNull(look.Target))

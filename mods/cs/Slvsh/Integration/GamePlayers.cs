@@ -21,26 +21,26 @@ internal static unsafe class GamePlayers
     public static List<GameRider> Others()
     {
         var list = new List<GameRider>();
-        var manager = NetPlayers.bckb;
+        var manager = NetPlayers.bckc;
         if (manager.IsNull || Unity.IsNull(manager.Ptr)) manager = NetPlayers.Live().FirstOrDefault(m => !m.IsNull && !Unity.IsNull(m.Ptr));
         if (manager.IsNull) return list;
-        var players = manager.bckd;
-        var details = manager.bcke;
+        var players = manager.bcke;
+        var details = manager.bckf;
         if (players == 0) return list;
         foreach (var id in Keys(players))
         {
             var player = new NetPlayers_xb(Get(players, id));
             if (player.IsNull) continue;
-            var puppet = player.bchz;
+            var puppet = player.bcia;
             if (puppet.IsNull) continue; // you have no puppet: you are your ragdoll
-            var root = puppet._bcyf_k__BackingField.Ptr;
+            var root = puppet._bcyg_k__BackingField.Ptr;
             if (root == 0 || Unity.IsNull(root)) continue;
             string name;
             try { name = manager.Name(id) ?? ""; }
             catch (Exception e) when (e is InvalidOperationException or MissingMethodException or Il2CppException) { name = ""; }
             var info = new List<string>();
             if (details != 0 && Contains(details, id) && new wi(Get(details, id)) is { IsNull: false } d)
-                info.AddRange(new[] { d.bccs, d.bccu, d.bccv, d.bccw, d.bccr.ToString(), d.bcct.ToString() }.Where(s => !string.IsNullOrEmpty(s)));
+                info.AddRange(new[] { d.bcct, d.bccv, d.bccw, d.bccx, d.bccs.ToString(), d.bccu.ToString() }.Where(s => !string.IsNullOrEmpty(s)));
             list.Add(new GameRider(id, name, info, Body(puppet, root)));
         }
         return list;
@@ -57,7 +57,7 @@ internal static unsafe class GamePlayers
         if (transform.IsNull) transform = Unity.Class("UnityEngine.Transform");
         var body = Unity.GetComponentsInChildren(root, transform, includeInactive: true)
             .FirstOrDefault(t => Unity.Name(t).ToLowerInvariant() is var n && (n.Contains("hips") || n.Contains("pelvis")));
-        if (body == 0 && !puppet._bcyh_k__BackingField.IsNull) body = Unity.Transform(puppet._bcyh_k__BackingField.Ptr);
+        if (body == 0 && !puppet._bcyi_k__BackingField.IsNull) body = Unity.Transform(puppet._bcyi_k__BackingField.Ptr);
         if (body == 0 || Unity.IsNull(body)) body = root;
         bodies[root] = new GameRef(body);
         return body;

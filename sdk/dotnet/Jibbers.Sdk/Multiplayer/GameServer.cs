@@ -40,12 +40,12 @@ internal static class GameServer
     {
         var k = Manager();
         if (k.IsNull) return ServerInfo.None;
-        var network = NetManager.bbzb_Field.GetObject(k.Ptr);
+        var network = NetManager.bbzc_Field.GetObject(k.Ptr);
         if (network == 0 || Unity.IsNull(network)) return ServerInfo.None;
         var type = Il2Cpp.ClassOf(network);
         var hosting = Flag(type, network, "get_IsServerStarted");
         var client = Flag(type, network, "get_IsClientStarted");
-        var auth = k.bbzd;
+        var auth = k.bbze;
         if (!hosting)
         {
             if (!client) return new ServerInfo(false, false, 0, "");
@@ -67,7 +67,7 @@ internal static class GameServer
     {
         var k = Manager();
         if (k.IsNull) return -1;
-        var network = NetManager.bbzb_Field.GetObject(k.Ptr);
+        var network = NetManager.bbzc_Field.GetObject(k.Ptr);
         if (network == 0 || Unity.IsNull(network)) return -1;
         var clients = Get(network, "get_ClientManager");
         var connection = clients == 0 ? 0 : Get(clients, "get_Connection");
