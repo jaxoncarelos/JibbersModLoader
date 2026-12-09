@@ -153,6 +153,16 @@
       "description": "Drive a snowcat: blade that raises, lowers, angles and tilts to push snow.",
       "legacy": false,
       "assets": []
+    },
+    {
+      "folder": "JibCam",
+      "modId": "jib_cam",
+      "authors": ["chrisrca"],
+      "id": "jibbers_jib_cam",
+      "name": "Jib Cam",
+      "description": "Film your Jibbers replays with your real phone.",
+      "legacy": false,
+      "assets": []
     }
   ]
 }
