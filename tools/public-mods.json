@@ -153,6 +153,18 @@
       "description": "Drive a snowcat: blade that raises, lowers, angles and tilts to push snow.",
       "legacy": false,
       "assets": []
+    },
+    {
+      "folder": "SkyboxStudio",
+      "modId": "skybox_studio",
+      "authors": ["tr1llaa"],
+      "id": "jibbers_skybox_studio",
+      "name": "Skybox Studio",
+      "description": "Choose from 15 scenic and cosmic panoramic skies, adjust rotation and brightness, or restore the original map sky. Local visuals only.",
+      "legacy": false,
+      "assets": [
+        { "path": "JibbersMods/packages/jibbers_skybox_studio/skyboxstudio.bundle", "zip": "JibbersMods/packages/jibbers_skybox_studio/skyboxstudio.bundle", "repo": "mods/cs/SkyboxStudio/skyboxstudio.bundle" }
+      ]
     }
   ]
 }

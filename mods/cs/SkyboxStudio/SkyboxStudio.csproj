@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>SkyboxStudio</AssemblyName>
+    <Version>0.1.2</Version>
+  </PropertyGroup>
+  <ItemGroup><InternalsVisibleTo Include="SkyboxStudio.Tests" /></ItemGroup>
+</Project>
