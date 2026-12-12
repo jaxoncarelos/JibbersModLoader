@@ -153,6 +153,16 @@
       "description": "Drive a snowcat: blade that raises, lowers, angles and tilts to push snow.",
       "legacy": false,
       "assets": []
+    },
+    {
+      "folder": "EasyVoiceChat",
+      "modId": "easy_voice_chat",
+      "authors": ["convrist2"],
+      "id": "jibbers_easy_voice_chat",
+      "name": "Easy Voice Chat",
+      "description": "Talk to other players on your server who have Easy Voice Chat. A green mic shows who is talking, press N to mute someone.",
+      "legacy": false,
+      "assets": []
     }
   ]
 }
