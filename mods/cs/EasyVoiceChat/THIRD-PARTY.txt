@@ -1,0 +1,3 @@
+SteamFlat.cs and ISteamBackend.cs are adapted from JibbersModLoader, by jaxoncarelos and contributors. GPL-3.0-only.
+https://github.com/jaxoncarelos/JibbersModLoader
+Changes: dedicated voice channel, bounded messages, channel-only cleanup, no changes to global Steam send rates.
