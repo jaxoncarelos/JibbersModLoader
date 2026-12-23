@@ -14,7 +14,7 @@ You do not need to learn those adapters to change the gameplay flow.
 | Slow Motion | [SlowMoMod](SlowMo/SlowMo.cs) | [SlowMotion](SlowMo/SlowMotion.cs) | the SDK's `Simulation.SlowWhile` |
 | Rumble | [RumbleMod](Rumble/Rumble.cs) | [RumbleDirector](Rumble/RumbleDirector.cs) | a typed `Detour` of `AudioManager.Play`; XInput, Rewired and USB HID motors |
 | SLVSH | [SlvshMod](Slvsh/SlvshMod.cs) | [SlvshHost](Slvsh/SlvshRules.cs), [TrickJudge](Slvsh/TrickJudge.cs), [Scoreboard](Slvsh/Scoreboard.cs) | the SDK's Steam `Party` and `Overlay`; [SpectateCamera](Slvsh/Integration/SpectateCamera.cs) retargets the follow camera |
-| Rider POV | [RiderPovMod](RiderPov/RiderPovMod.cs) | [GazeDirector](RiderPov/GazeDirector.cs), [Terrain](RiderPov/Terrain.cs), [NeckModel](RiderPov/NeckModel.cs) | [Integration](RiderPov/Integration): bones, ray casts, the follow camera |
+| Rider POV | [RiderPovMod](RiderPov/RiderPovMod.cs) | [GazeDirector](RiderPov/GazeDirector.cs), [Terrain](RiderPov/Terrain.cs), [OneEuroFilter](RiderPov/OneEuroFilter.cs) | [Integration](RiderPov/Integration): bones, ray casts, the follow camera |
 
 ## Rewind: record, hold, restore, resume
 

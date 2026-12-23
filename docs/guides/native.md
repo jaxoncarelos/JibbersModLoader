@@ -30,7 +30,7 @@ it skips that call. Hooks start enabled, bypass disabled mods, and are removed o
 Callbacks run on the intercepted method's calling thread. Call `original()` synchronously there;
 do not save it or pass it to another thread. A callback exception is logged once, the hook switches
 to pass-through, and the original runs if it was not already called. `Around` rejects other signatures
-before installing anything. The [SlowMo example](../../../sdk/dotnet/examples/SlowMo/SlowMo.cs)
+before installing anything. The [SlowMo example](../../sdk/dotnet/examples/SlowMo/SlowMo.cs)
 shows a full mod without unsafe code.
 
 ## Typed detours for other signatures
