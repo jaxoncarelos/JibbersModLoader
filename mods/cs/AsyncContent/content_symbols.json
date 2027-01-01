@@ -20,7 +20,7 @@
     },
     {
       "id": "async_content.iterator",
-      "summary": "Archive import coroutine, identified by its archive and byte buffer rather than a compiler-generated name.",
+      "summary": "Archive import coroutine, identified by its archive and byte buffer rather than a compiler-generated name. Only used where the OBJ parser exists; from build 27670049 the coroutine streams the archive (no byte buffer) and this symbol is absent.",
       "match": {
         "declaring": "@async_content.importer",
         "interfaces": ["System.Collections.IEnumerator"],

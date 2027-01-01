@@ -45,13 +45,13 @@
       "id": "map.importer",
       "summary": "MapRuntimeImporter: builds the loaded map (terrains, object roots) at runtime.",
       "tags": ["order"],
-      "notes": "import is the second of the class's two obfuscated void() instance methods (`bjc` on the 2026-10-18 build; `bix` is the other). CollisionStream and FastLoad hook it to see a map import start. terrains was `uzv` on an older build and `nlk` on 2026-10-18.",
+      "notes": "import is the second of the class's two obfuscated void() instance methods (`bjc` on the 2026-10-18 build; `bix` is the other). CollisionStream and FastLoad hook it to see a map import start. terrains was `uzv` on an older build and `nlk` on 2026-10-18. build_terrains gained a second parameter (a dictionary of preloaded terrain textures, obfuscated value type) on the 2026-12-25 build and is now private.",
       "match": {"name": "MapRuntimeImporter"},
       "members": {
         "instance": {"field": {"type": "MapRuntimeImporter", "static": true}},
         "terrains": {"field": {"type": "UnityEngine.Terrain[]"}},
         "import": {"method": {"obfuscated": true, "params": [], "return": "System.Void", "static": false, "nth": 1}},
-        "build_terrains": {"method": {"params": ["@map.data"], "return": "UnityEngine.Terrain[]"}},
+        "build_terrains": {"method": {"params": ["@map.data", "*"], "return": "UnityEngine.Terrain[]"}},
         "snow_surface": {"field": {"name": "snowSurface"}},
         "terrain_material": {"field": {"name": "terrainMaterial"}}
       }

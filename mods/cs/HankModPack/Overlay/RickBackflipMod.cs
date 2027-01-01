@@ -512,7 +512,7 @@ public sealed class RickBackflipMod : HankModPack.PackPart
             try
             {
                 trickRoots.Dispose();
-                gameTrickLists = Jibbers.Interop.Game.buf.Live().Select(z => z.Ptr).ToArray();
+                gameTrickLists = Jibbers.Interop.Game.bvq.Live().Select(z => z.Ptr).ToArray();
                 foreach (var pointer in gameTrickLists) trickRoots.Keep(pointer);
                 if (gameTrickLists.Length > 0) LogOnce($"Game trick display found ({gameTrickLists.Length}): hidden while banners are on.");
             }
@@ -525,7 +525,7 @@ public sealed class RickBackflipMod : HankModPack.PackPart
             try
             {
                 if (Unity.IsNull(list)) continue;
-                var rect = new Jibbers.Interop.Game.buf(list).bibm.Ptr;
+                var rect = new Jibbers.Interop.Game.bvq(list).bjgl.Ptr;
                 if (rect == 0 || Unity.IsNull(rect)) continue;
                 originalTricks.Hide(rect);
             }

@@ -1,16 +1,16 @@
 {
   "builds": [
     {
-      "assemblySize": 145917440,
-      "headerHash": "bfc288c9f973552b",
-      "label": "Jibbers (Steam release, app 4314170), Steam build 27195833",
-      "note": "Steam update of 2026-12-07. Bindings regenerated (66/66 SDK symbols, every ordinal cross-checked against the build-to-build symbol map); 157 raw interop references in the SDK and mods remapped. Build 27185920 is no longer supported by these bindings.",
-      "peTimestamp": 1796609262,
+      "assemblySize": 146880000,
+      "headerHash": "a472a7dffdef794f",
+      "label": "Jibbers (Steam release, app 4314170), Steam build 27670049",
+      "note": "Steam update of 2026-12-25. Bindings regenerated (66/66 SDK symbols; every ordinal cross-checked against the build-to-build symbol map or by hand); 182 raw interop references in the SDK and mods remapped. build_terrains gained a second parameter. Build 27195833 is no longer supported by these bindings.",
+      "peTimestamp": 1798122005,
       "unity": "6000.3.12f1 (fca03ac9b0d5)",
-      "validated": "2026-12-08"
+      "validated": "2027-01-01"
     }
   ],
-  "generated": "2026-12-08T00:52:22Z",
+  "generated": "2027-01-01T19:32:01Z",
   "schema": 1,
   "sdkVersion": "0.0.0"
 }

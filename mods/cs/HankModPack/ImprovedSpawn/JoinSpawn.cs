@@ -221,7 +221,7 @@ public sealed class JoinSpawnMod : HankModPack.PackPart
         spawnDetour.Enable();
         try
         {
-            placeDetour = Jibbers.Interop.Game.RagdollSpawner.fte_Method.Detour<PlaceFn>(Place);
+            placeDetour = Jibbers.Interop.Game.RagdollSpawner.fzr_Method.Detour<PlaceFn>(Place);
             placeDetour.Enable();
         }
         catch (Exception e) { Log("placement du skieur non intercepté : " + e.Message); }
