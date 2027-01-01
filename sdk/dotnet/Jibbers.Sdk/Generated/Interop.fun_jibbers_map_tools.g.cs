@@ -408,44 +408,56 @@ namespace Jibbers.Interop.Game
             return global::Jibbers.Sdk.Interop.Il2Cpp.ReadString(__m15.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), value is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(value), defaultValue is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(defaultValue)));
         }
         static global::Jibbers.Sdk.Symbols.RawMethodRef? __m16_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m16 => __m16_ ??= new(Class, "SerializeBytes", "System.String", "System.Byte[]");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m16 => __m16_ ??= new(Class, "SerializeFiniteFloat", "System.String", "System.Single");
+        /// <summary>The method reference of SerializeFiniteFloat: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeFiniteFloat_Method => __m16;
+        /// <summary>`SerializeFiniteFloat(System.String, System.Single) -&gt; System.Single`.</summary>
+        /// <param name="id"><c>System.String</c></param>
+        /// <param name="value"><c>System.Single</c></param>
+        public float SerializeFiniteFloat(string? id, float value)
+        {
+            var p1 = value;
+            return __m16.Invoke<float>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m17_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m17 => __m17_ ??= new(Class, "SerializeBytes", "System.String", "System.Byte[]");
         /// <summary>The method reference of SerializeBytes: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeBytes_Method => __m16;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeBytes_Method => __m17;
         /// <summary>`SerializeBytes(System.String, System.Byte[]) -&gt; System.Byte[]`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="data"><c>System.Byte[]</c></param>
         public nint SerializeBytes(string? id, nint data)
         {
-            return __m16.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), data);
+            return __m17.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), data);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m17_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m17 => __m17_ ??= new(Class, "SerializeArray", "System.String", "T[]&", "System.Func<System.String,T,T>");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m18_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m18 => __m18_ ??= new(Class, "SerializeArray", "System.String", "T[]&", "System.Func<System.String,T,T>");
         /// <summary>The method reference of SerializeArray: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeArray_Method => __m17;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeArray_Method => __m18;
         /// <summary>`SerializeArray(System.String, T[]&amp;, System.Func&lt;System.String,T,T&gt;) -&gt; System.Void`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="array"><c>T[]&amp;</c>: pointer to the value (structs, byrefs) or the object</param>
         /// <param name="func"><c>System.Func&lt;System.String,T,T&gt;</c></param>
         public void SerializeArray(string? id, nint array, nint func)
         {
-            __m17.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), array, func);
+            __m18.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), array, func);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m18_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m18 => __m18_ ??= new(Class, "SerializeSerializableArray", "System.String", "T[]&", "System.Func<T>");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m19_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m19 => __m19_ ??= new(Class, "SerializeSerializableArray", "System.String", "T[]&", "System.Func<T>");
         /// <summary>The method reference of SerializeSerializableArray: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeSerializableArray_Method => __m18;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeSerializableArray_Method => __m19;
         /// <summary>`SerializeSerializableArray(System.String, T[]&amp;, System.Func&lt;T&gt;) -&gt; System.Void`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="array"><c>T[]&amp;</c>: pointer to the value (structs, byrefs) or the object</param>
         /// <param name="factory"><c>System.Func&lt;T&gt;</c></param>
         public void SerializeSerializableArray(string? id, nint array, nint factory)
         {
-            __m18.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), array, factory);
+            __m19.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), array, factory);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m19_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m19 => __m19_ ??= new(Class, "SerializeSerializableDict", "System.String", "System.Collections.Generic.Dictionary<System.String,T>&", "System.Func<System.String,T>", "System.Boolean");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m20_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m20 => __m20_ ??= new(Class, "SerializeSerializableDict", "System.String", "System.Collections.Generic.Dictionary<System.String,T>&", "System.Func<System.String,T>", "System.Boolean");
         /// <summary>The method reference of SerializeSerializableDict: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeSerializableDict_Method => __m19;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeSerializableDict_Method => __m20;
         /// <summary>`SerializeSerializableDict(System.String, System.Collections.Generic.Dictionary&lt;System.String,T&gt;&amp;, System.Func&lt;System.String,T&gt;, System.Boolean) -&gt; System.Void`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="dict"><c>System.Collections.Generic.Dictionary&lt;System.String,T&gt;&amp;</c>: pointer to the value (structs, byrefs) or the object</param>
@@ -454,12 +466,12 @@ namespace Jibbers.Interop.Game
         public void SerializeSerializableDict(string? id, nint dict, nint factory, bool enterBlocks)
         {
             var p3 = enterBlocks;
-            __m19.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), dict, factory, (nint)(&p3));
+            __m20.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), dict, factory, (nint)(&p3));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m20_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m20 => __m20_ ??= new(Class, "SerializeSerializableList", "System.String", "System.Collections.Generic.List<T>&", "System.Func<T>", "System.Int32");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m21_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m21 => __m21_ ??= new(Class, "SerializeSerializableList", "System.String", "System.Collections.Generic.List<T>&", "System.Func<T>", "System.Int32");
         /// <summary>The method reference of SerializeSerializableList: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeSerializableList_Method => __m20;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeSerializableList_Method => __m21;
         /// <summary>`SerializeSerializableList(System.String, System.Collections.Generic.List&lt;T&gt;&amp;, System.Func&lt;T&gt;, System.Int32) -&gt; System.Void`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="list"><c>System.Collections.Generic.List&lt;T&gt;&amp;</c>: pointer to the value (structs, byrefs) or the object</param>
@@ -468,12 +480,12 @@ namespace Jibbers.Interop.Game
         public void SerializeSerializableList(string? id, nint list, nint factory, int maxCount)
         {
             var p3 = maxCount;
-            __m20.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), list, factory, (nint)(&p3));
+            __m21.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), list, factory, (nint)(&p3));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m21_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m21 => __m21_ ??= new(Class, "SerializeOptionalSerializableArray", "System.String", "T[]&", "System.Func<T>", "System.Int32");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m22_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m22 => __m22_ ??= new(Class, "SerializeOptionalSerializableArray", "System.String", "T[]&", "System.Func<T>", "System.Int32");
         /// <summary>The method reference of SerializeOptionalSerializableArray: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalSerializableArray_Method => __m21;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalSerializableArray_Method => __m22;
         /// <summary>`SerializeOptionalSerializableArray(System.String, T[]&amp;, System.Func&lt;T&gt;, System.Int32) -&gt; System.Void`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="array"><c>T[]&amp;</c>: pointer to the value (structs, byrefs) or the object</param>
@@ -482,47 +494,47 @@ namespace Jibbers.Interop.Game
         public void SerializeOptionalSerializableArray(string? id, nint array, nint factory, int maxCount)
         {
             var p3 = maxCount;
-            __m21.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), array, factory, (nint)(&p3));
+            __m22.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), array, factory, (nint)(&p3));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m22_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m22 => __m22_ ??= new(Class, "SerializeSparseBools", "System.String", "System.Boolean[]");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m23_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m23 => __m23_ ??= new(Class, "SerializeSparseBools", "System.String", "System.Boolean[]");
         /// <summary>The method reference of SerializeSparseBools: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeSparseBools_Method => __m22;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeSparseBools_Method => __m23;
         /// <summary>`SerializeSparseBools(System.String, System.Boolean[]) -&gt; System.Void`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="array"><c>System.Boolean[]</c></param>
         public void SerializeSparseBools(string? id, nint array)
         {
-            __m22.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), array);
+            __m23.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), array);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m23_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m23 => __m23_ ??= new(Class, "SerializeVector2", "System.String", "UnityEngine.Vector2");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m24_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m24 => __m24_ ??= new(Class, "SerializeVector2", "System.String", "UnityEngine.Vector2");
         /// <summary>The method reference of SerializeVector2: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeVector2_Method => __m23;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeVector2_Method => __m24;
         /// <summary>`SerializeVector2(System.String, UnityEngine.Vector2) -&gt; UnityEngine.Vector2`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>UnityEngine.Vector2</c></param>
         public global::Jibbers.Sdk.Vector2 SerializeVector2(string? id, global::Jibbers.Sdk.Vector2 value)
         {
             var p1 = value;
-            return __m23.Invoke<global::Jibbers.Sdk.Vector2>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
+            return __m24.Invoke<global::Jibbers.Sdk.Vector2>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m24_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m24 => __m24_ ??= new(Class, "SerializeVector3", "System.String", "UnityEngine.Vector3");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m25_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m25 => __m25_ ??= new(Class, "SerializeVector3", "System.String", "UnityEngine.Vector3");
         /// <summary>The method reference of SerializeVector3: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeVector3_Method => __m24;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeVector3_Method => __m25;
         /// <summary>`SerializeVector3(System.String, UnityEngine.Vector3) -&gt; UnityEngine.Vector3`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>UnityEngine.Vector3</c></param>
         public global::Jibbers.Sdk.Vector3 SerializeVector3(string? id, global::Jibbers.Sdk.Vector3 value)
         {
             var p1 = value;
-            return __m24.Invoke<global::Jibbers.Sdk.Vector3>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
+            return __m25.Invoke<global::Jibbers.Sdk.Vector3>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m25_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m25 => __m25_ ??= new(Class, "SerializeOptionalVector2", "System.String", "UnityEngine.Vector2", "UnityEngine.Vector2");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m26_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m26 => __m26_ ??= new(Class, "SerializeOptionalVector2", "System.String", "UnityEngine.Vector2", "UnityEngine.Vector2");
         /// <summary>The method reference of SerializeOptionalVector2: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalVector2_Method => __m25;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalVector2_Method => __m26;
         /// <summary>`SerializeOptionalVector2(System.String, UnityEngine.Vector2, UnityEngine.Vector2) -&gt; UnityEngine.Vector2`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>UnityEngine.Vector2</c></param>
@@ -531,12 +543,12 @@ namespace Jibbers.Interop.Game
         {
             var p1 = value;
             var p2 = defaultValue;
-            return __m25.Invoke<global::Jibbers.Sdk.Vector2>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
+            return __m26.Invoke<global::Jibbers.Sdk.Vector2>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m26_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m26 => __m26_ ??= new(Class, "SerializeOptionalVector3", "System.String", "UnityEngine.Vector3", "UnityEngine.Vector3");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m27_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m27 => __m27_ ??= new(Class, "SerializeOptionalVector3", "System.String", "UnityEngine.Vector3", "UnityEngine.Vector3");
         /// <summary>The method reference of SerializeOptionalVector3: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalVector3_Method => __m26;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalVector3_Method => __m27;
         /// <summary>`SerializeOptionalVector3(System.String, UnityEngine.Vector3, UnityEngine.Vector3) -&gt; UnityEngine.Vector3`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>UnityEngine.Vector3</c></param>
@@ -545,24 +557,24 @@ namespace Jibbers.Interop.Game
         {
             var p1 = value;
             var p2 = defaultValue;
-            return __m26.Invoke<global::Jibbers.Sdk.Vector3>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
+            return __m27.Invoke<global::Jibbers.Sdk.Vector3>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m27_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m27 => __m27_ ??= new(Class, "SerializeQuaternion", "System.String", "UnityEngine.Quaternion");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m28_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m28 => __m28_ ??= new(Class, "SerializeQuaternion", "System.String", "UnityEngine.Quaternion");
         /// <summary>The method reference of SerializeQuaternion: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeQuaternion_Method => __m27;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeQuaternion_Method => __m28;
         /// <summary>`SerializeQuaternion(System.String, UnityEngine.Quaternion) -&gt; UnityEngine.Quaternion`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>UnityEngine.Quaternion</c></param>
         public global::Jibbers.Sdk.Quaternion SerializeQuaternion(string? id, global::Jibbers.Sdk.Quaternion value)
         {
             var p1 = value;
-            return __m27.Invoke<global::Jibbers.Sdk.Quaternion>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
+            return __m28.Invoke<global::Jibbers.Sdk.Quaternion>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m28_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m28 => __m28_ ??= new(Class, "SerializeOptionalQuaternion", "System.String", "UnityEngine.Quaternion", "UnityEngine.Quaternion");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m29_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m29 => __m29_ ??= new(Class, "SerializeOptionalQuaternion", "System.String", "UnityEngine.Quaternion", "UnityEngine.Quaternion");
         /// <summary>The method reference of SerializeOptionalQuaternion: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalQuaternion_Method => __m28;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalQuaternion_Method => __m29;
         /// <summary>`SerializeOptionalQuaternion(System.String, UnityEngine.Quaternion, UnityEngine.Quaternion) -&gt; UnityEngine.Quaternion`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>UnityEngine.Quaternion</c></param>
@@ -571,57 +583,57 @@ namespace Jibbers.Interop.Game
         {
             var p1 = value;
             var p2 = defaultValue;
-            return __m28.Invoke<global::Jibbers.Sdk.Quaternion>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
+            return __m29.Invoke<global::Jibbers.Sdk.Quaternion>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m29_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m29 => __m29_ ??= new(Class, "EnterBlock", "System.String");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m30_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m30 => __m30_ ??= new(Class, "EnterBlock", "System.String");
         /// <summary>The method reference of EnterBlock: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef EnterBlock_Method => __m29;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef EnterBlock_Method => __m30;
         /// <summary>`EnterBlock(System.String) -&gt; System.Void`.</summary>
         /// <param name="id"><c>System.String</c></param>
         public void EnterBlock(string? id)
         {
-            __m29.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id));
+            __m30.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m30_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m30 => __m30_ ??= new(Class, "ExitBlock");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m31_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m31 => __m31_ ??= new(Class, "ExitBlock");
         /// <summary>The method reference of ExitBlock: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef ExitBlock_Method => __m30;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef ExitBlock_Method => __m31;
         /// <summary>`ExitBlock() -&gt; System.Void`.</summary>
         public void ExitBlock()
         {
-            __m30.Invoke(Ptr);
+            __m31.Invoke(Ptr);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m31_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m31 => __m31_ ??= new(Class, "TryEnterBlock", "System.String", "System.Boolean");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m32_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m32 => __m32_ ??= new(Class, "TryEnterBlock", "System.String", "System.Boolean");
         /// <summary>The method reference of TryEnterBlock: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef TryEnterBlock_Method => __m31;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef TryEnterBlock_Method => __m32;
         /// <summary>`TryEnterBlock(System.String, System.Boolean) -&gt; System.Boolean`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="present"><c>System.Boolean</c></param>
         public bool TryEnterBlock(string? id, bool present)
         {
             var p1 = present;
-            return __m31.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
+            return __m32.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m32_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m32 => __m32_ ??= new(Class, "EnumerateKeys");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m33_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m33 => __m33_ ??= new(Class, "EnumerateKeys");
         /// <summary>The method reference of EnumerateKeys: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef EnumerateKeys_Method => __m32;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef EnumerateKeys_Method => __m33;
         /// <summary>`EnumerateKeys() -&gt; System.Collections.Generic.IEnumerable&lt;System.String&gt;`.</summary>
         public nint EnumerateKeys()
         {
-            return __m32.Invoke(Ptr);
+            return __m33.Invoke(Ptr);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m33_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m33 => __m33_ ??= new(Class, "IsType", "System.String");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m34_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m34 => __m34_ ??= new(Class, "IsType", "System.String");
         /// <summary>The method reference of IsType: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef IsType_Method => __m33;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef IsType_Method => __m34;
         /// <summary>`IsType(System.String) -&gt; System.Boolean`.</summary>
         /// <param name="id"><c>System.String</c></param>
         public bool IsType(string? id)
         {
-            return __m33.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id));
+            return __m34.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id));
         }
     }
 
@@ -672,210 +684,337 @@ namespace Jibbers.Interop.Game
         /// <summary>Field `LogWarnings: System.Boolean` (static).</summary>
         public static bool LogWarnings { get => __f1.Get<bool>(0); set => __f1.Set(0, value); }
         static global::Jibbers.Sdk.Symbols.RawFieldRef? __f2_;
-        static global::Jibbers.Sdk.Symbols.RawFieldRef __f2 => __f2_ ??= new(Class, "EnableCompression");
-        /// <summary>Field `EnableCompression: System.Boolean`.</summary>
-        public bool EnableCompression { get => __f2.Get<bool>(Ptr); set => __f2.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f2 => __f2_ ??= new(Class, "ScanPieceBytes");
+        /// <summary>Field `ScanPieceBytes: System.Int32` (static).</summary>
+        public static int ScanPieceBytes { get => __f2.Get<int>(0); set => __f2.Set(0, value); }
         static global::Jibbers.Sdk.Symbols.RawFieldRef? __f3_;
-        static global::Jibbers.Sdk.Symbols.RawFieldRef __f3 => __f3_ ??= new(Class, "CompactText");
-        /// <summary>Field `CompactText: System.Boolean`.</summary>
-        public bool CompactText { get => __f3.Get<bool>(Ptr); set => __f3.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f3 => __f3_ ??= new(Class, "EncodedPieceBytes");
+        /// <summary>Field `EncodedPieceBytes: System.Int32` (static).</summary>
+        public static int EncodedPieceBytes { get => __f3.Get<int>(0); set => __f3.Set(0, value); }
         static global::Jibbers.Sdk.Symbols.RawFieldRef? __f4_;
-        static global::Jibbers.Sdk.Symbols.RawFieldRef __f4 => __f4_ ??= new(Class, "isWriting");
-        /// <summary>Field `isWriting: System.Boolean`.</summary>
-        public bool isWriting { get => __f4.Get<bool>(Ptr); set => __f4.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f4 => __f4_ ??= new(Class, "Quote");
+        /// <summary>Field `Quote: System.Byte` (static).</summary>
+        public static byte Quote { get => __f4.Get<byte>(0); set => __f4.Set(0, value); }
         static global::Jibbers.Sdk.Symbols.RawFieldRef? __f5_;
-        static global::Jibbers.Sdk.Symbols.RawFieldRef __f5 => __f5_ ??= new(Class, "mainObject");
-        /// <summary>Field `mainObject: Newtonsoft.Json.Linq.JObject`. (no C# mirror for this type: use the field reference).</summary>
-        public static global::Jibbers.Sdk.Interop.Il2CppField mainObject_Field => __f5.Field;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f5 => __f5_ ??= new(Class, "Backslash");
+        /// <summary>Field `Backslash: System.Byte` (static).</summary>
+        public static byte Backslash { get => __f5.Get<byte>(0); set => __f5.Set(0, value); }
         static global::Jibbers.Sdk.Symbols.RawFieldRef? __f6_;
-        static global::Jibbers.Sdk.Symbols.RawFieldRef __f6 => __f6_ ??= new(Class, "blockStack");
-        /// <summary>Field `blockStack: System.Collections.Generic.Stack&lt;Newtonsoft.Json.Linq.JObject&gt;`.</summary>
-        public nint blockStack { get => __f6.GetObject(Ptr); set => __f6.SetObject(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f6 => __f6_ ??= new(Class, "EnableCompression");
+        /// <summary>Field `EnableCompression: System.Boolean`.</summary>
+        public bool EnableCompression { get => __f6.Get<bool>(Ptr); set => __f6.Set(Ptr, value); }
         static global::Jibbers.Sdk.Symbols.RawFieldRef? __f7_;
-        static global::Jibbers.Sdk.Symbols.RawFieldRef __f7 => __f7_ ??= new(Class, "ParallelDecodeMinChars");
-        /// <summary>Field `ParallelDecodeMinChars: System.Int32` (static).</summary>
-        public static int ParallelDecodeMinChars { get => __f7.Get<int>(0); set => __f7.Set(0, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f7 => __f7_ ??= new(Class, "CompactText");
+        /// <summary>Field `CompactText: System.Boolean`.</summary>
+        public bool CompactText { get => __f7.Get<bool>(Ptr); set => __f7.Set(Ptr, value); }
         static global::Jibbers.Sdk.Symbols.RawFieldRef? __f8_;
-        static global::Jibbers.Sdk.Symbols.RawFieldRef __f8 => __f8_ ??= new(Class, "decodeTasks");
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f8 => __f8_ ??= new(Class, "isWriting");
+        /// <summary>Field `isWriting: System.Boolean`.</summary>
+        public bool isWriting { get => __f8.Get<bool>(Ptr); set => __f8.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f9_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f9 => __f9_ ??= new(Class, "mainObject");
+        /// <summary>Field `mainObject: Newtonsoft.Json.Linq.JObject`. (no C# mirror for this type: use the field reference).</summary>
+        public static global::Jibbers.Sdk.Interop.Il2CppField mainObject_Field => __f9.Field;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f10_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f10 => __f10_ ??= new(Class, "blockStack");
+        /// <summary>Field `blockStack: System.Collections.Generic.Stack&lt;Newtonsoft.Json.Linq.JObject&gt;`.</summary>
+        public nint blockStack { get => __f10.GetObject(Ptr); set => __f10.SetObject(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f11_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f11 => __f11_ ??= new(Class, "ParallelDecodeMinChars");
+        /// <summary>Field `ParallelDecodeMinChars: System.Int32` (static).</summary>
+        public static int ParallelDecodeMinChars { get => __f11.Get<int>(0); set => __f11.Set(0, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f12_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f12 => __f12_ ??= new(Class, "decodeTasks");
         /// <summary>Field `decodeTasks: System.Collections.Generic.Dictionary&lt;System.String,System.Threading.Tasks.Task&lt;System.Byte[]&gt;&gt;`.</summary>
-        public nint decodeTasks { get => __f8.GetObject(Ptr); set => __f8.SetObject(Ptr, value); }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m9_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m9 => __m9_ ??= new(Class, "get_IsReader");
+        public nint decodeTasks { get => __f12.GetObject(Ptr); set => __f12.SetObject(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f13_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f13 => __f13_ ??= new(Class, "blobSource");
+        /// <summary>Field `blobSource: System.Func&lt;System.IO.Stream&gt;`.</summary>
+        public nint blobSource { get => __f13.GetObject(Ptr); set => __f13.SetObject(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f14_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f14 => __f14_ ??= new(Class, "scannedSource");
+        /// <summary>Field `scannedSource: System.IO.Stream`.</summary>
+        public nint scannedSource { get => __f14.GetObject(Ptr); set => __f14.SetObject(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f15_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f15 => __f15_ ??= new(Class, "blobMarker");
+        /// <summary>Field `blobMarker: System.String`.</summary>
+        public string blobMarker { get => __f15.GetString(Ptr); set => __f15.SetString(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f16_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f16 => __f16_ ??= new(Class, "blobs");
+        /// <summary>Field `blobs: System.Collections.Generic.List&lt;System.ValueTuple&lt;System.Int64,System.Int32,System.Threading.Tasks.Task&lt;System.Byte[]&gt;&gt;&gt;`.</summary>
+        public nint blobs { get => __f16.GetObject(Ptr); set => __f16.SetObject(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f17_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f17 => __f17_ ??= new(Class, "blobChars");
+        /// <summary>Field `blobChars: System.Int64`.</summary>
+        public long blobChars { get => __f17.Get<long>(Ptr); set => __f17.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f18_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f18 => __f18_ ??= new(Class, "decodedBlobChars");
+        /// <summary>Field `decodedBlobChars: System.Int64`.</summary>
+        public long decodedBlobChars { get => __f18.Get<long>(Ptr); set => __f18.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m19_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m19 => __m19_ ??= new(Class, "get_BlobProgress");
+        /// <summary>The method reference of get_BlobProgress: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_BlobProgress_Method => __m19;
+        /// <summary>`get_BlobProgress() -&gt; System.Single`.</summary>
+        public float get_BlobProgress()
+        {
+            return __m19.Invoke<float>(Ptr);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m20_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m20 => __m20_ ??= new(Class, "get_IsReader");
         /// <summary>The method reference of get_IsReader: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_IsReader_Method => __m9;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_IsReader_Method => __m20;
         /// <summary>`get_IsReader() -&gt; System.Boolean`.</summary>
         public bool get_IsReader()
         {
-            return __m9.Invoke<bool>(Ptr);
+            return __m20.Invoke<bool>(Ptr);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m10_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m10 => __m10_ ??= new(Class, "get_Data");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m21_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m21 => __m21_ ??= new(Class, "get_Data");
         /// <summary>The method reference of get_Data: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_Data_Method => __m10;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_Data_Method => __m21;
         /// <summary>`get_Data() -&gt; System.Object`.</summary>
         public nint get_Data()
         {
-            return __m10.Invoke(Ptr);
+            return __m21.Invoke(Ptr);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m11_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m11 => __m11_ ??= new(Class, "get_CurrentPath");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m22_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m22 => __m22_ ??= new(Class, "get_CurrentPath");
         /// <summary>The method reference of get_CurrentPath: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_CurrentPath_Method => __m11;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_CurrentPath_Method => __m22;
         /// <summary>`get_CurrentPath() -&gt; System.String`.</summary>
         public string get_CurrentPath()
         {
-            return global::Jibbers.Sdk.Interop.Il2Cpp.ReadString(__m11.Invoke(Ptr));
+            return global::Jibbers.Sdk.Interop.Il2Cpp.ReadString(__m22.Invoke(Ptr));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m12_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m12 => __m12_ ??= new(Class, "get_CurrentBlockCount");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m23_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m23 => __m23_ ??= new(Class, "get_CurrentBlockCount");
         /// <summary>The method reference of get_CurrentBlockCount: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_CurrentBlockCount_Method => __m12;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_CurrentBlockCount_Method => __m23;
         /// <summary>`get_CurrentBlockCount() -&gt; System.Int32`.</summary>
         public int get_CurrentBlockCount()
         {
-            return __m12.Invoke<int>(Ptr);
+            return __m23.Invoke<int>(Ptr);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m13_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m13 => __m13_ ??= new(Class, "get_CurrentObject");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m24_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m24 => __m24_ ??= new(Class, "get_CurrentObject");
         /// <summary>The method reference of get_CurrentObject: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_CurrentObject_Method => __m13;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_CurrentObject_Method => __m24;
         /// <summary>`get_CurrentObject() -&gt; Newtonsoft.Json.Linq.JObject`.</summary>
         public nint get_CurrentObject()
         {
-            return __m13.Invoke(Ptr);
+            return __m24.Invoke(Ptr);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m14_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m14 => __m14_ ??= new(Class, "Begin", "System.Object[]");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m25_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m25 => __m25_ ??= new(Class, "Begin", "System.Object[]");
         /// <summary>The method reference of Begin: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef Begin_Method => __m14;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef Begin_Method => __m25;
         /// <summary>`Begin(System.Object[]) -&gt; System.Void`.</summary>
         /// <param name="parameters"><c>System.Object[]</c></param>
         public void Begin(nint parameters)
         {
-            __m14.Invoke(Ptr, parameters);
+            __m25.Invoke(Ptr, parameters);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m15_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m15 => __m15_ ??= new(Class, "Close");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m26_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m26 => __m26_ ??= new(Class, "Close");
         /// <summary>The method reference of Close: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef Close_Method => __m15;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef Close_Method => __m26;
         /// <summary>`Close() -&gt; System.Void`.</summary>
         public void Close()
         {
-            __m15.Invoke(Ptr);
+            __m26.Invoke(Ptr);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m16_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m16 => __m16_ ??= new(Class, "StartParallelDecode");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m27_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m27 => __m27_ ??= new(Class, "LoadLeavingBlobsInSource", "System.Func<System.IO.Stream>");
+        /// <summary>The method reference of LoadLeavingBlobsInSource: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef LoadLeavingBlobsInSource_Method => __m27;
+        /// <summary>`LoadLeavingBlobsInSource(System.Func&lt;System.IO.Stream&gt;) -&gt; System.Void`.</summary>
+        /// <param name="openSource"><c>System.Func&lt;System.IO.Stream&gt;</c></param>
+        public void LoadLeavingBlobsInSource(nint openSource)
+        {
+            __m27.Invoke(Ptr, openSource);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m28_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m28 => __m28_ ??= new(Class, "TryGetBlob", "Newtonsoft.Json.Linq.JToken", "System.ValueTuple<System.Int64,System.Int32,System.Threading.Tasks.Task<System.Byte[]>>&");
+        /// <summary>The method reference of TryGetBlob: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef TryGetBlob_Method => __m28;
+        /// <summary>`TryGetBlob(Newtonsoft.Json.Linq.JToken, System.ValueTuple&lt;System.Int64,System.Int32,System.Threading.Tasks.Task&lt;System.Byte[]&gt;&gt;&amp;) -&gt; System.Boolean`.</summary>
+        /// <param name="token"><c>Newtonsoft.Json.Linq.JToken</c>: pointer to the value (structs, byrefs) or the object</param>
+        /// <param name="blob"><c>System.ValueTuple&lt;System.Int64,System.Int32,System.Threading.Tasks.Task&lt;System.Byte[]&gt;&gt;&amp;</c>: pointer to the value (structs, byrefs) or the object</param>
+        public bool TryGetBlob(nint token, nint blob)
+        {
+            return __m28.Invoke<bool>(Ptr, token, blob);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m29_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m29 => __m29_ ??= new(Class, "StartParallelDecode");
         /// <summary>The method reference of StartParallelDecode: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef StartParallelDecode_Method => __m16;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef StartParallelDecode_Method => __m29;
         /// <summary>`StartParallelDecode() -&gt; System.Void`.</summary>
         public void StartParallelDecode()
         {
-            __m16.Invoke(Ptr);
+            __m29.Invoke(Ptr);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m17_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m17 => __m17_ ??= new(Class, "DecodeBlob", "System.String");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m30_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m30 => __m30_ ??= new(Class, "DecodeBlob", "System.String");
         /// <summary>The method reference of DecodeBlob: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef DecodeBlob_Method => __m17;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef DecodeBlob_Method => __m30;
         /// <summary>`DecodeBlob(System.String) -&gt; System.Byte[]` (static).</summary>
         /// <param name="base64"><c>System.String</c></param>
         public static nint DecodeBlob(string? base64)
         {
-            return __m17.Invoke(0, base64 is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(base64));
+            return __m30.Invoke(0, base64 is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(base64));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m18_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m18 => __m18_ ??= new(Class, "EnterBlock", "System.String");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m31_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m31 => __m31_ ??= new(Class, "DecodeBlob", "System.Func<System.IO.Stream>", "System.Int64", "System.Int32");
+        /// <summary>The method reference of DecodeBlob: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef DecodeBlob_Method_ => __m31;
+        /// <summary>`DecodeBlob(System.Func&lt;System.IO.Stream&gt;, System.Int64, System.Int32) -&gt; System.Byte[]` (static).</summary>
+        /// <param name="openSource"><c>System.Func&lt;System.IO.Stream&gt;</c></param>
+        /// <param name="offset"><c>System.Int64</c></param>
+        /// <param name="length"><c>System.Int32</c></param>
+        public static nint DecodeBlob(nint openSource, long offset, int length)
+        {
+            var p1 = offset;
+            var p2 = length;
+            return __m31.Invoke(0, openSource, (nint)(&p1), (nint)(&p2));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m32_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m32 => __m32_ ??= new(Class, "ReadText", "System.Func<System.IO.Stream>", "System.Int64", "System.Int32");
+        /// <summary>The method reference of ReadText: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef ReadText_Method => __m32;
+        /// <summary>`ReadText(System.Func&lt;System.IO.Stream&gt;, System.Int64, System.Int32) -&gt; System.String` (static).</summary>
+        /// <param name="openSource"><c>System.Func&lt;System.IO.Stream&gt;</c></param>
+        /// <param name="offset"><c>System.Int64</c></param>
+        /// <param name="length"><c>System.Int32</c></param>
+        public static string ReadText(nint openSource, long offset, int length)
+        {
+            var p1 = offset;
+            var p2 = length;
+            return global::Jibbers.Sdk.Interop.Il2Cpp.ReadString(__m32.Invoke(0, openSource, (nint)(&p1), (nint)(&p2)));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m33_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m33 => __m33_ ??= new(Class, "ReadFully", "System.IO.Stream", "System.Byte[]", "System.Int32", "System.Int32");
+        /// <summary>The method reference of ReadFully: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef ReadFully_Method => __m33;
+        /// <summary>`ReadFully(System.IO.Stream, System.Byte[], System.Int32, System.Int32) -&gt; System.Void` (static).</summary>
+        /// <param name="stream"><c>System.IO.Stream</c></param>
+        /// <param name="buffer"><c>System.Byte[]</c></param>
+        /// <param name="offset"><c>System.Int32</c></param>
+        /// <param name="count"><c>System.Int32</c></param>
+        public static void ReadFully(nint stream, nint buffer, int offset, int count)
+        {
+            var p2 = offset;
+            var p3 = count;
+            __m33.Invoke(0, stream, buffer, (nint)(&p2), (nint)(&p3));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m34_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m34 => __m34_ ??= new(Class, "TryDecodeBase64", "System.ReadOnlySpan<System.Byte>", "System.Span<System.Byte>", "System.Boolean", "System.Int32&");
+        /// <summary>The method reference of TryDecodeBase64: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef TryDecodeBase64_Method => __m34;
+        /// <summary>`TryDecodeBase64(System.ReadOnlySpan&lt;System.Byte&gt;, System.Span&lt;System.Byte&gt;, System.Boolean, System.Int32&amp;) -&gt; System.Boolean` (static).</summary>
+        /// <param name="utf8"><c>System.ReadOnlySpan&lt;System.Byte&gt;</c>: pointer to the value (structs, byrefs) or the object</param>
+        /// <param name="bytes"><c>System.Span&lt;System.Byte&gt;</c>: pointer to the value (structs, byrefs) or the object</param>
+        /// <param name="isFinalBlock"><c>System.Boolean</c></param>
+        /// <param name="written"><c>System.Int32&amp;</c>: pointer to the value (structs, byrefs) or the object</param>
+        public static bool TryDecodeBase64(nint utf8, nint bytes, bool isFinalBlock, nint written)
+        {
+            var p2 = isFinalBlock;
+            return __m34.Invoke<bool>(0, utf8, bytes, (nint)(&p2), written);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m35_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m35 => __m35_ ??= new(Class, "EnterBlock", "System.String");
         /// <summary>The method reference of EnterBlock: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef EnterBlock_Method => __m18;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef EnterBlock_Method => __m35;
         /// <summary>`EnterBlock(System.String) -&gt; System.Void`.</summary>
         /// <param name="id"><c>System.String</c></param>
         public void EnterBlock(string? id)
         {
-            __m18.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id));
+            __m35.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m19_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m19 => __m19_ ??= new(Class, "ExitBlock");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m36_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m36 => __m36_ ??= new(Class, "ExitBlock");
         /// <summary>The method reference of ExitBlock: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef ExitBlock_Method => __m19;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef ExitBlock_Method => __m36;
         /// <summary>`ExitBlock() -&gt; System.Void`.</summary>
         public void ExitBlock()
         {
-            __m19.Invoke(Ptr);
+            __m36.Invoke(Ptr);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m20_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m20 => __m20_ ??= new(Class, "TryEnterBlock", "System.String", "System.Boolean");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m37_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m37 => __m37_ ??= new(Class, "TryEnterBlock", "System.String", "System.Boolean");
         /// <summary>The method reference of TryEnterBlock: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef TryEnterBlock_Method => __m20;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef TryEnterBlock_Method => __m37;
         /// <summary>`TryEnterBlock(System.String, System.Boolean) -&gt; System.Boolean`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="present"><c>System.Boolean</c></param>
         public bool TryEnterBlock(string? id, bool present)
         {
             var p1 = present;
-            return __m20.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
+            return __m37.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m21_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m21 => __m21_ ??= new(Class, "SerializeBool", "System.String", "System.Boolean");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m38_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m38 => __m38_ ??= new(Class, "SerializeBool", "System.String", "System.Boolean");
         /// <summary>The method reference of SerializeBool: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeBool_Method => __m21;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeBool_Method => __m38;
         /// <summary>`SerializeBool(System.String, System.Boolean) -&gt; System.Boolean`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>System.Boolean</c></param>
         public bool SerializeBool(string? id, bool value)
         {
             var p1 = value;
-            return __m21.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
+            return __m38.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m22_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m22 => __m22_ ??= new(Class, "SerializeFloat", "System.String", "System.Single");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m39_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m39 => __m39_ ??= new(Class, "SerializeFloat", "System.String", "System.Single");
         /// <summary>The method reference of SerializeFloat: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeFloat_Method => __m22;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeFloat_Method => __m39;
         /// <summary>`SerializeFloat(System.String, System.Single) -&gt; System.Single`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>System.Single</c></param>
         public float SerializeFloat(string? id, float value)
         {
             var p1 = value;
-            return __m22.Invoke<float>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
+            return __m39.Invoke<float>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m23_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m23 => __m23_ ??= new(Class, "SerializeDouble", "System.String", "System.Double");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m40_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m40 => __m40_ ??= new(Class, "SerializeDouble", "System.String", "System.Double");
         /// <summary>The method reference of SerializeDouble: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeDouble_Method => __m23;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeDouble_Method => __m40;
         /// <summary>`SerializeDouble(System.String, System.Double) -&gt; System.Double`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>System.Double</c></param>
         public double SerializeDouble(string? id, double value)
         {
             var p1 = value;
-            return __m23.Invoke<double>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
+            return __m40.Invoke<double>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m24_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m24 => __m24_ ??= new(Class, "SerializeInt", "System.String", "System.Int32");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m41_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m41 => __m41_ ??= new(Class, "SerializeInt", "System.String", "System.Int32");
         /// <summary>The method reference of SerializeInt: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeInt_Method => __m24;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeInt_Method => __m41;
         /// <summary>`SerializeInt(System.String, System.Int32) -&gt; System.Int32`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>System.Int32</c></param>
         public int SerializeInt(string? id, int value)
         {
             var p1 = value;
-            return __m24.Invoke<int>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
+            return __m41.Invoke<int>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m25_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m25 => __m25_ ??= new(Class, "SerializeString", "System.String", "System.String");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m42_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m42 => __m42_ ??= new(Class, "SerializeString", "System.String", "System.String");
         /// <summary>The method reference of SerializeString: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeString_Method => __m25;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeString_Method => __m42;
         /// <summary>`SerializeString(System.String, System.String) -&gt; System.String`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>System.String</c></param>
         public string SerializeString(string? id, string? value)
         {
-            return global::Jibbers.Sdk.Interop.Il2Cpp.ReadString(__m25.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), value is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(value)));
+            return global::Jibbers.Sdk.Interop.Il2Cpp.ReadString(__m42.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), value is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(value)));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m26_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m26 => __m26_ ??= new(Class, "SerializeOptionalBool", "System.String", "System.Boolean", "System.Boolean");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m43_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m43 => __m43_ ??= new(Class, "SerializeOptionalBool", "System.String", "System.Boolean", "System.Boolean");
         /// <summary>The method reference of SerializeOptionalBool: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalBool_Method => __m26;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalBool_Method => __m43;
         /// <summary>`SerializeOptionalBool(System.String, System.Boolean, System.Boolean) -&gt; System.Boolean`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>System.Boolean</c></param>
@@ -884,12 +1023,12 @@ namespace Jibbers.Interop.Game
         {
             var p1 = value;
             var p2 = defaultValue;
-            return __m26.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
+            return __m43.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m27_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m27 => __m27_ ??= new(Class, "SerializeOptionalFloat", "System.String", "System.Single", "System.Single");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m44_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m44 => __m44_ ??= new(Class, "SerializeOptionalFloat", "System.String", "System.Single", "System.Single");
         /// <summary>The method reference of SerializeOptionalFloat: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalFloat_Method => __m27;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalFloat_Method => __m44;
         /// <summary>`SerializeOptionalFloat(System.String, System.Single, System.Single) -&gt; System.Single`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>System.Single</c></param>
@@ -898,12 +1037,12 @@ namespace Jibbers.Interop.Game
         {
             var p1 = value;
             var p2 = defaultValue;
-            return __m27.Invoke<float>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
+            return __m44.Invoke<float>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m28_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m28 => __m28_ ??= new(Class, "SerializeOptionalInt", "System.String", "System.Int32", "System.Int32");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m45_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m45 => __m45_ ??= new(Class, "SerializeOptionalInt", "System.String", "System.Int32", "System.Int32");
         /// <summary>The method reference of SerializeOptionalInt: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalInt_Method => __m28;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalInt_Method => __m45;
         /// <summary>`SerializeOptionalInt(System.String, System.Int32, System.Int32) -&gt; System.Int32`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>System.Int32</c></param>
@@ -912,48 +1051,48 @@ namespace Jibbers.Interop.Game
         {
             var p1 = value;
             var p2 = defaultValue;
-            return __m28.Invoke<int>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
+            return __m45.Invoke<int>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m29_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m29 => __m29_ ??= new(Class, "SerializeOptionalString", "System.String", "System.String", "System.String");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m46_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m46 => __m46_ ??= new(Class, "SerializeOptionalString", "System.String", "System.String", "System.String");
         /// <summary>The method reference of SerializeOptionalString: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalString_Method => __m29;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalString_Method => __m46;
         /// <summary>`SerializeOptionalString(System.String, System.String, System.String) -&gt; System.String`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>System.String</c></param>
         /// <param name="defaultValue"><c>System.String</c></param>
         public string SerializeOptionalString(string? id, string? value, string? defaultValue)
         {
-            return global::Jibbers.Sdk.Interop.Il2Cpp.ReadString(__m29.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), value is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(value), defaultValue is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(defaultValue)));
+            return global::Jibbers.Sdk.Interop.Il2Cpp.ReadString(__m46.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), value is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(value), defaultValue is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(defaultValue)));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m30_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m30 => __m30_ ??= new(Class, "SerializeVector2", "System.String", "UnityEngine.Vector2");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m47_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m47 => __m47_ ??= new(Class, "SerializeVector2", "System.String", "UnityEngine.Vector2");
         /// <summary>The method reference of SerializeVector2: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeVector2_Method => __m30;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeVector2_Method => __m47;
         /// <summary>`SerializeVector2(System.String, UnityEngine.Vector2) -&gt; UnityEngine.Vector2`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>UnityEngine.Vector2</c></param>
         public global::Jibbers.Sdk.Vector2 SerializeVector2(string? id, global::Jibbers.Sdk.Vector2 value)
         {
             var p1 = value;
-            return __m30.Invoke<global::Jibbers.Sdk.Vector2>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
+            return __m47.Invoke<global::Jibbers.Sdk.Vector2>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m31_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m31 => __m31_ ??= new(Class, "SerializeVector3", "System.String", "UnityEngine.Vector3");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m48_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m48 => __m48_ ??= new(Class, "SerializeVector3", "System.String", "UnityEngine.Vector3");
         /// <summary>The method reference of SerializeVector3: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeVector3_Method => __m31;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeVector3_Method => __m48;
         /// <summary>`SerializeVector3(System.String, UnityEngine.Vector3) -&gt; UnityEngine.Vector3`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>UnityEngine.Vector3</c></param>
         public global::Jibbers.Sdk.Vector3 SerializeVector3(string? id, global::Jibbers.Sdk.Vector3 value)
         {
             var p1 = value;
-            return __m31.Invoke<global::Jibbers.Sdk.Vector3>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
+            return __m48.Invoke<global::Jibbers.Sdk.Vector3>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m32_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m32 => __m32_ ??= new(Class, "SerializeOptionalVector2", "System.String", "UnityEngine.Vector2", "UnityEngine.Vector2");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m49_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m49 => __m49_ ??= new(Class, "SerializeOptionalVector2", "System.String", "UnityEngine.Vector2", "UnityEngine.Vector2");
         /// <summary>The method reference of SerializeOptionalVector2: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalVector2_Method => __m32;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalVector2_Method => __m49;
         /// <summary>`SerializeOptionalVector2(System.String, UnityEngine.Vector2, UnityEngine.Vector2) -&gt; UnityEngine.Vector2`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>UnityEngine.Vector2</c></param>
@@ -962,12 +1101,12 @@ namespace Jibbers.Interop.Game
         {
             var p1 = value;
             var p2 = defaultValue;
-            return __m32.Invoke<global::Jibbers.Sdk.Vector2>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
+            return __m49.Invoke<global::Jibbers.Sdk.Vector2>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m33_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m33 => __m33_ ??= new(Class, "SerializeOptionalVector3", "System.String", "UnityEngine.Vector3", "UnityEngine.Vector3");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m50_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m50 => __m50_ ??= new(Class, "SerializeOptionalVector3", "System.String", "UnityEngine.Vector3", "UnityEngine.Vector3");
         /// <summary>The method reference of SerializeOptionalVector3: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalVector3_Method => __m33;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalVector3_Method => __m50;
         /// <summary>`SerializeOptionalVector3(System.String, UnityEngine.Vector3, UnityEngine.Vector3) -&gt; UnityEngine.Vector3`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>UnityEngine.Vector3</c></param>
@@ -976,24 +1115,24 @@ namespace Jibbers.Interop.Game
         {
             var p1 = value;
             var p2 = defaultValue;
-            return __m33.Invoke<global::Jibbers.Sdk.Vector3>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
+            return __m50.Invoke<global::Jibbers.Sdk.Vector3>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m34_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m34 => __m34_ ??= new(Class, "SerializeQuaternion", "System.String", "UnityEngine.Quaternion");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m51_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m51 => __m51_ ??= new(Class, "SerializeQuaternion", "System.String", "UnityEngine.Quaternion");
         /// <summary>The method reference of SerializeQuaternion: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeQuaternion_Method => __m34;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeQuaternion_Method => __m51;
         /// <summary>`SerializeQuaternion(System.String, UnityEngine.Quaternion) -&gt; UnityEngine.Quaternion`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>UnityEngine.Quaternion</c></param>
         public global::Jibbers.Sdk.Quaternion SerializeQuaternion(string? id, global::Jibbers.Sdk.Quaternion value)
         {
             var p1 = value;
-            return __m34.Invoke<global::Jibbers.Sdk.Quaternion>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
+            return __m51.Invoke<global::Jibbers.Sdk.Quaternion>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m35_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m35 => __m35_ ??= new(Class, "SerializeOptionalQuaternion", "System.String", "UnityEngine.Quaternion", "UnityEngine.Quaternion");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m52_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m52 => __m52_ ??= new(Class, "SerializeOptionalQuaternion", "System.String", "UnityEngine.Quaternion", "UnityEngine.Quaternion");
         /// <summary>The method reference of SerializeOptionalQuaternion: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalQuaternion_Method => __m35;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeOptionalQuaternion_Method => __m52;
         /// <summary>`SerializeOptionalQuaternion(System.String, UnityEngine.Quaternion, UnityEngine.Quaternion) -&gt; UnityEngine.Quaternion`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>UnityEngine.Quaternion</c></param>
@@ -1002,47 +1141,47 @@ namespace Jibbers.Interop.Game
         {
             var p1 = value;
             var p2 = defaultValue;
-            return __m35.Invoke<global::Jibbers.Sdk.Quaternion>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
+            return __m52.Invoke<global::Jibbers.Sdk.Quaternion>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), (nint)(&p1), (nint)(&p2));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m36_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m36 => __m36_ ??= new(Class, "SerializeBytes", "System.String", "System.Byte[]");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m53_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m53 => __m53_ ??= new(Class, "SerializeBytes", "System.String", "System.Byte[]");
         /// <summary>The method reference of SerializeBytes: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeBytes_Method => __m36;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeBytes_Method => __m53;
         /// <summary>`SerializeBytes(System.String, System.Byte[]) -&gt; System.Byte[]`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="data"><c>System.Byte[]</c></param>
         public nint SerializeBytes(string? id, nint data)
         {
-            return __m36.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), data);
+            return __m53.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), data);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m37_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m37 => __m37_ ??= new(Class, "SerializeArray", "System.String", "T[]&", "System.Func<System.String,T,T>");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m54_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m54 => __m54_ ??= new(Class, "SerializeArray", "System.String", "T[]&", "System.Func<System.String,T,T>");
         /// <summary>The method reference of SerializeArray: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeArray_Method => __m37;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeArray_Method => __m54;
         /// <summary>`SerializeArray(System.String, T[]&amp;, System.Func&lt;System.String,T,T&gt;) -&gt; System.Void`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="array"><c>T[]&amp;</c>: pointer to the value (structs, byrefs) or the object</param>
         /// <param name="func"><c>System.Func&lt;System.String,T,T&gt;</c></param>
         public void SerializeArray(string? id, nint array, nint func)
         {
-            __m37.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), array, func);
+            __m54.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), array, func);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m38_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m38 => __m38_ ??= new(Class, "SerializeSerializableArray", "System.String", "T[]&", "System.Func<T>");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m55_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m55 => __m55_ ??= new(Class, "SerializeSerializableArray", "System.String", "T[]&", "System.Func<T>");
         /// <summary>The method reference of SerializeSerializableArray: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeSerializableArray_Method => __m38;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeSerializableArray_Method => __m55;
         /// <summary>`SerializeSerializableArray(System.String, T[]&amp;, System.Func&lt;T&gt;) -&gt; System.Void`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="array"><c>T[]&amp;</c>: pointer to the value (structs, byrefs) or the object</param>
         /// <param name="factory"><c>System.Func&lt;T&gt;</c></param>
         public void SerializeSerializableArray(string? id, nint array, nint factory)
         {
-            __m38.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), array, factory);
+            __m55.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), array, factory);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m39_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m39 => __m39_ ??= new(Class, "SerializeSerializableDict", "System.String", "System.Collections.Generic.Dictionary<System.String,T>&", "System.Func<System.String,T>", "System.Boolean");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m56_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m56 => __m56_ ??= new(Class, "SerializeSerializableDict", "System.String", "System.Collections.Generic.Dictionary<System.String,T>&", "System.Func<System.String,T>", "System.Boolean");
         /// <summary>The method reference of SerializeSerializableDict: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeSerializableDict_Method => __m39;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SerializeSerializableDict_Method => __m56;
         /// <summary>`SerializeSerializableDict(System.String, System.Collections.Generic.Dictionary&lt;System.String,T&gt;&amp;, System.Func&lt;System.String,T&gt;, System.Boolean) -&gt; System.Void`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="dict"><c>System.Collections.Generic.Dictionary&lt;System.String,T&gt;&amp;</c>: pointer to the value (structs, byrefs) or the object</param>
@@ -1051,23 +1190,23 @@ namespace Jibbers.Interop.Game
         public void SerializeSerializableDict(string? id, nint dict, nint factory, bool enterBlocks)
         {
             var p3 = enterBlocks;
-            __m39.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), dict, factory, (nint)(&p3));
+            __m56.Invoke(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), dict, factory, (nint)(&p3));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m40_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m40 => __m40_ ??= new(Class, "AddValue", "System.String", "System.Object");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m57_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m57 => __m57_ ??= new(Class, "AddValue", "System.String", "System.Object");
         /// <summary>The method reference of AddValue: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef AddValue_Method => __m40;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef AddValue_Method => __m57;
         /// <summary>`AddValue(System.String, System.Object) -&gt; System.Boolean`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="value"><c>System.Object</c></param>
         public bool AddValue(string? id, nint value)
         {
-            return __m40.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), value);
+            return __m57.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), value);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m41_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m41 => __m41_ ??= new(Class, "TryGet", "System.String", "T&", "System.Boolean", "System.Boolean");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m58_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m58 => __m58_ ??= new(Class, "TryGet", "System.String", "T&", "System.Boolean", "System.Boolean");
         /// <summary>The method reference of TryGet: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef TryGet_Method => __m41;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef TryGet_Method => __m58;
         /// <summary>`TryGet(System.String, T&amp;, System.Boolean, System.Boolean) -&gt; System.Boolean`.</summary>
         /// <param name="id"><c>System.String</c></param>
         /// <param name="result"><c>T&amp;</c>: pointer to the value (structs, byrefs) or the object</param>
@@ -1077,36 +1216,36 @@ namespace Jibbers.Interop.Game
         {
             var p2 = ignoreWarnings;
             var p3 = strongTyped;
-            return __m41.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), result, (nint)(&p2), (nint)(&p3));
+            return __m58.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id), result, (nint)(&p2), (nint)(&p3));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m42_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m42 => __m42_ ??= new(Class, "EnumerateKeys");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m59_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m59 => __m59_ ??= new(Class, "EnumerateKeys");
         /// <summary>The method reference of EnumerateKeys: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef EnumerateKeys_Method => __m42;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef EnumerateKeys_Method => __m59;
         /// <summary>`EnumerateKeys() -&gt; System.Collections.Generic.IEnumerable&lt;System.String&gt;`.</summary>
         public nint EnumerateKeys()
         {
-            return __m42.Invoke(Ptr);
+            return __m59.Invoke(Ptr);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m43_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m43 => __m43_ ??= new(Class, "IsType", "System.String");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m60_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m60 => __m60_ ??= new(Class, "IsType", "System.String");
         /// <summary>The method reference of IsType: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef IsType_Method => __m43;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef IsType_Method => __m60;
         /// <summary>`IsType(System.String) -&gt; System.Boolean`.</summary>
         /// <param name="id"><c>System.String</c></param>
         public bool IsType(string? id)
         {
-            return __m43.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id));
+            return __m60.Invoke<bool>(Ptr, id is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(id));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m44_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m44 => __m44_ ??= new(Class, ".ctor");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m61_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m61 => __m61_ ??= new(Class, ".ctor");
         /// <summary>The method reference of New: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef New_Method => __m44;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef New_Method => __m61;
         /// <summary>`.ctor() -&gt; System.Void`.</summary>
         public static JsonSerializer New()
         {
             var __o = Class.Class.New();
-            __m44.Invoke(__o);
+            __m61.Invoke(__o);
             return new(__o);
         }
     }
@@ -1146,10 +1285,388 @@ namespace Jibbers.Interop.Game
         }
     }
 
+    /// <summary>Raw binding of <c>JsonSerializer.Base64RangeStream</c> (fun.jibbers.map-tools.dll, derives from System.IO.Stream).</summary>
+    public readonly unsafe partial struct JsonSerializer_Base64RangeStream : global::Jibbers.Sdk.IGameObject
+    {
+        /// <summary>The class.</summary>
+        public static readonly global::Jibbers.Sdk.Symbols.RawClassRef Class = new("fun.jibbers.map-tools.dll", "", "JsonSerializer/Base64RangeStream");
+        /// <summary>The object pointer.</summary>
+        public nint Ptr { get; }
+        /// <summary>Wraps an object pointer.</summary>
+        public JsonSerializer_Base64RangeStream(nint ptr) { Ptr = ptr; }
+        /// <summary>Whether the pointer is null.</summary>
+        public bool IsNull => Ptr == 0;
+        /// <summary>The object pointer, for any API taking one (<c>Unity.Call(x, ...)</c>).</summary>
+        public static implicit operator nint(JsonSerializer_Base64RangeStream o) => o.Ptr;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f0_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f0 => __f0_ ??= new(Class, "source");
+        /// <summary>Field `source: System.IO.Stream`.</summary>
+        public nint source { get => __f0.GetObject(Ptr); set => __f0.SetObject(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f1_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f1 => __f1_ ??= new(Class, "encoded");
+        /// <summary>Field `encoded: System.Byte[]`.</summary>
+        public nint encoded { get => __f1.GetObject(Ptr); set => __f1.SetObject(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f2_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f2 => __f2_ ??= new(Class, "decoded");
+        /// <summary>Field `decoded: System.Byte[]`.</summary>
+        public nint decoded { get => __f2.GetObject(Ptr); set => __f2.SetObject(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f3_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f3 => __f3_ ??= new(Class, "remainingEncoded");
+        /// <summary>Field `remainingEncoded: System.Int64`.</summary>
+        public long remainingEncoded { get => __f3.Get<long>(Ptr); set => __f3.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f4_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f4 => __f4_ ??= new(Class, "decodedStart");
+        /// <summary>Field `decodedStart: System.Int32`.</summary>
+        public int decodedStart { get => __f4.Get<int>(Ptr); set => __f4.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f5_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f5 => __f5_ ??= new(Class, "decodedEnd");
+        /// <summary>Field `decodedEnd: System.Int32`.</summary>
+        public int decodedEnd { get => __f5.Get<int>(Ptr); set => __f5.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m6_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m6 => __m6_ ??= new(Class, "get_CanRead");
+        /// <summary>The method reference of get_CanRead: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_CanRead_Method => __m6;
+        /// <summary>`get_CanRead() -&gt; System.Boolean`.</summary>
+        public bool get_CanRead()
+        {
+            return __m6.Invoke<bool>(Ptr);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m7_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m7 => __m7_ ??= new(Class, "get_CanSeek");
+        /// <summary>The method reference of get_CanSeek: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_CanSeek_Method => __m7;
+        /// <summary>`get_CanSeek() -&gt; System.Boolean`.</summary>
+        public bool get_CanSeek()
+        {
+            return __m7.Invoke<bool>(Ptr);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m8_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m8 => __m8_ ??= new(Class, "get_CanWrite");
+        /// <summary>The method reference of get_CanWrite: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_CanWrite_Method => __m8;
+        /// <summary>`get_CanWrite() -&gt; System.Boolean`.</summary>
+        public bool get_CanWrite()
+        {
+            return __m8.Invoke<bool>(Ptr);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m9_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m9 => __m9_ ??= new(Class, "get_Length");
+        /// <summary>The method reference of get_Length: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_Length_Method => __m9;
+        /// <summary>`get_Length() -&gt; System.Int64`.</summary>
+        public long get_Length()
+        {
+            return __m9.Invoke<long>(Ptr);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m10_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m10 => __m10_ ??= new(Class, "get_Position");
+        /// <summary>The method reference of get_Position: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_Position_Method => __m10;
+        /// <summary>`get_Position() -&gt; System.Int64`.</summary>
+        public long get_Position()
+        {
+            return __m10.Invoke<long>(Ptr);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m11_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m11 => __m11_ ??= new(Class, "set_Position", "System.Int64");
+        /// <summary>The method reference of set_Position: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef set_Position_Method => __m11;
+        /// <summary>`set_Position(System.Int64) -&gt; System.Void`.</summary>
+        /// <param name="value"><c>System.Int64</c></param>
+        public void set_Position(long value)
+        {
+            var p0 = value;
+            __m11.Invoke(Ptr, (nint)(&p0));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m12_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m12 => __m12_ ??= new(Class, ".ctor", "System.IO.Stream", "System.Int64", "System.Int64");
+        /// <summary>The method reference of New: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef New_Method => __m12;
+        /// <summary>`.ctor(System.IO.Stream, System.Int64, System.Int64) -&gt; System.Void`.</summary>
+        /// <param name="source"><c>System.IO.Stream</c></param>
+        /// <param name="offset"><c>System.Int64</c></param>
+        /// <param name="length"><c>System.Int64</c></param>
+        public static JsonSerializer_Base64RangeStream New(nint source, long offset, long length)
+        {
+            var p1 = offset;
+            var p2 = length;
+            var __o = Class.Class.New();
+            __m12.Invoke(__o, source, (nint)(&p1), (nint)(&p2));
+            return new(__o);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m13_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m13 => __m13_ ??= new(Class, "Read", "System.Byte[]", "System.Int32", "System.Int32");
+        /// <summary>The method reference of Read: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef Read_Method => __m13;
+        /// <summary>`Read(System.Byte[], System.Int32, System.Int32) -&gt; System.Int32`.</summary>
+        /// <param name="buffer"><c>System.Byte[]</c></param>
+        /// <param name="offset"><c>System.Int32</c></param>
+        /// <param name="count"><c>System.Int32</c></param>
+        public int Read(nint buffer, int offset, int count)
+        {
+            var p1 = offset;
+            var p2 = count;
+            return __m13.Invoke<int>(Ptr, buffer, (nint)(&p1), (nint)(&p2));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m14_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m14 => __m14_ ??= new(Class, "Flush");
+        /// <summary>The method reference of Flush: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef Flush_Method => __m14;
+        /// <summary>`Flush() -&gt; System.Void`.</summary>
+        public void Flush()
+        {
+            __m14.Invoke(Ptr);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m15_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m15 => __m15_ ??= new(Class, "Seek", "System.Int64", "System.IO.SeekOrigin");
+        /// <summary>The method reference of Seek: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef Seek_Method => __m15;
+        /// <summary>`Seek(System.Int64, System.IO.SeekOrigin) -&gt; System.Int64`.</summary>
+        /// <param name="offset"><c>System.Int64</c></param>
+        /// <param name="origin"><c>System.IO.SeekOrigin</c>: pointer to the value (structs, byrefs) or the object</param>
+        public long Seek(long offset, nint origin)
+        {
+            var p0 = offset;
+            return __m15.Invoke<long>(Ptr, (nint)(&p0), origin);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m16_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m16 => __m16_ ??= new(Class, "SetLength", "System.Int64");
+        /// <summary>The method reference of SetLength: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SetLength_Method => __m16;
+        /// <summary>`SetLength(System.Int64) -&gt; System.Void`.</summary>
+        /// <param name="value"><c>System.Int64</c></param>
+        public void SetLength(long value)
+        {
+            var p0 = value;
+            __m16.Invoke(Ptr, (nint)(&p0));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m17_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m17 => __m17_ ??= new(Class, "Write", "System.Byte[]", "System.Int32", "System.Int32");
+        /// <summary>The method reference of Write: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef Write_Method => __m17;
+        /// <summary>`Write(System.Byte[], System.Int32, System.Int32) -&gt; System.Void`.</summary>
+        /// <param name="buffer"><c>System.Byte[]</c></param>
+        /// <param name="offset"><c>System.Int32</c></param>
+        /// <param name="count"><c>System.Int32</c></param>
+        public void Write(nint buffer, int offset, int count)
+        {
+            var p1 = offset;
+            var p2 = count;
+            __m17.Invoke(Ptr, buffer, (nint)(&p1), (nint)(&p2));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m18_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m18 => __m18_ ??= new(Class, "Dispose", "System.Boolean");
+        /// <summary>The method reference of Dispose: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef Dispose_Method => __m18;
+        /// <summary>`Dispose(System.Boolean) -&gt; System.Void`.</summary>
+        /// <param name="disposing"><c>System.Boolean</c></param>
+        public void Dispose(bool disposing)
+        {
+            var p0 = disposing;
+            __m18.Invoke(Ptr, (nint)(&p0));
+        }
+    }
+
 }
 
 namespace Jibbers.Interop.Jibbers.MapTools
 {
+    /// <summary>Raw binding of <c>Jibbers.MapTools.FenceBuilder</c> (fun.jibbers.map-tools.dll, derives from UnityEngine.MonoBehaviour).</summary>
+    public readonly unsafe partial struct FenceBuilder : global::Jibbers.Sdk.IGameObject
+    {
+        /// <summary>The class.</summary>
+        public static readonly global::Jibbers.Sdk.Symbols.RawClassRef Class = new("fun.jibbers.map-tools.dll", "Jibbers.MapTools", "FenceBuilder");
+        /// <summary>The object pointer.</summary>
+        public nint Ptr { get; }
+        /// <summary>Wraps an object pointer.</summary>
+        public FenceBuilder(nint ptr) { Ptr = ptr; }
+        /// <summary>Whether the pointer is null.</summary>
+        public bool IsNull => Ptr == 0;
+        /// <summary>The object pointer, for any API taking one (<c>Unity.Call(x, ...)</c>).</summary>
+        public static implicit operator nint(FenceBuilder o) => o.Ptr;
+        /// <summary>Every live instance. Main thread.</summary>
+        public static FenceBuilder[] Live() => global::System.Linq.Enumerable.ToArray(global::System.Linq.Enumerable.Select(Class.Live(), p => new FenceBuilder(p)));
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f0_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f0 => __f0_ ??= new(Class, "SamplesPerSegment");
+        /// <summary>Field `SamplesPerSegment: System.Int32` (static).</summary>
+        public static int SamplesPerSegment { get => __f0.Get<int>(0); set => __f0.Set(0, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f1_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f1 => __f1_ ??= new(Class, "HolderName");
+        /// <summary>Field `HolderName: System.String` (static).</summary>
+        public static string HolderName { get => __f1.GetString(0); set => __f1.SetString(0, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f2_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f2 => __f2_ ??= new(Class, "points");
+        /// <summary>Field `points: System.Collections.Generic.List&lt;UnityEngine.Vector3&gt;`.</summary>
+        public nint points { get => __f2.GetObject(Ptr); set => __f2.SetObject(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f3_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f3 => __f3_ ??= new(Class, "followGround");
+        /// <summary>Field `followGround: System.Boolean`.</summary>
+        public bool followGround { get => __f3.Get<bool>(Ptr); set => __f3.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f4_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f4 => __f4_ ??= new(Class, "catalog");
+        /// <summary>Field `catalog: Jibbers.MapTools.FenceCatalog`.</summary>
+        public global::Jibbers.Interop.Jibbers.MapTools.FenceCatalog catalog { get => new(__f4.GetObject(Ptr)); set => __f4.SetObject(Ptr, value.Ptr); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f5_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f5 => __f5_ ??= new(Class, "entryIndex");
+        /// <summary>Field `entryIndex: System.Int32`.</summary>
+        public int entryIndex { get => __f5.Get<int>(Ptr); set => __f5.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f6_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f6 => __f6_ ??= new(Class, "spacing");
+        /// <summary>Field `spacing: System.Single`.</summary>
+        public float spacing { get => __f6.Get<float>(Ptr); set => __f6.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f7_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f7 => __f7_ ??= new(Class, "alignToLine");
+        /// <summary>Field `alignToLine: System.Boolean`.</summary>
+        public bool alignToLine { get => __f7.Get<bool>(Ptr); set => __f7.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f8_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f8 => __f8_ ??= new(Class, "pivotAtStart");
+        /// <summary>Field `pivotAtStart: System.Boolean`.</summary>
+        public bool pivotAtStart { get => __f8.Get<bool>(Ptr); set => __f8.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f9_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f9 => __f9_ ??= new(Class, "yawOffset");
+        /// <summary>Field `yawOffset: System.Single`.</summary>
+        public float yawOffset { get => __f9.Get<float>(Ptr); set => __f9.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f10_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f10 => __f10_ ??= new(Class, "parentUnderThis");
+        /// <summary>Field `parentUnderThis: System.Boolean`.</summary>
+        public bool parentUnderThis { get => __f10.Get<bool>(Ptr); set => __f10.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f11_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f11 => __f11_ ??= new(Class, "seed");
+        /// <summary>Field `seed: System.Int32`.</summary>
+        public int seed { get => __f11.Get<int>(Ptr); set => __f11.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f12_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f12 => __f12_ ??= new(Class, "randomYaw");
+        /// <summary>Field `randomYaw: System.Single`.</summary>
+        public float randomYaw { get => __f12.Get<float>(Ptr); set => __f12.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f13_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f13 => __f13_ ??= new(Class, "randomScale");
+        /// <summary>Field `randomScale: UnityEngine.Vector2`.</summary>
+        public global::Jibbers.Sdk.Vector2 randomScale { get => __f13.Get<global::Jibbers.Sdk.Vector2>(Ptr); set => __f13.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f14_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f14 => __f14_ ??= new(Class, "randomizePosts");
+        /// <summary>Field `randomizePosts: System.Boolean`.</summary>
+        public bool randomizePosts { get => __f14.Get<bool>(Ptr); set => __f14.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f15_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f15 => __f15_ ??= new(Class, "holder");
+        /// <summary>Field `holder: UnityEngine.Transform`.</summary>
+        public global::Jibbers.Interop.UnityEngine.Transform holder { get => new(__f15.GetObject(Ptr)); set => __f15.SetObject(Ptr, value.Ptr); }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m16_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m16 => __m16_ ??= new(Class, "get_Entry");
+        /// <summary>The method reference of get_Entry: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_Entry_Method => __m16;
+        /// <summary>`get_Entry() -&gt; Jibbers.MapTools.FenceCatalog.Entry`.</summary>
+        public global::Jibbers.Interop.Jibbers.MapTools.FenceCatalog_Entry get_Entry()
+        {
+            return new(__m16.Invoke(Ptr));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m17_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m17 => __m17_ ??= new(Class, "BakePath");
+        /// <summary>The method reference of BakePath: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef BakePath_Method => __m17;
+        /// <summary>`BakePath() -&gt; Jibbers.MapTools.SkiLineBake`.</summary>
+        public global::Jibbers.Interop.Jibbers.MapTools.SkiLineBake BakePath()
+        {
+            return new(__m17.Invoke(Ptr));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m18_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m18 => __m18_ ??= new(Class, "GetHolder", "System.Boolean");
+        /// <summary>The method reference of GetHolder: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef GetHolder_Method => __m18;
+        /// <summary>`GetHolder(System.Boolean) -&gt; UnityEngine.Transform`.</summary>
+        /// <param name="createIfMissing"><c>System.Boolean</c></param>
+        public global::Jibbers.Interop.UnityEngine.Transform GetHolder(bool createIfMissing)
+        {
+            var p0 = createIfMissing;
+            return new(__m18.Invoke(Ptr, (nint)(&p0)));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m19_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m19 => __m19_ ??= new(Class, "GroundHeightAt", "UnityEngine.Vector3", "System.Single&");
+        /// <summary>The method reference of GroundHeightAt: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef GroundHeightAt_Method => __m19;
+        /// <summary>`GroundHeightAt(UnityEngine.Vector3, System.Single&amp;) -&gt; System.Boolean` (static).</summary>
+        /// <param name="world"><c>UnityEngine.Vector3</c></param>
+        /// <param name="height"><c>System.Single&amp;</c>: pointer to the value (structs, byrefs) or the object</param>
+        public static bool GroundHeightAt(global::Jibbers.Sdk.Vector3 world, nint height)
+        {
+            var p0 = world;
+            return __m19.Invoke<bool>(0, (nint)(&p0), height);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m20_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m20 => __m20_ ??= new(Class, ".ctor");
+        /// <summary>The method reference of New: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef New_Method => __m20;
+        /// <summary>`.ctor() -&gt; System.Void`.</summary>
+        public static FenceBuilder New()
+        {
+            var __o = Class.Class.New();
+            __m20.Invoke(__o);
+            return new(__o);
+        }
+    }
+
+    /// <summary>Raw binding of <c>Jibbers.MapTools.FenceCatalog</c> (fun.jibbers.map-tools.dll, derives from UnityEngine.ScriptableObject).</summary>
+    public readonly unsafe partial struct FenceCatalog : global::Jibbers.Sdk.IGameObject
+    {
+        /// <summary>The class.</summary>
+        public static readonly global::Jibbers.Sdk.Symbols.RawClassRef Class = new("fun.jibbers.map-tools.dll", "Jibbers.MapTools", "FenceCatalog");
+        /// <summary>The object pointer.</summary>
+        public nint Ptr { get; }
+        /// <summary>Wraps an object pointer.</summary>
+        public FenceCatalog(nint ptr) { Ptr = ptr; }
+        /// <summary>Whether the pointer is null.</summary>
+        public bool IsNull => Ptr == 0;
+        /// <summary>The object pointer, for any API taking one (<c>Unity.Call(x, ...)</c>).</summary>
+        public static implicit operator nint(FenceCatalog o) => o.Ptr;
+        /// <summary>Every live instance. Main thread.</summary>
+        public static FenceCatalog[] Live() => global::System.Linq.Enumerable.ToArray(global::System.Linq.Enumerable.Select(Class.Live(), p => new FenceCatalog(p)));
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f0_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f0 => __f0_ ??= new(Class, "entries");
+        /// <summary>Field `entries: System.Collections.Generic.List&lt;Jibbers.MapTools.FenceCatalog.Entry&gt;`.</summary>
+        public nint entries { get => __f0.GetObject(Ptr); set => __f0.SetObject(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m1_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m1 => __m1_ ??= new(Class, "Get", "System.Int32");
+        /// <summary>The method reference of Get: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef Get_Method => __m1;
+        /// <summary>`Get(System.Int32) -&gt; Jibbers.MapTools.FenceCatalog.Entry`.</summary>
+        /// <param name="index"><c>System.Int32</c></param>
+        public global::Jibbers.Interop.Jibbers.MapTools.FenceCatalog_Entry Get(int index)
+        {
+            var p0 = index;
+            return new(__m1.Invoke(Ptr, (nint)(&p0)));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m2_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m2 => __m2_ ??= new(Class, "AxisToVector", "Jibbers.MapTools.FenceCatalog.Axis");
+        /// <summary>The method reference of AxisToVector: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef AxisToVector_Method => __m2;
+        /// <summary>`AxisToVector(Jibbers.MapTools.FenceCatalog.Axis) -&gt; UnityEngine.Vector3` (static).</summary>
+        /// <param name="axis"><c>Jibbers.MapTools.FenceCatalog.Axis</c></param>
+        public static global::Jibbers.Sdk.Vector3 AxisToVector(int axis)
+        {
+            var p0 = axis;
+            return __m2.Invoke<global::Jibbers.Sdk.Vector3>(0, (nint)(&p0));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m3_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m3 => __m3_ ??= new(Class, "DefaultSegments");
+        /// <summary>The method reference of DefaultSegments: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef DefaultSegments_Method => __m3;
+        /// <summary>`DefaultSegments() -&gt; System.Collections.Generic.List&lt;Jibbers.MapTools.FenceCatalog.Segment&gt;` (static).</summary>
+        public static nint DefaultSegments()
+        {
+            return __m3.Invoke(0);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m4_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m4 => __m4_ ??= new(Class, ".ctor");
+        /// <summary>The method reference of New: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef New_Method => __m4;
+        /// <summary>`.ctor() -&gt; System.Void`.</summary>
+        public static FenceCatalog New()
+        {
+            var __o = Class.Class.New();
+            __m4.Invoke(__o);
+            return new(__o);
+        }
+    }
+
     /// <summary>Raw binding of <c>Jibbers.MapTools.Formation</c> (fun.jibbers.map-tools.dll, derives from System.Object).</summary>
     public readonly unsafe partial struct Formation : global::Jibbers.Sdk.IGameObject
     {
@@ -6524,9 +7041,23 @@ namespace Jibbers.Interop.Jibbers.MapTools
             return __m1.Invoke<global::Jibbers.Sdk.Vector3>(0, nodes, (nint)(&p1), (nint)(&p2));
         }
         static global::Jibbers.Sdk.Symbols.RawMethodRef? __m2_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m2 => __m2_ ??= new(Class, "CatmullRom", "UnityEngine.Vector3", "UnityEngine.Vector3", "UnityEngine.Vector3", "UnityEngine.Vector3", "System.Single");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m2 => __m2_ ??= new(Class, "GetPoint", "System.Collections.Generic.IList<UnityEngine.Vector3>", "System.Int32", "System.Single");
+        /// <summary>The method reference of GetPoint_: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef GetPoint__Method => __m2;
+        /// <summary>`GetPoint(System.Collections.Generic.IList&lt;UnityEngine.Vector3&gt;, System.Int32, System.Single) -&gt; UnityEngine.Vector3` (static).</summary>
+        /// <param name="points"><c>System.Collections.Generic.IList&lt;UnityEngine.Vector3&gt;</c></param>
+        /// <param name="seg"><c>System.Int32</c></param>
+        /// <param name="u"><c>System.Single</c></param>
+        public static global::Jibbers.Sdk.Vector3 GetPoint_(nint points, int seg, float u)
+        {
+            var p1 = seg;
+            var p2 = u;
+            return __m2.Invoke<global::Jibbers.Sdk.Vector3>(0, points, (nint)(&p1), (nint)(&p2));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m3_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m3 => __m3_ ??= new(Class, "CatmullRom", "UnityEngine.Vector3", "UnityEngine.Vector3", "UnityEngine.Vector3", "UnityEngine.Vector3", "System.Single");
         /// <summary>The method reference of CatmullRom: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef CatmullRom_Method => __m2;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef CatmullRom_Method => __m3;
         /// <summary>`CatmullRom(UnityEngine.Vector3, UnityEngine.Vector3, UnityEngine.Vector3, UnityEngine.Vector3, System.Single) -&gt; UnityEngine.Vector3` (static).</summary>
         /// <param name="a0"><c>UnityEngine.Vector3</c></param>
         /// <param name="a1"><c>UnityEngine.Vector3</c></param>
@@ -6540,12 +7071,12 @@ namespace Jibbers.Interop.Jibbers.MapTools
             var p2 = a2;
             var p3 = a3;
             var p4 = u;
-            return __m2.Invoke<global::Jibbers.Sdk.Vector3>(0, (nint)(&p0), (nint)(&p1), (nint)(&p2), (nint)(&p3), (nint)(&p4));
+            return __m3.Invoke<global::Jibbers.Sdk.Vector3>(0, (nint)(&p0), (nint)(&p1), (nint)(&p2), (nint)(&p3), (nint)(&p4));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m3_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m3 => __m3_ ??= new(Class, "Knot", "UnityEngine.Vector3", "UnityEngine.Vector3");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m4_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m4 => __m4_ ??= new(Class, "Knot", "UnityEngine.Vector3", "UnityEngine.Vector3");
         /// <summary>The method reference of Knot: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef Knot_Method => __m3;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef Knot_Method => __m4;
         /// <summary>`Knot(UnityEngine.Vector3, UnityEngine.Vector3) -&gt; System.Single` (static).</summary>
         /// <param name="a"><c>UnityEngine.Vector3</c></param>
         /// <param name="b"><c>UnityEngine.Vector3</c></param>
@@ -6553,12 +7084,12 @@ namespace Jibbers.Interop.Jibbers.MapTools
         {
             var p0 = a;
             var p1 = b;
-            return __m3.Invoke<float>(0, (nint)(&p0), (nint)(&p1));
+            return __m4.Invoke<float>(0, (nint)(&p0), (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m4_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m4 => __m4_ ??= new(Class, "Remap", "UnityEngine.Vector3", "UnityEngine.Vector3", "System.Single", "System.Single", "System.Single");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m5_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m5 => __m5_ ??= new(Class, "Remap", "UnityEngine.Vector3", "UnityEngine.Vector3", "System.Single", "System.Single", "System.Single");
         /// <summary>The method reference of Remap: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef Remap_Method => __m4;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef Remap_Method => __m5;
         /// <summary>`Remap(UnityEngine.Vector3, UnityEngine.Vector3, System.Single, System.Single, System.Single) -&gt; UnityEngine.Vector3` (static).</summary>
         /// <param name="a"><c>UnityEngine.Vector3</c></param>
         /// <param name="b"><c>UnityEngine.Vector3</c></param>
@@ -6572,24 +7103,24 @@ namespace Jibbers.Interop.Jibbers.MapTools
             var p2 = ta;
             var p3 = tb;
             var p4 = t;
-            return __m4.Invoke<global::Jibbers.Sdk.Vector3>(0, (nint)(&p0), (nint)(&p1), (nint)(&p2), (nint)(&p3), (nint)(&p4));
+            return __m5.Invoke<global::Jibbers.Sdk.Vector3>(0, (nint)(&p0), (nint)(&p1), (nint)(&p2), (nint)(&p3), (nint)(&p4));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m5_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m5 => __m5_ ??= new(Class, "Bake", "Jibbers.MapTools.SkiLine", "System.Int32");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m6_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m6 => __m6_ ??= new(Class, "Bake", "Jibbers.MapTools.SkiLine", "System.Int32");
         /// <summary>The method reference of Bake: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef Bake_Method => __m5;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef Bake_Method => __m6;
         /// <summary>`Bake(Jibbers.MapTools.SkiLine, System.Int32) -&gt; Jibbers.MapTools.SkiLineBake` (static).</summary>
         /// <param name="line"><c>Jibbers.MapTools.SkiLine</c></param>
         /// <param name="samples"><c>System.Int32</c></param>
         public static global::Jibbers.Interop.Jibbers.MapTools.SkiLineBake Bake(global::Jibbers.Interop.Jibbers.MapTools.SkiLine line, int samples)
         {
             var p1 = samples;
-            return new(__m5.Invoke(0, line.Ptr, (nint)(&p1)));
+            return new(__m6.Invoke(0, line.Ptr, (nint)(&p1)));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m6_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m6 => __m6_ ??= new(Class, "FeatureOffsetAt", "Jibbers.MapTools.SkiLine", "System.Single", "System.Single");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m7_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m7 => __m7_ ??= new(Class, "FeatureOffsetAt", "Jibbers.MapTools.SkiLine", "System.Single", "System.Single");
         /// <summary>The method reference of FeatureOffsetAt: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef FeatureOffsetAt_Method => __m6;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef FeatureOffsetAt_Method => __m7;
         /// <summary>`FeatureOffsetAt(Jibbers.MapTools.SkiLine, System.Single, System.Single) -&gt; System.Single` (static).</summary>
         /// <param name="line"><c>Jibbers.MapTools.SkiLine</c></param>
         /// <param name="d"><c>System.Single</c></param>
@@ -6598,12 +7129,12 @@ namespace Jibbers.Interop.Jibbers.MapTools
         {
             var p1 = d;
             var p2 = lateralMeters;
-            return __m6.Invoke<float>(0, line.Ptr, (nint)(&p1), (nint)(&p2));
+            return __m7.Invoke<float>(0, line.Ptr, (nint)(&p1), (nint)(&p2));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m7_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m7 => __m7_ ??= new(Class, "FeatureHalfWidth", "Jibbers.MapTools.SkiLine", "System.Single", "System.Single");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m8_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m8 => __m8_ ??= new(Class, "FeatureHalfWidth", "Jibbers.MapTools.SkiLine", "System.Single", "System.Single");
         /// <summary>The method reference of FeatureHalfWidth: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef FeatureHalfWidth_Method => __m7;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef FeatureHalfWidth_Method => __m8;
         /// <summary>`FeatureHalfWidth(Jibbers.MapTools.SkiLine, System.Single, System.Single) -&gt; System.Single` (static).</summary>
         /// <param name="line"><c>Jibbers.MapTools.SkiLine</c></param>
         /// <param name="d"><c>System.Single</c></param>
@@ -6612,48 +7143,48 @@ namespace Jibbers.Interop.Jibbers.MapTools
         {
             var p1 = d;
             var p2 = baseHalfW;
-            return __m7.Invoke<float>(0, line.Ptr, (nint)(&p1), (nint)(&p2));
+            return __m8.Invoke<float>(0, line.Ptr, (nint)(&p1), (nint)(&p2));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m8_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m8 => __m8_ ??= new(Class, "IndexAtDistance", "Jibbers.MapTools.SkiLineBake", "System.Single");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m9_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m9 => __m9_ ??= new(Class, "IndexAtDistance", "Jibbers.MapTools.SkiLineBake", "System.Single");
         /// <summary>The method reference of IndexAtDistance: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef IndexAtDistance_Method => __m8;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef IndexAtDistance_Method => __m9;
         /// <summary>`IndexAtDistance(Jibbers.MapTools.SkiLineBake, System.Single) -&gt; System.Int32` (static).</summary>
         /// <param name="bake"><c>Jibbers.MapTools.SkiLineBake</c></param>
         /// <param name="d"><c>System.Single</c></param>
         public static int IndexAtDistance(global::Jibbers.Interop.Jibbers.MapTools.SkiLineBake bake, float d)
         {
             var p1 = d;
-            return __m8.Invoke<int>(0, bake.Ptr, (nint)(&p1));
+            return __m9.Invoke<int>(0, bake.Ptr, (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m9_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m9 => __m9_ ??= new(Class, "PointAtDistance", "Jibbers.MapTools.SkiLineBake", "System.Single");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m10_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m10 => __m10_ ??= new(Class, "PointAtDistance", "Jibbers.MapTools.SkiLineBake", "System.Single");
         /// <summary>The method reference of PointAtDistance: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef PointAtDistance_Method => __m9;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef PointAtDistance_Method => __m10;
         /// <summary>`PointAtDistance(Jibbers.MapTools.SkiLineBake, System.Single) -&gt; UnityEngine.Vector3` (static).</summary>
         /// <param name="bake"><c>Jibbers.MapTools.SkiLineBake</c></param>
         /// <param name="d"><c>System.Single</c></param>
         public static global::Jibbers.Sdk.Vector3 PointAtDistance(global::Jibbers.Interop.Jibbers.MapTools.SkiLineBake bake, float d)
         {
             var p1 = d;
-            return __m9.Invoke<global::Jibbers.Sdk.Vector3>(0, bake.Ptr, (nint)(&p1));
+            return __m10.Invoke<global::Jibbers.Sdk.Vector3>(0, bake.Ptr, (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m10_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m10 => __m10_ ??= new(Class, "TangentAt", "Jibbers.MapTools.SkiLineBake", "System.Int32");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m11_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m11 => __m11_ ??= new(Class, "TangentAt", "Jibbers.MapTools.SkiLineBake", "System.Int32");
         /// <summary>The method reference of TangentAt: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef TangentAt_Method => __m10;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef TangentAt_Method => __m11;
         /// <summary>`TangentAt(Jibbers.MapTools.SkiLineBake, System.Int32) -&gt; UnityEngine.Vector3` (static).</summary>
         /// <param name="bake"><c>Jibbers.MapTools.SkiLineBake</c></param>
         /// <param name="i"><c>System.Int32</c></param>
         public static global::Jibbers.Sdk.Vector3 TangentAt(global::Jibbers.Interop.Jibbers.MapTools.SkiLineBake bake, int i)
         {
             var p1 = i;
-            return __m10.Invoke<global::Jibbers.Sdk.Vector3>(0, bake.Ptr, (nint)(&p1));
+            return __m11.Invoke<global::Jibbers.Sdk.Vector3>(0, bake.Ptr, (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m11_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m11 => __m11_ ??= new(Class, "NearestDistance", "Jibbers.MapTools.SkiLineBake", "UnityEngine.Vector3", "System.Single&");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m12_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m12 => __m12_ ??= new(Class, "NearestDistance", "Jibbers.MapTools.SkiLineBake", "UnityEngine.Vector3", "System.Single&");
         /// <summary>The method reference of NearestDistance: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef NearestDistance_Method => __m11;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef NearestDistance_Method => __m12;
         /// <summary>`NearestDistance(Jibbers.MapTools.SkiLineBake, UnityEngine.Vector3, System.Single&amp;) -&gt; System.Single` (static).</summary>
         /// <param name="bake"><c>Jibbers.MapTools.SkiLineBake</c></param>
         /// <param name="local"><c>UnityEngine.Vector3</c></param>
@@ -6661,24 +7192,24 @@ namespace Jibbers.Interop.Jibbers.MapTools
         public static float NearestDistance(global::Jibbers.Interop.Jibbers.MapTools.SkiLineBake bake, global::Jibbers.Sdk.Vector3 local, nint planarDist)
         {
             var p1 = local;
-            return __m11.Invoke<float>(0, bake.Ptr, (nint)(&p1), planarDist);
+            return __m12.Invoke<float>(0, bake.Ptr, (nint)(&p1), planarDist);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m12_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m12 => __m12_ ??= new(Class, "RightAt", "Jibbers.MapTools.SkiLineBake", "System.Int32");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m13_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m13 => __m13_ ??= new(Class, "RightAt", "Jibbers.MapTools.SkiLineBake", "System.Int32");
         /// <summary>The method reference of RightAt: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef RightAt_Method => __m12;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef RightAt_Method => __m13;
         /// <summary>`RightAt(Jibbers.MapTools.SkiLineBake, System.Int32) -&gt; UnityEngine.Vector3` (static).</summary>
         /// <param name="bake"><c>Jibbers.MapTools.SkiLineBake</c></param>
         /// <param name="i"><c>System.Int32</c></param>
         public static global::Jibbers.Sdk.Vector3 RightAt(global::Jibbers.Interop.Jibbers.MapTools.SkiLineBake bake, int i)
         {
             var p1 = i;
-            return __m12.Invoke<global::Jibbers.Sdk.Vector3>(0, bake.Ptr, (nint)(&p1));
+            return __m13.Invoke<global::Jibbers.Sdk.Vector3>(0, bake.Ptr, (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m13_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m13 => __m13_ ??= new(Class, "SurfacePoint", "Jibbers.MapTools.SkiLine", "Jibbers.MapTools.SkiLineBake", "System.Int32", "System.Single");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m14_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m14 => __m14_ ??= new(Class, "SurfacePoint", "Jibbers.MapTools.SkiLine", "Jibbers.MapTools.SkiLineBake", "System.Int32", "System.Single");
         /// <summary>The method reference of SurfacePoint: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef SurfacePoint_Method => __m13;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SurfacePoint_Method => __m14;
         /// <summary>`SurfacePoint(Jibbers.MapTools.SkiLine, Jibbers.MapTools.SkiLineBake, System.Int32, System.Single) -&gt; UnityEngine.Vector3` (static).</summary>
         /// <param name="line"><c>Jibbers.MapTools.SkiLine</c></param>
         /// <param name="bake"><c>Jibbers.MapTools.SkiLineBake</c></param>
@@ -6688,12 +7219,12 @@ namespace Jibbers.Interop.Jibbers.MapTools
         {
             var p2 = i;
             var p3 = crossT;
-            return __m13.Invoke<global::Jibbers.Sdk.Vector3>(0, line.Ptr, bake.Ptr, (nint)(&p2), (nint)(&p3));
+            return __m14.Invoke<global::Jibbers.Sdk.Vector3>(0, line.Ptr, bake.Ptr, (nint)(&p2), (nint)(&p3));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m14_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m14 => __m14_ ??= new(Class, "ComputeHash", "Jibbers.MapTools.SkiLine", "UnityEngine.Vector3", "UnityEngine.Vector3", "System.Int32");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m15_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m15 => __m15_ ??= new(Class, "ComputeHash", "Jibbers.MapTools.SkiLine", "UnityEngine.Vector3", "UnityEngine.Vector3", "System.Int32");
         /// <summary>The method reference of ComputeHash: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef ComputeHash_Method => __m14;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef ComputeHash_Method => __m15;
         /// <summary>`ComputeHash(Jibbers.MapTools.SkiLine, UnityEngine.Vector3, UnityEngine.Vector3, System.Int32) -&gt; System.Int32` (static).</summary>
         /// <param name="line"><c>Jibbers.MapTools.SkiLine</c></param>
         /// <param name="terrainPos"><c>UnityEngine.Vector3</c></param>
@@ -6704,17 +7235,17 @@ namespace Jibbers.Interop.Jibbers.MapTools
             var p1 = terrainPos;
             var p2 = terrainSize;
             var p3 = res;
-            return __m14.Invoke<int>(0, line.Ptr, (nint)(&p1), (nint)(&p2), (nint)(&p3));
+            return __m15.Invoke<int>(0, line.Ptr, (nint)(&p1), (nint)(&p2), (nint)(&p3));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m15_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m15 => __m15_ ??= new(Class, "CurveHash", "UnityEngine.AnimationCurve");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m16_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m16 => __m16_ ??= new(Class, "CurveHash", "UnityEngine.AnimationCurve");
         /// <summary>The method reference of CurveHash: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef CurveHash_Method => __m15;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef CurveHash_Method => __m16;
         /// <summary>`CurveHash(UnityEngine.AnimationCurve) -&gt; System.Int32` (static).</summary>
         /// <param name="curve"><c>UnityEngine.AnimationCurve</c></param>
         public static int CurveHash(global::Jibbers.Interop.UnityEngine.AnimationCurve curve)
         {
-            return __m15.Invoke<int>(0, curve.Ptr);
+            return __m16.Invoke<int>(0, curve.Ptr);
         }
     }
 
@@ -7083,41 +7614,54 @@ namespace Jibbers.Interop.Jibbers.MapTools
             return __m42.Invoke<global::Jibbers.Sdk.Vector3>(Ptr, insert.Ptr);
         }
         static global::Jibbers.Sdk.Symbols.RawMethodRef? __m43_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m43 => __m43_ ??= new(Class, "RemoveSilhouetteDips", "UnityEngine.Color[]", "System.Int32");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m43 => __m43_ ??= new(Class, "HeightmapPixelWorldXZ", "System.Int32", "System.Int32");
+        /// <summary>The method reference of HeightmapPixelWorldXZ: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef HeightmapPixelWorldXZ_Method => __m43;
+        /// <summary>`HeightmapPixelWorldXZ(System.Int32, System.Int32) -&gt; UnityEngine.Vector3`.</summary>
+        /// <param name="x"><c>System.Int32</c></param>
+        /// <param name="y"><c>System.Int32</c></param>
+        public global::Jibbers.Sdk.Vector3 HeightmapPixelWorldXZ(int x, int y)
+        {
+            var p0 = x;
+            var p1 = y;
+            return __m43.Invoke<global::Jibbers.Sdk.Vector3>(Ptr, (nint)(&p0), (nint)(&p1));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m44_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m44 => __m44_ ??= new(Class, "RemoveSilhouetteDips", "UnityEngine.Color[]", "System.Int32");
         /// <summary>The method reference of RemoveSilhouetteDips: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef RemoveSilhouetteDips_Method => __m43;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef RemoveSilhouetteDips_Method => __m44;
         /// <summary>`RemoveSilhouetteDips(UnityEngine.Color[], System.Int32) -&gt; System.Void` (static).</summary>
         /// <param name="pixels"><c>UnityEngine.Color[]</c></param>
         /// <param name="res"><c>System.Int32</c></param>
         public static void RemoveSilhouetteDips(nint pixels, int res)
         {
             var p1 = res;
-            __m43.Invoke(0, pixels, (nint)(&p1));
+            __m44.Invoke(0, pixels, (nint)(&p1));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m44_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m44 => __m44_ ??= new(Class, "BuildMesh", "Jibbers.MapTools.TerrainMeshInsert");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m45_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m45 => __m45_ ??= new(Class, "BuildMesh", "Jibbers.MapTools.TerrainMeshInsert");
         /// <summary>The method reference of BuildMesh: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef BuildMesh_Method => __m44;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef BuildMesh_Method => __m45;
         /// <summary>`BuildMesh(Jibbers.MapTools.TerrainMeshInsert) -&gt; System.Void`.</summary>
         /// <param name="insert"><c>Jibbers.MapTools.TerrainMeshInsert</c></param>
         public void BuildMesh(global::Jibbers.Interop.Jibbers.MapTools.TerrainMeshInsert insert)
         {
-            __m44.Invoke(Ptr, insert.Ptr);
+            __m45.Invoke(Ptr, insert.Ptr);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m45_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m45 => __m45_ ??= new(Class, "BuildPaint", "Jibbers.MapTools.TerrainPaintInsert");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m46_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m46 => __m46_ ??= new(Class, "BuildPaint", "Jibbers.MapTools.TerrainPaintInsert");
         /// <summary>The method reference of BuildPaint: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef BuildPaint_Method => __m45;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef BuildPaint_Method => __m46;
         /// <summary>`BuildPaint(Jibbers.MapTools.TerrainPaintInsert) -&gt; System.Void`.</summary>
         /// <param name="insert"><c>Jibbers.MapTools.TerrainPaintInsert</c></param>
         public void BuildPaint(global::Jibbers.Interop.Jibbers.MapTools.TerrainPaintInsert insert)
         {
-            __m45.Invoke(Ptr, insert.Ptr);
+            __m46.Invoke(Ptr, insert.Ptr);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m46_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m46 => __m46_ ??= new(Class, "HeightmapToMaskPixel", "System.Int32", "System.Int32", "System.Int32", "System.Int32");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m47_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m47 => __m47_ ??= new(Class, "HeightmapToMaskPixel", "System.Int32", "System.Int32", "System.Int32", "System.Int32");
         /// <summary>The method reference of HeightmapToMaskPixel: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef HeightmapToMaskPixel_Method => __m46;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef HeightmapToMaskPixel_Method => __m47;
         /// <summary>`HeightmapToMaskPixel(System.Int32, System.Int32, System.Int32, System.Int32) -&gt; UnityEngine.Vector2`.</summary>
         /// <param name="hx"><c>System.Int32</c></param>
         /// <param name="hy"><c>System.Int32</c></param>
@@ -7129,12 +7673,12 @@ namespace Jibbers.Interop.Jibbers.MapTools
             var p1 = hy;
             var p2 = maskW;
             var p3 = maskH;
-            return __m46.Invoke<global::Jibbers.Sdk.Vector2>(Ptr, (nint)(&p0), (nint)(&p1), (nint)(&p2), (nint)(&p3));
+            return __m47.Invoke<global::Jibbers.Sdk.Vector2>(Ptr, (nint)(&p0), (nint)(&p1), (nint)(&p2), (nint)(&p3));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m47_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m47 => __m47_ ??= new(Class, "EvalCurveRepeated", "UnityEngine.AnimationCurve", "System.Single", "System.Single", "System.Int32");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m48_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m48 => __m48_ ??= new(Class, "EvalCurveRepeated", "UnityEngine.AnimationCurve", "System.Single", "System.Single", "System.Int32");
         /// <summary>The method reference of EvalCurveRepeated: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef EvalCurveRepeated_Method => __m47;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef EvalCurveRepeated_Method => __m48;
         /// <summary>`EvalCurveRepeated(UnityEngine.AnimationCurve, System.Single, System.Single, System.Int32) -&gt; System.Single` (static).</summary>
         /// <param name="curve"><c>UnityEngine.AnimationCurve</c></param>
         /// <param name="t"><c>System.Single</c></param>
@@ -7145,22 +7689,22 @@ namespace Jibbers.Interop.Jibbers.MapTools
             var p1 = t;
             var p2 = scalePerRepeat;
             var p3 = repeats;
-            return __m47.Invoke<float>(0, curve.Ptr, (nint)(&p1), (nint)(&p2), (nint)(&p3));
+            return __m48.Invoke<float>(0, curve.Ptr, (nint)(&p1), (nint)(&p2), (nint)(&p3));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m48_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m48 => __m48_ ??= new(Class, "BuildCopy", "Jibbers.MapTools.TerrainCopyInsert");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m49_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m49 => __m49_ ??= new(Class, "BuildCopy", "Jibbers.MapTools.TerrainCopyInsert");
         /// <summary>The method reference of BuildCopy: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef BuildCopy_Method => __m48;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef BuildCopy_Method => __m49;
         /// <summary>`BuildCopy(Jibbers.MapTools.TerrainCopyInsert) -&gt; System.Void`.</summary>
         /// <param name="insert"><c>Jibbers.MapTools.TerrainCopyInsert</c></param>
         public void BuildCopy(global::Jibbers.Interop.Jibbers.MapTools.TerrainCopyInsert insert)
         {
-            __m48.Invoke(Ptr, insert.Ptr);
+            __m49.Invoke(Ptr, insert.Ptr);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m49_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m49 => __m49_ ??= new(Class, "CopySnowmaskRect", "Jibbers.MapTools.TerrainCopyInsert", "System.Int32", "System.Int32", "System.Int32", "System.Int32", "System.Int32", "System.Int32", "System.Int32", "System.Int32", "System.Int32", "System.Int32");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m50_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m50 => __m50_ ??= new(Class, "CopySnowmaskRect", "Jibbers.MapTools.TerrainCopyInsert", "System.Int32", "System.Int32", "System.Int32", "System.Int32", "System.Int32", "System.Int32", "System.Int32", "System.Int32", "System.Int32", "System.Int32");
         /// <summary>The method reference of CopySnowmaskRect: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef CopySnowmaskRect_Method => __m49;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef CopySnowmaskRect_Method => __m50;
         /// <summary>`CopySnowmaskRect(Jibbers.MapTools.TerrainCopyInsert, System.Int32, System.Int32, System.Int32, System.Int32, System.Int32, System.Int32, System.Int32, System.Int32, System.Int32, System.Int32) -&gt; System.Void`.</summary>
         /// <param name="insert"><c>Jibbers.MapTools.TerrainCopyInsert</c></param>
         /// <param name="sx0"><c>System.Int32</c></param>
@@ -7185,26 +7729,26 @@ namespace Jibbers.Interop.Jibbers.MapTools
             var p8 = dh;
             var p9 = srcRes;
             var p10 = dstRes;
-            __m49.Invoke(Ptr, insert.Ptr, (nint)(&p1), (nint)(&p2), (nint)(&p3), (nint)(&p4), (nint)(&p5), (nint)(&p6), (nint)(&p7), (nint)(&p8), (nint)(&p9), (nint)(&p10));
+            __m50.Invoke(Ptr, insert.Ptr, (nint)(&p1), (nint)(&p2), (nint)(&p3), (nint)(&p4), (nint)(&p5), (nint)(&p6), (nint)(&p7), (nint)(&p8), (nint)(&p9), (nint)(&p10));
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m50_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m50 => __m50_ ??= new(Class, "ReadBackRTData");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m51_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m51 => __m51_ ??= new(Class, "ReadBackRTData");
         /// <summary>The method reference of ReadBackRTData: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef ReadBackRTData_Method => __m50;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef ReadBackRTData_Method => __m51;
         /// <summary>`ReadBackRTData() -&gt; System.Void`.</summary>
         public void ReadBackRTData()
         {
-            __m50.Invoke(Ptr);
+            __m51.Invoke(Ptr);
         }
-        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m51_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m51 => __m51_ ??= new(Class, ".ctor");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m52_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m52 => __m52_ ??= new(Class, ".ctor");
         /// <summary>The method reference of New: detour or pre-hook it.</summary>
-        public static global::Jibbers.Sdk.Symbols.RawMethodRef New_Method => __m51;
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef New_Method => __m52;
         /// <summary>`.ctor() -&gt; System.Void`.</summary>
         public static BetterTerrainEditor New()
         {
             var __o = Class.Class.New();
-            __m51.Invoke(__o);
+            __m52.Invoke(__o);
             return new(__o);
         }
     }
@@ -8505,17 +9049,18 @@ namespace Jibbers.Interop.Jibbers.MapTools
             return __m0.Invoke(0, terrain.Ptr);
         }
         static global::Jibbers.Sdk.Symbols.RawMethodRef? __m1_;
-        static global::Jibbers.Sdk.Symbols.RawMethodRef __m1 => __m1_ ??= new(Class, "ImportHeightmapR16", "UnityEngine.Terrain", "System.Byte[]", "System.Boolean");
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m1 => __m1_ ??= new(Class, "ImportHeightmapR16", "UnityEngine.Terrain", "System.Byte[]", "System.Boolean", "System.Single[,]");
         /// <summary>The method reference of ImportHeightmapR16: detour or pre-hook it.</summary>
         public static global::Jibbers.Sdk.Symbols.RawMethodRef ImportHeightmapR16_Method => __m1;
-        /// <summary>`ImportHeightmapR16(UnityEngine.Terrain, System.Byte[], System.Boolean) -&gt; System.Void` (static).</summary>
+        /// <summary>`ImportHeightmapR16(UnityEngine.Terrain, System.Byte[], System.Boolean, System.Single[,]) -&gt; System.Void` (static).</summary>
         /// <param name="terrain"><c>UnityEngine.Terrain</c></param>
         /// <param name="bytes"><c>System.Byte[]</c></param>
         /// <param name="noBorder"><c>System.Boolean</c></param>
-        public static void ImportHeightmapR16(global::Jibbers.Interop.UnityEngine.Terrain terrain, nint bytes, bool noBorder)
+        /// <param name="reusedHeights"><c>System.Single[,]</c>: pointer to the value (structs, byrefs) or the object</param>
+        public static void ImportHeightmapR16(global::Jibbers.Interop.UnityEngine.Terrain terrain, nint bytes, bool noBorder, nint reusedHeights)
         {
             var p2 = noBorder;
-            __m1.Invoke(0, terrain.Ptr, bytes, (nint)(&p2));
+            __m1.Invoke(0, terrain.Ptr, bytes, (nint)(&p2), reusedHeights);
         }
         static global::Jibbers.Sdk.Symbols.RawMethodRef? __m2_;
         static global::Jibbers.Sdk.Symbols.RawMethodRef __m2 => __m2_ ??= new(Class, "EvaluateRepeated", "UnityEngine.AnimationCurve", "System.Single", "System.Int32");
@@ -8811,6 +9356,308 @@ namespace Jibbers.Interop.Jibbers.MapTools
             var p1 = sphereRadius;
             var p2 = offset;
             __m3.Invoke(0, points, (nint)(&p1), (nint)(&p2));
+        }
+    }
+
+    /// <summary>Raw binding of <c>Jibbers.MapTools.FenceCatalog.Segment</c> (fun.jibbers.map-tools.dll, derives from System.Object).</summary>
+    public readonly unsafe partial struct FenceCatalog_Segment : global::Jibbers.Sdk.IGameObject
+    {
+        /// <summary>The class.</summary>
+        public static readonly global::Jibbers.Sdk.Symbols.RawClassRef Class = new("fun.jibbers.map-tools.dll", "Jibbers.MapTools", "FenceCatalog/Segment");
+        /// <summary>The object pointer.</summary>
+        public nint Ptr { get; }
+        /// <summary>Wraps an object pointer.</summary>
+        public FenceCatalog_Segment(nint ptr) { Ptr = ptr; }
+        /// <summary>Whether the pointer is null.</summary>
+        public bool IsNull => Ptr == 0;
+        /// <summary>The object pointer, for any API taking one (<c>Unity.Call(x, ...)</c>).</summary>
+        public static implicit operator nint(FenceCatalog_Segment o) => o.Ptr;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f0_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f0 => __f0_ ??= new(Class, "name");
+        /// <summary>Field `name: System.String`.</summary>
+        public string name { get => __f0.GetString(Ptr); set => __f0.SetString(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f1_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f1 => __f1_ ??= new(Class, "weight");
+        /// <summary>Field `weight: System.Single`.</summary>
+        public float weight { get => __f1.Get<float>(Ptr); set => __f1.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f2_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f2 => __f2_ ??= new(Class, "count");
+        /// <summary>Field `count: UnityEngine.Vector2Int`. (no C# mirror for this type: use the field reference).</summary>
+        public static global::Jibbers.Sdk.Interop.Il2CppField count_Field => __f2.Field;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f3_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f3 => __f3_ ??= new(Class, "leanDeg");
+        /// <summary>Field `leanDeg: UnityEngine.Vector2`.</summary>
+        public global::Jibbers.Sdk.Vector2 leanDeg { get => __f3.Get<global::Jibbers.Sdk.Vector2>(Ptr); set => __f3.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f4_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f4 => __f4_ ??= new(Class, "leanSide");
+        /// <summary>Field `leanSide: Jibbers.MapTools.FenceCatalog.Side`.</summary>
+        public int leanSide { get => __f4.Get<int>(Ptr); set => __f4.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f5_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f5 => __f5_ ??= new(Class, "lateralOffset");
+        /// <summary>Field `lateralOffset: UnityEngine.Vector2`.</summary>
+        public global::Jibbers.Sdk.Vector2 lateralOffset { get => __f5.Get<global::Jibbers.Sdk.Vector2>(Ptr); set => __f5.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f6_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f6 => __f6_ ??= new(Class, "offsetSide");
+        /// <summary>Field `offsetSide: Jibbers.MapTools.FenceCatalog.Side`.</summary>
+        public int offsetSide { get => __f6.Get<int>(Ptr); set => __f6.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f7_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f7 => __f7_ ??= new(Class, "longitudinalOffset");
+        /// <summary>Field `longitudinalOffset: UnityEngine.Vector2`.</summary>
+        public global::Jibbers.Sdk.Vector2 longitudinalOffset { get => __f7.Get<global::Jibbers.Sdk.Vector2>(Ptr); set => __f7.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f8_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f8 => __f8_ ??= new(Class, "returnToSpline");
+        /// <summary>Field `returnToSpline: System.Boolean`.</summary>
+        public bool returnToSpline { get => __f8.Get<bool>(Ptr); set => __f8.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m9_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m9 => __m9_ ??= new(Class, ".ctor");
+        /// <summary>The method reference of New: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef New_Method => __m9;
+        /// <summary>`.ctor() -&gt; System.Void`.</summary>
+        public static FenceCatalog_Segment New()
+        {
+            var __o = Class.Class.New();
+            __m9.Invoke(__o);
+            return new(__o);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m10_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m10 => __m10_ ??= new(Class, ".ctor", "System.String", "System.Single", "System.Int32", "System.Int32", "System.Single", "System.Single", "Jibbers.MapTools.FenceCatalog.Side", "System.Single", "System.Single", "Jibbers.MapTools.FenceCatalog.Side", "System.Single", "System.Single", "System.Boolean");
+        /// <summary>The method reference of New: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef New_Method_ => __m10;
+        /// <summary>`.ctor(System.String, System.Single, System.Int32, System.Int32, System.Single, System.Single, Jibbers.MapTools.FenceCatalog.Side, System.Single, System.Single, Jibbers.MapTools.FenceCatalog.Side, System.Single, System.Single, System.Boolean) -&gt; System.Void`.</summary>
+        /// <param name="segmentName"><c>System.String</c></param>
+        /// <param name="segmentWeight"><c>System.Single</c></param>
+        /// <param name="countMin"><c>System.Int32</c></param>
+        /// <param name="countMax"><c>System.Int32</c></param>
+        /// <param name="leanMin"><c>System.Single</c></param>
+        /// <param name="leanMax"><c>System.Single</c></param>
+        /// <param name="leanTowards"><c>Jibbers.MapTools.FenceCatalog.Side</c></param>
+        /// <param name="offsetMin"><c>System.Single</c></param>
+        /// <param name="offsetMax"><c>System.Single</c></param>
+        /// <param name="offsetTowards"><c>Jibbers.MapTools.FenceCatalog.Side</c></param>
+        /// <param name="gapMin"><c>System.Single</c></param>
+        /// <param name="gapMax"><c>System.Single</c></param>
+        /// <param name="returnToLine"><c>System.Boolean</c></param>
+        public static FenceCatalog_Segment New(string? segmentName, float segmentWeight, int countMin, int countMax, float leanMin, float leanMax, int leanTowards, float offsetMin, float offsetMax, int offsetTowards, float gapMin, float gapMax, bool returnToLine)
+        {
+            var p1 = segmentWeight;
+            var p2 = countMin;
+            var p3 = countMax;
+            var p4 = leanMin;
+            var p5 = leanMax;
+            var p6 = leanTowards;
+            var p7 = offsetMin;
+            var p8 = offsetMax;
+            var p9 = offsetTowards;
+            var p10 = gapMin;
+            var p11 = gapMax;
+            var p12 = returnToLine;
+            var __o = Class.Class.New();
+            __m10.Invoke(__o, segmentName is null ? 0 : global::Jibbers.Sdk.Interop.Il2Cpp.String(segmentName), (nint)(&p1), (nint)(&p2), (nint)(&p3), (nint)(&p4), (nint)(&p5), (nint)(&p6), (nint)(&p7), (nint)(&p8), (nint)(&p9), (nint)(&p10), (nint)(&p11), (nint)(&p12));
+            return new(__o);
+        }
+    }
+
+    /// <summary>Raw binding of <c>Jibbers.MapTools.FenceCatalog.Piece</c> (fun.jibbers.map-tools.dll, derives from System.Object).</summary>
+    public readonly unsafe partial struct FenceCatalog_Piece : global::Jibbers.Sdk.IGameObject
+    {
+        /// <summary>The class.</summary>
+        public static readonly global::Jibbers.Sdk.Symbols.RawClassRef Class = new("fun.jibbers.map-tools.dll", "Jibbers.MapTools", "FenceCatalog/Piece");
+        /// <summary>The object pointer.</summary>
+        public nint Ptr { get; }
+        /// <summary>Wraps an object pointer.</summary>
+        public FenceCatalog_Piece(nint ptr) { Ptr = ptr; }
+        /// <summary>Whether the pointer is null.</summary>
+        public bool IsNull => Ptr == 0;
+        /// <summary>The object pointer, for any API taking one (<c>Unity.Call(x, ...)</c>).</summary>
+        public static implicit operator nint(FenceCatalog_Piece o) => o.Ptr;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f0_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f0 => __f0_ ??= new(Class, "prefab");
+        /// <summary>Field `prefab: UnityEngine.GameObject`.</summary>
+        public global::Jibbers.Interop.UnityEngine.GameObject prefab { get => new(__f0.GetObject(Ptr)); set => __f0.SetObject(Ptr, value.Ptr); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f1_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f1 => __f1_ ??= new(Class, "width");
+        /// <summary>Field `width: System.Single`.</summary>
+        public float width { get => __f1.Get<float>(Ptr); set => __f1.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f2_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f2 => __f2_ ??= new(Class, "weight");
+        /// <summary>Field `weight: System.Single`.</summary>
+        public float weight { get => __f2.Get<float>(Ptr); set => __f2.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f3_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f3 => __f3_ ??= new(Class, "isDefault");
+        /// <summary>Field `isDefault: System.Boolean`.</summary>
+        public bool isDefault { get => __f3.Get<bool>(Ptr); set => __f3.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m4_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m4 => __m4_ ??= new(Class, "get_IsValid");
+        /// <summary>The method reference of get_IsValid: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_IsValid_Method => __m4;
+        /// <summary>`get_IsValid() -&gt; System.Boolean`.</summary>
+        public bool get_IsValid()
+        {
+            return __m4.Invoke<bool>(Ptr);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m5_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m5 => __m5_ ??= new(Class, ".ctor");
+        /// <summary>The method reference of New: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef New_Method => __m5;
+        /// <summary>`.ctor() -&gt; System.Void`.</summary>
+        public static FenceCatalog_Piece New()
+        {
+            var __o = Class.Class.New();
+            __m5.Invoke(__o);
+            return new(__o);
+        }
+    }
+
+    /// <summary>Raw binding of <c>Jibbers.MapTools.FenceCatalog.Entry</c> (fun.jibbers.map-tools.dll, derives from System.Object).</summary>
+    public readonly unsafe partial struct FenceCatalog_Entry : global::Jibbers.Sdk.IGameObject
+    {
+        /// <summary>The class.</summary>
+        public static readonly global::Jibbers.Sdk.Symbols.RawClassRef Class = new("fun.jibbers.map-tools.dll", "Jibbers.MapTools", "FenceCatalog/Entry");
+        /// <summary>The object pointer.</summary>
+        public nint Ptr { get; }
+        /// <summary>Wraps an object pointer.</summary>
+        public FenceCatalog_Entry(nint ptr) { Ptr = ptr; }
+        /// <summary>Whether the pointer is null.</summary>
+        public bool IsNull => Ptr == 0;
+        /// <summary>The object pointer, for any API taking one (<c>Unity.Call(x, ...)</c>).</summary>
+        public static implicit operator nint(FenceCatalog_Entry o) => o.Ptr;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f0_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f0 => __f0_ ??= new(Class, "displayName");
+        /// <summary>Field `displayName: System.String`.</summary>
+        public string displayName { get => __f0.GetString(Ptr); set => __f0.SetString(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f1_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f1 => __f1_ ??= new(Class, "type");
+        /// <summary>Field `type: Jibbers.MapTools.FenceCatalog.FenceType`.</summary>
+        public int type { get => __f1.Get<int>(Ptr); set => __f1.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f2_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f2 => __f2_ ??= new(Class, "fenceScale");
+        /// <summary>Field `fenceScale: System.Single`.</summary>
+        public float fenceScale { get => __f2.Get<float>(Ptr); set => __f2.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f3_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f3 => __f3_ ??= new(Class, "panelHeightOffset");
+        /// <summary>Field `panelHeightOffset: System.Single`.</summary>
+        public float panelHeightOffset { get => __f3.Get<float>(Ptr); set => __f3.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f4_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f4 => __f4_ ??= new(Class, "pieces");
+        /// <summary>Field `pieces: System.Collections.Generic.List&lt;Jibbers.MapTools.FenceCatalog.Piece&gt;`.</summary>
+        public nint pieces { get => __f4.GetObject(Ptr); set => __f4.SetObject(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f5_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f5 => __f5_ ??= new(Class, "useDefaultPieceOnly");
+        /// <summary>Field `useDefaultPieceOnly: System.Boolean`.</summary>
+        public bool useDefaultPieceOnly { get => __f5.Get<bool>(Ptr); set => __f5.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f6_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f6 => __f6_ ??= new(Class, "segments");
+        /// <summary>Field `segments: System.Collections.Generic.List&lt;Jibbers.MapTools.FenceCatalog.Segment&gt;`.</summary>
+        public nint segments { get => __f6.GetObject(Ptr); set => __f6.SetObject(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f7_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f7 => __f7_ ??= new(Class, "sidePhasePieces");
+        /// <summary>Field `sidePhasePieces: UnityEngine.Vector2Int`. (no C# mirror for this type: use the field reference).</summary>
+        public static global::Jibbers.Sdk.Interop.Il2CppField sidePhasePieces_Field => __f7.Field;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f8_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f8 => __f8_ ??= new(Class, "offsetScale");
+        /// <summary>Field `offsetScale: System.Single`.</summary>
+        public float offsetScale { get => __f8.Get<float>(Ptr); set => __f8.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f9_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f9 => __f9_ ??= new(Class, "forwardAxis");
+        /// <summary>Field `forwardAxis: Jibbers.MapTools.FenceCatalog.Axis`.</summary>
+        public int forwardAxis { get => __f9.Get<int>(Ptr); set => __f9.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f10_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f10 => __f10_ ??= new(Class, "upAxis");
+        /// <summary>Field `upAxis: Jibbers.MapTools.FenceCatalog.Axis`.</summary>
+        public int upAxis { get => __f10.Get<int>(Ptr); set => __f10.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f11_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f11 => __f11_ ??= new(Class, "postForwardAxis");
+        /// <summary>Field `postForwardAxis: Jibbers.MapTools.FenceCatalog.Axis`.</summary>
+        public int postForwardAxis { get => __f11.Get<int>(Ptr); set => __f11.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f12_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f12 => __f12_ ??= new(Class, "postUpAxis");
+        /// <summary>Field `postUpAxis: Jibbers.MapTools.FenceCatalog.Axis`.</summary>
+        public int postUpAxis { get => __f12.Get<int>(Ptr); set => __f12.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f13_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f13 => __f13_ ??= new(Class, "post");
+        /// <summary>Field `post: UnityEngine.GameObject`.</summary>
+        public global::Jibbers.Interop.UnityEngine.GameObject post { get => new(__f13.GetObject(Ptr)); set => __f13.SetObject(Ptr, value.Ptr); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f14_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f14 => __f14_ ??= new(Class, "postScale");
+        /// <summary>Field `postScale: System.Single`.</summary>
+        public float postScale { get => __f14.Get<float>(Ptr); set => __f14.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawFieldRef? __f15_;
+        static global::Jibbers.Sdk.Symbols.RawFieldRef __f15 => __f15_ ??= new(Class, "postHeightOffset");
+        /// <summary>Field `postHeightOffset: System.Single`.</summary>
+        public float postHeightOffset { get => __f15.Get<float>(Ptr); set => __f15.Set(Ptr, value); }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m16_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m16 => __m16_ ??= new(Class, "get_Thumbnail");
+        /// <summary>The method reference of get_Thumbnail: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_Thumbnail_Method => __m16;
+        /// <summary>`get_Thumbnail() -&gt; UnityEngine.GameObject`.</summary>
+        public global::Jibbers.Interop.UnityEngine.GameObject get_Thumbnail()
+        {
+            return new(__m16.Invoke(Ptr));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m17_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m17 => __m17_ ??= new(Class, "get_Label");
+        /// <summary>The method reference of get_Label: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_Label_Method => __m17;
+        /// <summary>`get_Label() -&gt; System.String`.</summary>
+        public string get_Label()
+        {
+            return global::Jibbers.Sdk.Interop.Il2Cpp.ReadString(__m17.Invoke(Ptr));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m18_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m18 => __m18_ ??= new(Class, "get_IsUsable");
+        /// <summary>The method reference of get_IsUsable: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_IsUsable_Method => __m18;
+        /// <summary>`get_IsUsable() -&gt; System.Boolean`.</summary>
+        public bool get_IsUsable()
+        {
+            return __m18.Invoke<bool>(Ptr);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m19_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m19 => __m19_ ??= new(Class, "get_Problem");
+        /// <summary>The method reference of get_Problem: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef get_Problem_Method => __m19;
+        /// <summary>`get_Problem() -&gt; System.String`.</summary>
+        public string get_Problem()
+        {
+            return global::Jibbers.Sdk.Interop.Il2Cpp.ReadString(__m19.Invoke(Ptr));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m20_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m20 => __m20_ ??= new(Class, "DefaultPiece");
+        /// <summary>The method reference of DefaultPiece: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef DefaultPiece_Method => __m20;
+        /// <summary>`DefaultPiece() -&gt; Jibbers.MapTools.FenceCatalog.Piece`.</summary>
+        public global::Jibbers.Interop.Jibbers.MapTools.FenceCatalog_Piece DefaultPiece()
+        {
+            return new(__m20.Invoke(Ptr));
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m21_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m21 => __m21_ ??= new(Class, "SegmentWeight");
+        /// <summary>The method reference of SegmentWeight: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef SegmentWeight_Method => __m21;
+        /// <summary>`SegmentWeight() -&gt; System.Single`.</summary>
+        public float SegmentWeight()
+        {
+            return __m21.Invoke<float>(Ptr);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m22_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m22 => __m22_ ??= new(Class, "TotalWeight");
+        /// <summary>The method reference of TotalWeight: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef TotalWeight_Method => __m22;
+        /// <summary>`TotalWeight() -&gt; System.Single`.</summary>
+        public float TotalWeight()
+        {
+            return __m22.Invoke<float>(Ptr);
+        }
+        static global::Jibbers.Sdk.Symbols.RawMethodRef? __m23_;
+        static global::Jibbers.Sdk.Symbols.RawMethodRef __m23 => __m23_ ??= new(Class, ".ctor");
+        /// <summary>The method reference of New: detour or pre-hook it.</summary>
+        public static global::Jibbers.Sdk.Symbols.RawMethodRef New_Method => __m23;
+        /// <summary>`.ctor() -&gt; System.Void`.</summary>
+        public static FenceCatalog_Entry New()
+        {
+            var __o = Class.Class.New();
+            __m23.Invoke(__o);
+            return new(__o);
         }
     }
 

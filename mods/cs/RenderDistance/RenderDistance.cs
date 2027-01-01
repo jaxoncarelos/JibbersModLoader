@@ -123,9 +123,9 @@ public sealed unsafe class RenderDistanceMod : JibbersMod
         // two arrays can never disagree in length.
         var floats = Il2Cpp.NewArray(Il2Cpp.RequireClass("mscorlib.dll", "System.Single"), values.Length);
         for (var i = 0; i < values.Length; i++) ((float*)Il2Cpp.ArrayData(floats))[i] = values[i];
-        raw.bdvd = floats;
-        if (raw.bdvc != 0) row.SetOptions(Il2Cpp.StringArray(options), index, false);
-        raw.bdvd = floats; // SetOptions may rebuild the values; keep ours either way
+        raw.beyq = floats;
+        if (raw.beyp != 0) row.SetOptions(Il2Cpp.StringArray(options), index, false);
+        raw.beyq = floats; // SetOptions may rebuild the values; keep ours either way
     }
 }
 
